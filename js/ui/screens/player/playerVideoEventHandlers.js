@@ -83,6 +83,8 @@ export function createPlayerVideoEventHandlers(video, isTizenAvPlayPlayback) {
     if (this.isStartupErrorVisible()) {
       return;
     }
+    const mountToken = this.playerMountToken;
+    const errorPlaybackUrl = this.activePlaybackUrl;
     this.seekLoading = false;
     this.bufferingActive = false;
     this.seekLoadingBaselineSeconds = null;
@@ -99,10 +101,18 @@ export function createPlayerVideoEventHandlers(video, isTizenAvPlayPlayback) {
     const mediaErrorCode = detailErrorCode || Number(video?.error?.code || 0) || controllerErrorCode;
     const eventDetail = event?.detail && typeof event.detail === "object" ? event.detail : {};
     const playbackErrorDetail = this.getPlaybackEventErrorDetail(eventDetail);
+    const hlsDiagnostic =
+      typeof PlayerController.getLastHlsErrorDiagnostic === "function" ? PlayerController.getLastHlsErrorDiagnostic() : null;
+    // A native video error carries no HTTP code, so fall back to the last
+    // fatal hls.js response for the same playback.
+    const cachedHlsResponseCode = hlsDiagnostic?.fatal ? Number(hlsDiagnostic.responseCode || 0) : 0;
+    const hlsResponseCode = Number(eventDetail.hlsResponseCode || cachedHlsResponseCode || 0);
     const terminalHlsHttpFailure = isTerminalHlsHttpStatus(eventDetail.hlsResponseCode);
     const avplayError = String(eventDetail?.avplayError || "").toLowerCase();
     const normalizedPlaybackErrorDetail = String(playbackErrorDetail || "").toLowerCase();
     const currentSourceCandidate = this.getStreamCandidateByUrl(this.activePlaybackUrl) || this.getCurrentStreamCandidate();
+    const serverPlayback = currentSourceCandidate?.serverPlayback || currentSourceCandidate?.raw?.serverPlayback;
+    if (serverPlayback?.fallbackRequested && this.tryServerPlaybackFallback?.(currentSourceCandidate)) return;
     const expiredPlaybackUrl = isExpiredStreamUrl(this.activePlaybackUrl);
     const currentEngineFsState = this.currentEngineFsStream || null;
     const publicEngineFsUrl = String(currentEngineFsState?.publicPlaybackUrl || "").trim();
@@ -168,9 +178,19 @@ export function createPlayerVideoEventHandlers(video, isTizenAvPlayPlayback) {
       return;
     }
 
+    // A range request can fail when the position or segment is outside the
+    // window the provider still serves (common on live channels). Android
+    // replays the same stream from position 0 once before changing engines.
+    if (hlsResponseCode === 416 && this.retryCurrentStreamFromStartAfter416?.()) {
+      return;
+    }
+
     if (!this.hasPresentedPlaybackFrame && (mediaErrorCode === 2 || mediaErrorCode === 3 || mediaErrorCode === 4)) {
       if (currentEngineFsState) {
         const stats = await this.fetchCurrentEngineFsStats({ timeoutMs: 2500 });
+        if (!this.playerRouteActive || this.playerMountToken !== mountToken || this.activePlaybackUrl !== errorPlaybackUrl) {
+          return;
+        }
         if (this.shouldRetryEngineFsStartupError(stats)) {
           this.scheduleEngineFsStartupRetry({ mediaErrorCode, stats });
           return;
@@ -197,6 +217,29 @@ export function createPlayerVideoEventHandlers(video, isTizenAvPlayPlayback) {
           mediaErrorCode,
           avplayError
         });
+        return;
+      }
+
+      if (!currentEngineFsState && this.retryTizenAvPlayThroughLocalProxy?.()) {
+        return;
+      }
+
+      // webOS 6 refuses an MKV that declares FLAC or Opus audio (#2085).
+      if (
+        !currentEngineFsState &&
+        mediaErrorCode === 4 &&
+        this.isCurrentSourceLikelyMkv(this.activePlaybackUrl, currentSourceCandidate) &&
+        (await PlayerController.startWebOsCompatibleAudioPlayback?.())
+      ) {
+        if (!this.playerRouteActive || this.playerMountToken !== mountToken || this.activePlaybackUrl !== errorPlaybackUrl) {
+          return;
+        }
+        this.lastPlaybackErrorAt = 0;
+        this.loadingVisible = true;
+        this.updateLoadingVisibility();
+        // The hidden tracks stay listed, as unsupported, like DTS without conversion.
+        this.embeddedAudioTracks = this.normalizeEmbeddedAudioTracks(this.embeddedAudioTracks.map((track) => track.raw));
+        this.refreshTrackDialogs();
         return;
       }
 
@@ -229,6 +272,7 @@ export function createPlayerVideoEventHandlers(video, isTizenAvPlayPlayback) {
       const startupErrorMessage = this.getStartupErrorMessage(mediaErrorCode, playbackErrorDetail, currentSourceCandidate);
       this.clearPlaybackStallGuard();
       this.releaseStartupAudioGate({ resume: false });
+      if (this.tryServerPlaybackFallback?.(currentSourceCandidate)) return;
       this.showStartupError(startupErrorMessage, {
         mediaErrorCode,
         detail: playbackErrorDetail,
@@ -245,16 +289,18 @@ export function createPlayerVideoEventHandlers(video, isTizenAvPlayPlayback) {
       return;
     }
 
-    const isTizenAvPlayConnectionFailure =
+    const isTizenAvPlayRecoverableMidPlaybackError =
       isTizenAvPlayPlayback() &&
       !currentEngineFsState &&
       !terminalHlsHttpFailure &&
-      mediaErrorCode === 2 &&
-      avplayError === "player_error_connection_failed";
-    if (this.hasPresentedPlaybackFrame && isTizenAvPlayConnectionFailure && this.scheduleTizenAvPlayConnectionErrorRetry?.()) {
+      ((mediaErrorCode === 2 &&
+        (avplayError === "player_error_connection_failed" || avplayError === "player_error_backend_disconnected")) ||
+        avplayError === "player_error_generic");
+    if (this.hasPresentedPlaybackFrame && isTizenAvPlayRecoverableMidPlaybackError && this.scheduleTizenAvPlayConnectionErrorRetry?.()) {
       return;
     }
 
+    if (this.tryServerPlaybackFallback?.(currentSourceCandidate)) return;
     this.markPlaybackSourceFailed(this.activePlaybackUrl);
 
     this.clearPlaybackStallGuard();

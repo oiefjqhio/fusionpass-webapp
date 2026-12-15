@@ -130,8 +130,8 @@ edit(f'{J}/app.js', [
 # autoplayed trailer took over the tab ("Press back to return to details", no Back button) and a click
 # on Play restarted it, so nothing could be played. The trailer button still plays one on request.
 edit(f'{J}/ui/screens/detail/metaDetailsScreenMethods-17-capture-detail-focus.js', [
-    ('        this.shouldSuppressTrailerAutoplay() ||\n        !PlayerSettingsStore.get().trailerAutoplay\n',
-     '        this.shouldSuppressTrailerAutoplay() ||\n        true || // Fusion Pass: never on the web (the synced setting stays as the TV/phone left it)\n        !PlayerSettingsStore.get().trailerAutoplay\n'),
+    ('        this.shouldSuppressTrailerAutoplay()\n      ) {\n        return;\n',
+     '        this.shouldSuppressTrailerAutoplay() ||\n        true // Fusion Pass: never on the web (the synced setting stays as the TV/phone left it)\n      ) {\n        return;\n'),
 ])
 edit(f'{J}/ui/screens/player/playerScreenMethods-51-get-startup-preferred-subtitle-language-targets.js', [
     ('        if (configured === "system" || configured === "device") {\n          return primaryPreference ? systemLanguage : "";\n        }\n',
@@ -146,14 +146,15 @@ edit(f'{J}/ui/screens/settings/settingsScreenHelpers-02-available-languages.js',
 edit(f'{J}/data/local/playerSettingsStore.js', [
     ('  preferredAudioLanguage: "system",\n', '  preferredAudioLanguage: "fpauto", // Fusion Pass: same value as the apps (settings sync)\n'),
 ])
-edit(f'{J}/ui/screens/settings/settingsScreenPlaybackMarkup-02-audio.js', [
+edit(f'{J}/ui/screens/settings/settingsLayoutMarkup.js', [
+    ("  const trailerAutoplayEnabled = Boolean(model.player?.trailerAutoplay);\n",
+     "  const trailerAutoplayEnabled = false; // Fusion Pass: no trailer autoplay on the web\n"),
     ("""            ${this.renderToggleRow({
-              focusKey: "playback:trailer",
+              focusKey: "layout:detail:trailerAutoplay",
               title: t("settings.playback.autoplayTrailer.title"),
               subtitle: t("settings.playback.autoplayTrailer.subtitle"),
-              checked: Boolean(model.player.trailerAutoplay)
+              checked: trailerAutoplayEnabled
             })}
-            ${model.player.trailerAutoplay ? this.renderActionRow({ focusKey: "playback:trailerDelay", title: t("audio_trailer_delay"), subtitle: t("audio_trailer_delay_sub", {}, "Delay before trailer playback starts"), value: `${model.player.trailerDelaySeconds ?? 7}s` }) : ""}
 """, """            ${"" /* Fusion Pass: no trailer autoplay setting */}
 """),
 ])

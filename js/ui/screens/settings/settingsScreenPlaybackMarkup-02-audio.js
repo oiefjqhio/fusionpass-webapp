@@ -5,7 +5,6 @@ export function renderPlaybackAudioBody(model) {
   const { t, labelForPlaybackLanguage } = internals;
   return `
           <div class="settings-stack">
-            ${"" /* Fusion Pass: no trailer autoplay setting */}
             ${this.renderActionRow({
               focusKey: "playback:audioLanguage",
               title: t("settings.playback.preferredAudio.title"),

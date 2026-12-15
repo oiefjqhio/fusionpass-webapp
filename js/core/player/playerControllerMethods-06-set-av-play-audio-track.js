@@ -57,6 +57,10 @@ export function createPlayerControllerMethods06() {
         }
         this.pendingAvPlayAudioTrackIndex = -1;
         this.selectedAvPlayAudioTrackIndex = targetIndex;
+        // No seek resync after an in-playback switch: unlike ExoPlayer's exact
+        // seek, Tizen AVPlay seekTo() settles on a keyframe, so a 1 ms rewind
+        // moves playback forward by up to a whole GOP (#1991). The pre-start
+        // resync in startPreparedAvPlayPlayback() still runs before play().
         this.syncAvPlayTrackInfo({ force: true });
         this.emitVideoEvent("avplaytrackschanged", { playbackEngine: this.playbackEngine });
         setTimeout(() => {
@@ -98,6 +102,10 @@ export function createPlayerControllerMethods06() {
         return false;
       }
 
+      if (this.avplaySeekInFlight) {
+        return false;
+      }
+
       const avplay = this.getAvPlay();
       if (!avplay || typeof avplay.setSelectTrack !== "function") {
         return false;
@@ -134,15 +142,21 @@ export function createPlayerControllerMethods06() {
         return false;
       }
 
+      // Before PLAYING setSelectTrack cannot run (the startup audio gate can hold
+      // READY for many seconds), so the selection waits instead of expiring.
+      if (!isValidAvPlayAudioTrackSelectionState(this.getAvPlayState())) {
+        return false;
+      }
+      if (this.applyPendingAvPlayAudioTrackSelection()) {
+        return true;
+      }
       const deadline = Number(this.desiredAvPlayAudioTrackUntil || 0);
       if (deadline > 0 && Date.now() >= deadline) {
         this.pendingAvPlayAudioTrackIndex = -1;
-        return false;
       }
-
-      return this.applyPendingAvPlayAudioTrackSelection();
+      return false;
     },
-    nudgeAvPlayAfterTrackSwitch() {
+    nudgeAvPlayAfterTrackSwitch({ allowZero = false } = {}) {
       if (this.avplaySeekInFlight) {
         return;
       }
@@ -152,14 +166,15 @@ export function createPlayerControllerMethods06() {
       }
       try {
         const currentMs = Math.max(0, Number(avplay.getCurrentTime?.() || this.avplayCurrentTimeMs || 0));
-        if (Number.isFinite(currentMs) && currentMs > 0) {
+        const canNudge = Number.isFinite(currentMs) && (currentMs > 0 || (allowZero && Number(this.avplayDurationMs || 0) > 0));
+        if (canNudge) {
           this.seekAvPlayTo(Math.max(0, currentMs - 1), { emitEvents: false });
         }
       } catch (_) {
         // Track switching is still valid without a seek nudge.
       }
     },
-    setAvPlaySubtitleTrack(trackIndex, { renderMode = this.avplaySubtitleRenderMode } = {}) {
+    setAvPlaySubtitleTrack(trackIndex, { renderMode = this.avplaySubtitleRenderMode, keepSilent = false } = {}) {
       if (!this.isUsingAvPlay()) {
         return false;
       }
@@ -172,6 +187,7 @@ export function createPlayerControllerMethods06() {
       const selectionToken = Number(this.avplaySubtitleSelectionToken || 0) + 1;
       this.avplaySubtitleSelectionToken = selectionToken;
       this.avplaySubtitleRenderMode = normalizeAvPlaySubtitleRenderMode(renderMode);
+      this.avplaySubtitleKeepSilent = Boolean(keepSilent);
       // AVPlay can keep reporting the previous TEXT index after subtitles were
       // hidden. Match Android's explicit TEXT re-enable by forcing only the
       // bounded retries that return from Off/an addon to a built-in track.
@@ -247,7 +263,8 @@ export function createPlayerControllerMethods06() {
         if (
           !this.trySelectAvPlaySubtitleTrackIndex(canonicalIndex, {
             reactivate: shouldForceSubtitleReactivation,
-            renderMode: this.avplaySubtitleRenderMode
+            renderMode: this.avplaySubtitleRenderMode,
+            keepSilent: this.avplaySubtitleKeepSilent
           })
         ) {
           throw new Error("setSelectTrack failed");
@@ -278,7 +295,8 @@ export function createPlayerControllerMethods06() {
           }
           this.retryAvPlaySubtitleTrackSelection(canonicalIndex, {
             force: shouldForceSubtitleReactivation,
-            renderMode: this.avplaySubtitleRenderMode
+            renderMode: this.avplaySubtitleRenderMode,
+            keepSilent: this.avplaySubtitleKeepSilent
           });
           this.syncAvPlayTrackInfo({ force: true });
           this.emitVideoEvent("avplaytrackschanged", { playbackEngine: this.playbackEngine });
@@ -307,7 +325,8 @@ export function createPlayerControllerMethods06() {
         if (
           !this.retryAvPlaySubtitleTrackSelection(canonicalIndex, {
             force: pendingReactivation,
-            renderMode: this.avplaySubtitleRenderMode
+            renderMode: this.avplaySubtitleRenderMode,
+            keepSilent: this.avplaySubtitleKeepSilent
           })
         ) {
           throw new Error("setSelectTrack failed");

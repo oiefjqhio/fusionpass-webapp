@@ -3,6 +3,7 @@ import { spawn } from "node:child_process";
 import { constants as fsConstants } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { build as esbuildBuild, transform as esbuildTransform } from "esbuild";
 import JSZip from "jszip";
 import { readAppMetadata, syncVersionFiles } from "./appMetadata.mjs";
 import { compatibilityPolicy } from "./compatibilityPolicy.mjs";
@@ -27,6 +28,8 @@ const tizenEngineFsServiceRelativePath = "services/tizen/enginefs-service.js";
 const tizenEngineFsRuntimeDirRelativePath = "services/tizen/runtime";
 const tizenPluginServiceRelativePath = "services/tizen/plugin-service.js";
 const tizenPluginServiceSourceRelativePath = "services/plugin-http.cjs";
+// Mozilla root store for the Node 4 service runtime of Tizen 5.5 (see plugin-http.cjs).
+const tizenPluginServiceCaRelativePath = "services/plugin-ca.pem";
 const tizenEngineFsServicePort = 2710;
 const tizenPluginServicePort = 2711;
 
@@ -68,6 +71,8 @@ async function pathExists(filePath) {
 async function assertDistExists() {
   try {
     await access(path.join(distDir, "app.bundle.js"), fsConstants.R_OK);
+    await access(path.join(distDir, "app.bundle.legacy.js"), fsConstants.R_OK);
+    await access(path.join(distDir, "core-js.legacy.bundle.js"), fsConstants.R_OK);
   } catch {
     throw new Error(`Build output not found at ${distDir}. Run "npm run build" first.`);
   }
@@ -182,7 +187,9 @@ ${pluginServiceBridge}  <link rel="stylesheet" href="css/bundle.css" />
 </head>
 <body>
   <script src="boot-guard.js"></script>
-  <script src="core-js.bundle.js" onerror="window.NuvioBootGuard &amp;&amp; window.NuvioBootGuard.scriptFailed(this.src)"></script>
+  <!-- Deferred like main.js: keeps document order (core-js runs before main.js
+       loads the app bundle) without parser-blocking first paint on single-core TVs. -->
+  <script>window.NuvioBootGuard.writeCoreJsScript(true);</script>
   <script defer src="main.js" onerror="window.NuvioBootGuard &amp;&amp; window.NuvioBootGuard.scriptFailed(this.src)"></script>
 </body>
 </html>
@@ -197,8 +204,8 @@ function buildMainJs({ packageId, includeEngineFsService, includePluginService }
   const compatibilityOptions = JSON.stringify({
     platform: "tizen",
     minVersion: Number.parseInt(compatibilityPolicy.tizenRequiredVersion, 10),
-    minChrome: compatibilityPolicy.chromiumVersion,
-    requiredLabel: `Samsung Tizen ${compatibilityPolicy.tizenRequiredVersion}+ · Chromium ${compatibilityPolicy.chromiumVersion}+ (${compatibilityPolicy.tizenSupportYear}+)`
+    minChrome: compatibilityPolicy.legacyChromiumVersion,
+    requiredLabel: `Samsung Tizen ${compatibilityPolicy.tizenRequiredVersion}+ · Chromium ${compatibilityPolicy.legacyChromiumVersion}+ (${compatibilityPolicy.tizenSupportYear}+)`
   });
   return `window.__NUVIO_PLATFORM__ = "tizen";
 window.__NUVIO_TIZEN_ENGINEFS_SERVICE_ENABLED__ = ${includeEngineFsService};
@@ -208,9 +215,13 @@ window.__NUVIO_TIZEN_PLUGIN_SERVICE_ID__ = ${JSON.stringify(configuredPluginServ
 
 var tvInput = window.tizen && window.tizen.tvinputdevice;
 if (tvInput && typeof tvInput.registerKey === "function") {
+  // Registered once here, before the app bundle loads, so the keys work during
+  // the compatibility gate. The Tizen adapter skips its own registration when
+  // this flag is set (the two lists used to overlap on eight media keys).
   [
     "Back",
     "Return",
+    "Info",
     "MediaPlay",
     "MediaPause",
     "MediaPlayPause",
@@ -224,6 +235,7 @@ if (tvInput && typeof tvInput.registerKey === "function") {
       tvInput.registerKey(keyName);
     } catch (_) {}
   });
+  window.__NUVIO_TIZEN_MEDIA_KEYS_REGISTERED__ = true;
 }
 
 function loadScript(src) {
@@ -244,8 +256,8 @@ function loadScript(src) {
 
 function startNuvioApp() {
   loadScript("nuvio.env.js");
-  loadScript("assets/libs/qrcode-generator.js");
-  loadScript("app.bundle.js");
+  // assets/libs/qrcode-generator.js is loaded on demand by the QR screens.
+  loadScript(window.NuvioBootGuard.resolveAppBundle());
 }
 
 if (window.NuvioBootGuard && typeof window.NuvioBootGuard.runCompatibilityGate === "function") {
@@ -268,17 +280,52 @@ async function stageTizenEngineFsService() {
       path.join(rootDir, "services", "tizen", "runtime"),
       path.join(stagingDir, tizenEngineFsRuntimeDirRelativePath),
       { recursive: true }
+    ),
+    // The media and subtitle readers verify HTTPS against these roots on
+    // Node 4.4.3 (#1984), also when the plugin service is not packaged.
+    cp(
+      path.join(rootDir, tizenPluginServiceCaRelativePath),
+      path.join(stagingDir, tizenPluginServiceCaRelativePath)
     )
   ]);
   // The source runtime keeps a small alias so it can be tested in-place. A
-  // Tizen package must contain the actual parser because the webOS source tree
-  // is not part of the WGT.
-  await cp(
+  // Tizen package must contain the transpiled ES5/Node 4-compatible parser
+  // because Tizen 5.0/5.5 runs EngineFS on legacy Node and the webOS source
+  // tree is not part of the WGT.
+  const bitmapSubtitlesSource = await readFile(
     path.join(rootDir, "services", "webos", "src", "bitmapSubtitles.js"),
+    "utf8"
+  );
+  const transpiledParser = await esbuildTransform(bitmapSubtitlesSource, {
+    loader: "js",
+    target: "es2015",
+    format: "cjs"
+  });
+  await writeFile(
     path.join(
       stagingDir,
       `${tizenEngineFsRuntimeDirRelativePath}/embedded-text-subtitle-parser.cjs`
-    )
+    ),
+    transpiledParser.code,
+    "utf8"
+  );
+  // DTS/TrueHD to AC3 conversion shares the webOS service module. Tizen 5.0
+  // runs it on Node 4.4.3: keep ES2015 and lower what that Node cannot parse.
+  await esbuildBuild({
+    entryPoints: [path.join(rootDir, "services", "webos", "src", "audioTranscode.js")],
+    outfile: path.join(stagingDir, `${tizenEngineFsRuntimeDirRelativePath}/audio-transcode.cjs`),
+    bundle: true,
+    platform: "node",
+    format: "cjs",
+    target: "es2015",
+    supported: { "default-argument": false, destructuring: false, "rest-argument": false },
+    banner: { js: '"use strict";' },
+    logLevel: "silent"
+  });
+  await cp(
+    path.join(rootDir, "services", "webos", "runtime", "dts"),
+    path.join(stagingDir, `${tizenEngineFsRuntimeDirRelativePath}/dts`),
+    { recursive: true }
   );
 }
 
@@ -296,6 +343,10 @@ async function stageTizenPluginService() {
     cp(
       path.join(rootDir, tizenPluginServiceSourceRelativePath),
       path.join(stagingDir, tizenPluginServiceSourceRelativePath)
+    ),
+    cp(
+      path.join(rootDir, tizenPluginServiceCaRelativePath),
+      path.join(stagingDir, tizenPluginServiceCaRelativePath)
     )
   ]);
 }
@@ -325,7 +376,12 @@ async function stagePackage({
     copyDistFolder("css"),
     copyDistFolder("res"),
     cp(path.join(distDir, "app.bundle.js"), path.join(stagingDir, "app.bundle.js")),
+    cp(path.join(distDir, "app.bundle.legacy.js"), path.join(stagingDir, "app.bundle.legacy.js")),
     cp(path.join(distDir, "core-js.bundle.js"), path.join(stagingDir, "core-js.bundle.js")),
+    cp(
+      path.join(distDir, "core-js.legacy.bundle.js"),
+      path.join(stagingDir, "core-js.legacy.bundle.js")
+    ),
     cp(path.join(distDir, "boot-guard.js"), path.join(stagingDir, "boot-guard.js")),
     cp(path.join(distDir, "youtube-proxy.html"), path.join(stagingDir, "youtube-proxy.html")),
     cp(path.join(rootDir, "assets", "images", "tizenIcon.png"), path.join(stagingDir, "icon.png")),
@@ -357,6 +413,8 @@ async function stagePackage({
     )
   ]);
   await pruneCssFileForPlatform(path.join(stagingDir, "css", "bundle.css"), "tizen");
+  // webOS-only library; nothing in the Tizen package references it.
+  await rm(path.join(stagingDir, "assets", "libs", "webOSTV.js"), { force: true });
   if (includeEngineFsService) {
     await stageTizenEngineFsService();
   }
@@ -375,6 +433,12 @@ async function stagePackage({
 
   if (await pathExists(path.join(distDir, "app.bundle.js.map"))) {
     await cp(path.join(distDir, "app.bundle.js.map"), path.join(stagingDir, "app.bundle.js.map"));
+  }
+  if (await pathExists(path.join(distDir, "app.bundle.legacy.js.map"))) {
+    await cp(
+      path.join(distDir, "app.bundle.legacy.js.map"),
+      path.join(stagingDir, "app.bundle.legacy.js.map")
+    );
   }
 }
 
@@ -603,13 +667,24 @@ function requiredTizenServiceFiles({
           `${tizenEngineFsRuntimeDirRelativePath}/media-http.cjs`,
           `${tizenEngineFsRuntimeDirRelativePath}/playback-proxy-patch.cjs`,
           `${tizenEngineFsRuntimeDirRelativePath}/proxy-redirect-report-patch.cjs`,
+          `${tizenEngineFsRuntimeDirRelativePath}/playback-user-agent-fallback-patch.cjs`,
           `${tizenEngineFsRuntimeDirRelativePath}/tx3g-subtitle-parser.cjs`,
           `${tizenEngineFsRuntimeDirRelativePath}/tx3g-subtitle-service.cjs`,
-          `${tizenEngineFsRuntimeDirRelativePath}/embedded-text-subtitle-parser.cjs`
+          `${tizenEngineFsRuntimeDirRelativePath}/embedded-text-subtitle-parser.cjs`,
+          `${tizenEngineFsRuntimeDirRelativePath}/audio-transcode.cjs`,
+          `${tizenEngineFsRuntimeDirRelativePath}/legacy-trusted-ca.cjs`,
+          tizenPluginServiceCaRelativePath,
+          `${tizenEngineFsRuntimeDirRelativePath}/dts/ffmpeg-core.js`,
+          `${tizenEngineFsRuntimeDirRelativePath}/dts/ffmpeg-core.wasm`,
+          `${tizenEngineFsRuntimeDirRelativePath}/dts/worker.js`
         ]
       : []),
     ...(requirePluginService
-      ? [tizenPluginServiceRelativePath, tizenPluginServiceSourceRelativePath]
+      ? [
+          tizenPluginServiceRelativePath,
+          tizenPluginServiceSourceRelativePath,
+          tizenPluginServiceCaRelativePath
+        ]
       : [])
   ];
 }
