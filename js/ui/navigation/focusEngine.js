@@ -84,7 +84,7 @@ export const FocusEngine = {
     window.addEventListener("blur", this.boundResetActiveKeys);
     document.addEventListener("visibilitychange", this.boundResetActiveKeysWhenHidden);
     document.addEventListener("webkitvisibilitychange", this.boundResetActiveKeysWhenHidden);
-    if (Platform.isWebOS()) {
+    if (fpPointerRemote()) {
       document.addEventListener("mousemove", this.boundHandlePointerMove, true);
       document.addEventListener("pointermove", this.boundHandlePointerMove, true);
       document.addEventListener("click", this.boundHandlePointerClick, true);

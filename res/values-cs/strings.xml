@@ -425,7 +425,7 @@
     <string name="supporters_contributors_donate_copy">Fusion Pass zůstane zdarma a open source. Pokud chcete projekt podpořit, můžete pomoci pokrýt čas a infrastrukturu za ním.</string>
     <string name="supporters_contributors_donate_button">Přispět Fusion Pass</string>
     <string name="supporters_contributors_qr_title">Naskenujte pro darování</string>
-    <string name="supporters_contributors_qr_subtitle">Otevřete odkaz na telefonu a podpořte Nuvio.</string>
+    <string name="supporters_contributors_qr_subtitle">Otevřete odkaz na telefonu a podpořte Fusion Pass.</string>
     <string name="supporters_contributors_qr_hint">Namiřte fotoaparát na QR kód nebo použijte tlačítko níže.</string>
     <string name="supporters_contributors_back_button">Zpět na podrobnosti</string>
     <string name="supporters_tab">Podporovatelé</string>
@@ -2324,7 +2324,7 @@
 <string name="server_options_title">Možnosti serveru</string>
 <string name="server_options_content_description">Možnosti serveru</string>
 <string name="server_options_custom_active">Připojeno k vlastnímu serveru</string>
-<string name="server_options_official_active">Využití oficiálního serveru Nuvio</string>
+<string name="server_options_official_active">Využití oficiálního serveru Fusion Pass</string>
 <string name="server_options_connect_custom">Připojit se k vlastnímu serveru</string>
 <string name="server_options_change_custom">Připojit se k jinému serveru</string>
 <string name="server_options_use_official">Použijte oficiální server</string>
@@ -2385,7 +2385,7 @@
     <string name="auth_qr_terms_prefix">Registrací / přihlášením souhlasím s</string>
     <string name="auth_qr_terms_link">Podmínkami</string>
     <string name="auth_qr_manual_instruction">Nebo přejděte na %1$s a zadejte</string>
-    <string name="unsupported_device_warning">Nuvio TV můžete přesto zkusit spustit, ale aplikace nemusí na tomto televizoru fungovat správně. Tato konfigurace není oficiálně podporována.</string>
+    <string name="unsupported_device_warning">Fusion Pass můžete přesto zkusit spustit, ale aplikace nemusí na tomto televizoru fungovat správně. Tato konfigurace není oficiálně podporována.</string>
     <string name="unsupported_device_try_anyway">Přesto spustit</string>
 
     <string name="player_post_play_because">Protože jste sledovali %1$s</string>
@@ -2770,10 +2770,10 @@
     <string name="debug_console_tizen_subtitle_capture_stop">Zastavit zachycování titulků v systému Tizen</string>
     <string name="supporters_level_supporter">Supporter</string>
     <string name="supporters_level_supporter_plus">Supporter+</string>
-    <string name="supporters_since">Podpora Nuvio od %1$s</string>
-    <string name="supporters_since_unknown">S hrdostí podporujeme Nuvio</string>
-    <string name="supporter_membership_title">Členství v programu Nuvio Supporter</string>
-    <string name="supporter_membership_description">Podpora Nuvio pomáhá pokrýt náklady na infrastrukturu a průběžný vývoj, přičemž základní funkce zůstávají pro všechny zdarma.</string>
+    <string name="supporters_since">Podpora Fusion Pass od %1$s</string>
+    <string name="supporters_since_unknown">S hrdostí podporujeme Fusion Pass</string>
+    <string name="supporter_membership_title">Členství v programu Fusion Pass Supporter</string>
+    <string name="supporter_membership_description">Podpora Fusion Pass pomáhá pokrýt náklady na infrastrukturu a průběžný vývoj, přičemž základní funkce zůstávají pro všechny zdarma.</string>
     <string name="supporter_membership_view">Zobrazit členství</string>
     <string name="supporter_membership_manage">Správa členství</string>
     <string name="supporter_membership_refresh">Obnovit</string>
@@ -2786,7 +2786,7 @@
     <string name="supporter_membership_tier_supporter">Supporter</string>
     <string name="supporter_membership_tier_supporter_plus">Supporter Plus</string>
     <string name="supporter_membership_connected_title">Patreon je připojen</string>
-    <string name="supporter_membership_connected_description">Na tomto účtu Patreon nebyl nalezen žádný aktivní tarif Nuvio. Prohlédněte si dostupné možnosti nebo stránku obnovte po změně svého členství na Patreonu.</string>
+    <string name="supporter_membership_connected_description">Na tomto účtu Patreon nebyl nalezen žádný aktivní tarif Fusion Pass. Prohlédněte si dostupné možnosti nebo stránku obnovte po změně svého členství na Patreonu.</string>
     <string name="supporter_membership_scan_support">Naskenujte a zobrazte členství</string>
     <string name="supporter_membership_scan_support_description">Otevřete na svém telefonu stránku Členství v programu Supporter.</string>
     <string name="supporter_membership_scan_manage">Naskenujte a spravujte členství</string>
@@ -2817,7 +2817,7 @@
     <string name="profile_editor_tab_avatar">Avatar</string>
     <string name="profile_editor_tab_background">Souvislosti</string>
     <string name="profile_choose_background">Vybrat pozadí profilu</string>
-    <string name="profile_background_member_note">Vlastní URL adresy pozadí lze nastavit ve webovém panelu Nuvio.</string>
+    <string name="profile_background_member_note">Vlastní URL adresy pozadí lze nastavit ve webovém panelu Fusion Pass.</string>
     <string name="profile_background_normal">Normální</string>
     <string name="profile_background_custom">Vlastní</string>
     <string name="p2p_resolving_stream">Řešení P2P streamu</string>
@@ -3041,8 +3041,8 @@
     <string name="tracking_status_connected">Připojeno</string>
     <string name="tracking_status_disconnected">Není připojeno</string>
     <string name="tracking_status_waiting">Čeká se na schválení</string>
-    <string name="tracking_watch_progress_dialog_subtitle">Vyberte službu, ze které Nuvio načítá průběh pro obnovení přehrávání a sekci Pokračovat ve sledování. Scrobbling zůstane aktivní pro všechny připojené služby.</string>
-    <string name="tracking_library_source_dialog_subtitle">Vyberte službu, kterou Nuvio načítá pro vaši knihovnu. Přehrávání se zaznamenává do všech připojených služeb.</string>
+    <string name="tracking_watch_progress_dialog_subtitle">Vyberte službu, ze které Fusion Pass načítá průběh pro obnovení přehrávání a sekci Pokračovat ve sledování. Scrobbling zůstane aktivní pro všechny připojené služby.</string>
+    <string name="tracking_library_source_dialog_subtitle">Vyberte službu, kterou Fusion Pass načítá pro vaši knihovnu. Přehrávání se zaznamenává do všech připojených služeb.</string>
     <string name="tracking_trakt_features_title">Funkce Traktu</string>
     <string name="tracking_simkl_anime_id_title">Předvolba ID anime</string>
     <string name="tracking_simkl_anime_id_subtitle">Určuje, jak jsou identifikovány anime seriály.</string>
@@ -3054,14 +3054,14 @@
     <string name="simkl_visit">Navštivte Simkl</string>
     <string name="simkl_sync_info_action">Jak funguje synchronizace</string>
     <string name="simkl_sync_info_title">Jak funguje synchronizace vSimkl</string>
-    <string name="simkl_sync_info_description">Nuvio automaticky kontroluje Simkl maximálně jednou za %1$d minut. Zobrazení změn provedených prostřednictvím jiné aplikace nebo webových stránek Simkl může trvat právě tak dlouho.</string>
+    <string name="simkl_sync_info_description">Fusion Pass automaticky kontroluje Simkl maximálně jednou za %1$d minut. Zobrazení změn provedených prostřednictvím jiné aplikace nebo webových stránek Simkl může trvat právě tak dlouho.</string>
     <string name="simkl_sync_info_activity">Při každém obnovení se nejprve zkontroluje, zda Simkl hlásí nějaké změny, a stáhnou se pouze aktualizace.</string>
-    <string name="simkl_sync_info_manual">Změny provedené v aplikaci Nuvio se okamžitě odesílají do aplikace Simkl. Použijte funkci „Synchronizovat nyní“, abyste si změny na vzdáleném zařízení mohli prohlédnout dříve.</string>
+    <string name="simkl_sync_info_manual">Změny provedené v aplikaci Fusion Pass se okamžitě odesílají do aplikace Simkl. Použijte funkci „Synchronizovat nyní“, abyste si změny na vzdáleném zařízení mohli prohlédnout dříve.</string>
     <string name="simkl_sync_info_library_statuses">Pořady zařazené v seznamech „On Hold“ (Pozastaveno) nebo „Dropped“ (Odstraněno) v aplikaci Simkl jsou skryty v sekci „Pokračovat ve sledování“.</string>
     <string name="simkl_sync_info_docs">Přečtěte si průvodce synchronizací Simkl</string>
     <string name="simkl_status_syncing">Synchronizace Simkl…</string>
     <string name="tracking_accounts_subtitle">Připojení a správa služeb pro sledování</string>
-    <string name="tracking_sources_subtitle">Vyberte, odkud má Nuvio načítat vaši knihovnu, a sledujte průběh. Přehrávání se zaznamenává do všech připojených služeb.</string>
+    <string name="tracking_sources_subtitle">Vyberte, odkud má Fusion Pass načítat vaši knihovnu, a sledujte průběh. Přehrávání se zaznamenává do všech připojených služeb.</string>
     <string name="tracking_trakt_features_subtitle">Historie, recenze a doporučení specifické pro Trakt</string>
     <string name="tracking_simkl_features_title">Funkce Simkl</string>
     <string name="tracking_simkl_features_subtitle">Nastavení specifická pro Simkl</string>
@@ -3110,7 +3110,7 @@
     <string name="audio_trailer_delay_sub">Zpoždění před spuštěním přehrávání upoutávky</string>
     <string name="sub_secondary_lang_sub">Náhradní jazyk, pokud není k dispozici preferovaný jazyk</string>
     <string name="trakt_manual_code_description">Zde se zobrazí kód pro ruční aktivaci. QR kód není vyžadován.</string>
-    <string name="licenses_attributions_simkl_body">Nuvio se připojuje k Simkl za účelem ověření účtu, správy seznamů sledovaných položek, historie sledování, průběhu přehrávání a scrobblování. Údaje o sledovaných filmech, televizních pořadech a anime poskytuje Simkl. Nuvio není s Simkl nijak spojen ani jím podporován.</string>
+    <string name="licenses_attributions_simkl_body">Fusion Pass se připojuje k Simkl za účelem ověření účtu, správy seznamů sledovaných položek, historie sledování, průběhu přehrávání a scrobblování. Údaje o sledovaných filmech, televizních pořadech a anime poskytuje Simkl. Fusion Pass není s Simkl nijak spojen ani jím podporován.</string>
     <string name="licenses_attributions_simkl_title">Simkl</string>
     <string name="layout_episode_ratings">Hodnocení epizod</string>
     <string name="layout_episode_ratings_sub">Vyberte, která hodnocení epizod budou viditelná.</string>
@@ -3124,7 +3124,7 @@
     <string name="player_post_play_manual_subtitle">Přehrát</string>
     <string name="player_audio_dts_conversion_warning">Zvuk ve formátu DTS nemusí na tomto televizoru fungovat, protože pro tuto zvukovou stopu není k dispozici automatická konverze.</string>
     <string name="player_audio_conversion_warning">Zvuk na tomto televizoru nemusí fungovat, protože pro tuto stopu není k dispozici automatická konverze.</string>
-    <string name="addon_remote_title">Nuvio TV – Správa doplňků</string>
+    <string name="addon_remote_title">Fusion Pass – Správa doplňků</string>
     <string name="addon_remote_signed_in">Přihlášeno. Změny v doplňcích a domovském katalogu lze synchronizovat prostřednictvím webového synchronizačního backendu.</string>
     <string name="addon_remote_signed_out">Odhlášeno. Změny se uloží pouze v tomto prohlížeči, pokud se na tomto telefonu nepřihlásíte.</string>
     <string name="addon_remote_checking_account">Kontrola stavu účtu...</string>

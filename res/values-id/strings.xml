@@ -489,7 +489,7 @@
     <string name="supporters_contributors_donate_copy">Fusion Pass akan tetap gratis dan open source. Jika Anda ingin mendukung proyek ini, Anda bisa membantu menutup waktu dan infrastruktur di baliknya.</string>
     <string name="supporters_contributors_donate_button">Donasi ke Fusion Pass</string>
     <string name="supporters_contributors_qr_title">Pindai untuk donasi</string>
-    <string name="supporters_contributors_qr_subtitle">Buka tautannya di ponsel Anda untuk mendukung Nuvio.</string>
+    <string name="supporters_contributors_qr_subtitle">Buka tautannya di ponsel Anda untuk mendukung Fusion Pass.</string>
     <string name="supporters_contributors_qr_hint">Arahkan kamera ke kode QR atau gunakan tombol di bawah.</string>
     <string name="supporters_contributors_back_button">Kembali ke detail</string>
     <string name="supporters_tab">Donatur</string>
@@ -1644,7 +1644,7 @@
     <string name="layout_selection_subtitle">Pilih tata letak layar beranda Anda</string>
     <string name="layout_selection_continue">Lanjutkan</string>
     <string name="update_title">Pembaruan Aplikasi</string>
-    <string name="update_installer_required">Gunakan Nuvio TV Installer untuk memperbarui aplikasi di TV Anda.</string>
+    <string name="update_installer_required">Gunakan Fusion Pass Installer untuk memperbarui aplikasi di TV Anda.</string>
     <string name="update_release_notes">Catatan rilis</string>
     <string name="update_release_notes_unavailable">Deskripsi rilis tidak tersedia.</string>
     <string name="update_downloading">Mengunduh pembaruan</string>
@@ -2411,7 +2411,7 @@
 <string name="server_options_title">Opsi server</string>
 <string name="server_options_content_description">Opsi server</string>
 <string name="server_options_custom_active">Terhubung ke server yang dihosting sendiri</string>
-<string name="server_options_official_active">Menggunakan server resmi Nuvio</string>
+<string name="server_options_official_active">Menggunakan server resmi Fusion Pass</string>
 <string name="server_options_connect_custom">Hubungkan ke server kustom</string>
 <string name="server_options_change_custom">Hubungkan ke server lain</string>
 <string name="server_options_use_official">Gunakan server resmi</string>
@@ -2472,7 +2472,7 @@
     <string name="auth_qr_terms_prefix">Dengan mendaftar / masuk, saya menyetujui</string>
     <string name="auth_qr_terms_link">Ketentuan</string>
     <string name="auth_qr_manual_instruction">Atau buka %1$s dan masukkan</string>
-    <string name="unsupported_device_warning">Anda tetap dapat mencoba memulai Nuvio TV, tetapi aplikasi mungkin tidak berfungsi dengan baik di TV ini. Konfigurasi ini tidak didukung secara resmi.</string>
+    <string name="unsupported_device_warning">Anda tetap dapat mencoba memulai Fusion Pass, tetapi aplikasi mungkin tidak berfungsi dengan baik di TV ini. Konfigurasi ini tidak didukung secara resmi.</string>
     <string name="unsupported_device_try_anyway">Coba tetap mulai</string>
 
     <string name="player_post_play_because">Karena Anda menonton %1$s</string>
@@ -2618,10 +2618,10 @@
     <string name="advanced_section_dv_diagnostics">Diagnostik DV</string>
     <string name="supporters_level_supporter">Pendukung</string>
     <string name="supporters_level_supporter_plus">Pendukung+</string>
-    <string name="supporters_since">Mendukung Nuvio sejak %1$s</string>
-    <string name="supporters_since_unknown">Dengan bangga mendukung Nuvio</string>
-    <string name="supporter_membership_title">Keanggotaan Pendukung Nuvio</string>
-    <string name="supporter_membership_description">Mendukung Nuvio membantu menutupi biaya infrastruktur dan pengembangan berkelanjutan sambil menjaga pengalaman inti tetap gratis untuk semua.</string>
+    <string name="supporters_since">Mendukung Fusion Pass sejak %1$s</string>
+    <string name="supporters_since_unknown">Dengan bangga mendukung Fusion Pass</string>
+    <string name="supporter_membership_title">Keanggotaan Pendukung Fusion Pass</string>
+    <string name="supporter_membership_description">Mendukung Fusion Pass membantu menutupi biaya infrastruktur dan pengembangan berkelanjutan sambil menjaga pengalaman inti tetap gratis untuk semua.</string>
     <string name="supporter_membership_view">Lihat Keanggotaan</string>
     <string name="supporter_membership_manage">Kelola keanggotaan</string>
     <string name="supporter_membership_refresh">Segarkan</string>
@@ -2634,7 +2634,7 @@
     <string name="supporter_membership_tier_supporter">Pendukung</string>
     <string name="supporter_membership_tier_supporter_plus">Pendukung Plus</string>
     <string name="supporter_membership_connected_title">Patreon terhubung</string>
-    <string name="supporter_membership_connected_description">Tidak ada tingkat Nuvio aktif yang ditemukan pada akun Patreon ini. Lihat opsi yang tersedia atau segarkan setelah mengubah keanggotaan Patreon Anda.</string>
+    <string name="supporter_membership_connected_description">Tidak ada tingkat Fusion Pass aktif yang ditemukan pada akun Patreon ini. Lihat opsi yang tersedia atau segarkan setelah mengubah keanggotaan Patreon Anda.</string>
     <string name="supporter_membership_scan_support">Pindai untuk melihat keanggotaan</string>
     <string name="supporter_membership_scan_support_description">Buka halaman Keanggotaan Pendukung di ponsel Anda.</string>
     <string name="supporter_membership_scan_manage">Pindai untuk mengelola keanggotaan</string>
@@ -2725,7 +2725,7 @@
     <string name="profile_editor_tab_avatar">Avatar</string>
     <string name="profile_editor_tab_background">Latar Belakang</string>
     <string name="profile_choose_background">Pilih Latar Belakang Profil</string>
-    <string name="profile_background_member_note">URL latar belakang kustom dapat diatur dari panel web Nuvio.</string>
+    <string name="profile_background_member_note">URL latar belakang kustom dapat diatur dari panel web Fusion Pass.</string>
     <string name="profile_background_normal">Normal</string>
     <string name="profile_background_custom">Kustom</string>
     <string name="p2p_resolving_stream">Memecahkan masalah streaming P2P</string>
@@ -3002,8 +3002,8 @@
     <string name="tracking_status_connected">Terhubung</string>
     <string name="tracking_status_disconnected">Tidak terhubung</string>
     <string name="tracking_status_waiting">Menunggu persetujuan</string>
-    <string name="tracking_watch_progress_dialog_subtitle">Pilih layanan yang dibaca Nuvio untuk melanjutkan dan Lanjutkan Menonton. Scrobbling tetap aktif untuk setiap layanan yang terhubung.</string>
-    <string name="tracking_library_source_dialog_subtitle">Pilih layanan yang dibaca Nuvio untuk Pustaka Anda. Pemutaran melakukan scrobble ke setiap layanan yang terhubung.</string>
+    <string name="tracking_watch_progress_dialog_subtitle">Pilih layanan yang dibaca Fusion Pass untuk melanjutkan dan Lanjutkan Menonton. Scrobbling tetap aktif untuk setiap layanan yang terhubung.</string>
+    <string name="tracking_library_source_dialog_subtitle">Pilih layanan yang dibaca Fusion Pass untuk Pustaka Anda. Pemutaran melakukan scrobble ke setiap layanan yang terhubung.</string>
     <string name="tracking_trakt_features_title">Fitur Trakt</string>
     <string name="tracking_simkl_anime_id_title">Preferensi ID Anime</string>
     <string name="tracking_simkl_anime_id_subtitle">Mengatur cara seri anime diidentifikasi. Memilih MAL atau Kitsu memberi setiap musim entrinya sendiri alih-alih dikelompokkan di bawah satu ID IMDB.</string>
@@ -3015,9 +3015,9 @@
     <string name="simkl_visit">Kunjungi Simkl</string>
     <string name="simkl_sync_info_action">Cara kerja sinkronisasi</string>
     <string name="simkl_sync_info_title">Cara kerja sinkronisasi Simkl</string>
-    <string name="simkl_sync_info_description">Nuvio otomatis memeriksa Simkl paling banyak sekali setiap %1$d menit. Perubahan yang dibuat melalui aplikasi lain atau situs Simkl mungkin memerlukan waktu selama itu untuk muncul.</string>
+    <string name="simkl_sync_info_description">Fusion Pass otomatis memeriksa Simkl paling banyak sekali setiap %1$d menit. Perubahan yang dibuat melalui aplikasi lain atau situs Simkl mungkin memerlukan waktu selama itu untuk muncul.</string>
     <string name="simkl_sync_info_activity">Setiap penyegaran terlebih dahulu memeriksa apakah Simkl melaporkan perubahan dan hanya mengunduh pembaruannya. Ini mengikuti aturan API Simkl, mengurangi penggunaan data yang tidak perlu, dan membantu menjaga stabilitas layanan.</string>
-    <string name="simkl_sync_info_manual">Perubahan yang dibuat di Nuvio langsung dikirim ke Simkl. Gunakan Sinkronkan sekarang kapan pun Anda ingin Nuvio memeriksa perubahan jarak jauh lebih cepat.</string>
+    <string name="simkl_sync_info_manual">Perubahan yang dibuat di Fusion Pass langsung dikirim ke Simkl. Gunakan Sinkronkan sekarang kapan pun Anda ingin Fusion Pass memeriksa perubahan jarak jauh lebih cepat.</string>
     <string name="simkl_sync_info_library_statuses">Acara yang ditempatkan di daftar Ditunda atau Dihentikan Simkl disembunyikan dari Lanjutkan Menonton. Acara tersebut tetap tersembunyi selama berada di salah satu daftar itu.</string>
     <string name="simkl_sync_info_docs">Baca panduan sinkronisasi Simkl</string>
     <string name="simkl_status_syncing">Menyinkronkan Simkl…</string>
@@ -3036,7 +3036,7 @@
     <string name="settings_style_zen_desc">Tata letak datar yang sederhana</string>
     <string name="settings_style_horizon_desc">Tab navigasi di bagian atas</string>
     <string name="tracking_accounts_subtitle">Hubungkan dan kelola layanan pelacakan</string>
-    <string name="tracking_sources_subtitle">Pilih tempat Nuvio membaca pustaka dan progres tontonan Anda. Pemutaran melakukan scrobble ke setiap layanan yang terhubung.</string>
+    <string name="tracking_sources_subtitle">Pilih tempat Fusion Pass membaca pustaka dan progres tontonan Anda. Pemutaran melakukan scrobble ke setiap layanan yang terhubung.</string>
     <string name="tracking_trakt_features_subtitle">Riwayat, ulasan, dan rekomendasi khusus Trakt</string>
     <string name="tracking_simkl_features_title">Fitur Simkl</string>
     <string name="tracking_simkl_features_subtitle">Pengaturan khusus Simkl</string>
@@ -3112,12 +3112,12 @@
     <string name="audio_trailer_delay_sub">Penundaan sebelum pemutaran cuplikan dimulai</string>
     <string name="sub_secondary_lang_sub">Bahasa cadangan jika bahasa pilihan tidak tersedia</string>
     <string name="trakt_manual_code_description">Kode aktivasi manual akan ditampilkan di sini. Tidak diperlukan kode QR.</string>
-    <string name="licenses_attributions_simkl_body">Nuvio terhubung ke Simkl untuk autentikasi akun, daftar tontonan, riwayat tontonan, progres pemutaran, dan scrobbling. Data pelacakan film, TV, dan anime disediakan oleh Simkl. Nuvio tidak berafiliasi dengan atau didukung oleh Simkl.</string>
+    <string name="licenses_attributions_simkl_body">Fusion Pass terhubung ke Simkl untuk autentikasi akun, daftar tontonan, riwayat tontonan, progres pemutaran, dan scrobbling. Data pelacakan film, TV, dan anime disediakan oleh Simkl. Fusion Pass tidak berafiliasi dengan atau didukung oleh Simkl.</string>
     <string name="licenses_attributions_simkl_title">Simkl</string>
     <string name="licenses_attributions_premiumize_title">Premiumize</string>
-    <string name="licenses_attributions_premiumize_body">Nuvio terhubung ke Premiumize untuk autentikasi akun, akses pustaka cloud, pemeriksaan cache, dan fitur pemutaran cloud. Nuvio tidak berafiliasi dengan atau didukung oleh Premiumize.</string>
+    <string name="licenses_attributions_premiumize_body">Fusion Pass terhubung ke Premiumize untuk autentikasi akun, akses pustaka cloud, pemeriksaan cache, dan fitur pemutaran cloud. Fusion Pass tidak berafiliasi dengan atau didukung oleh Premiumize.</string>
     <string name="licenses_attributions_torbox_title">TorBox</string>
-    <string name="licenses_attributions_torbox_body">Nuvio terhubung ke TorBox untuk autentikasi akun, akses pustaka cloud, pemeriksaan cache, dan fitur pemutaran cloud. Nuvio tidak berafiliasi dengan atau didukung oleh TorBox.</string>
+    <string name="licenses_attributions_torbox_body">Fusion Pass terhubung ke TorBox untuk autentikasi akun, akses pustaka cloud, pemeriksaan cache, dan fitur pemutaran cloud. Fusion Pass tidak berafiliasi dengan atau didukung oleh TorBox.</string>
     <string name="layout_episode_ratings">Rating Episode</string>
     <string name="layout_episode_ratings_sub">Pilih rating episode mana yang terlihat.</string>
     <string name="layout_ratings_show">Tampilkan</string>
@@ -3130,7 +3130,7 @@
     <string name="player_post_play_manual_subtitle">Putar</string>
     <string name="player_audio_dts_conversion_warning">Audio DTS mungkin tidak berfungsi di TV ini karena konversi otomatis tidak tersedia untuk trek ini.</string>
     <string name="player_audio_conversion_warning">Audio mungkin tidak berfungsi di TV ini karena konversi otomatis tidak tersedia untuk trek ini.</string>
-    <string name="addon_remote_title">Nuvio TV - Kelola Addons</string>
+    <string name="addon_remote_title">Fusion Pass - Kelola Addons</string>
     <string name="addon_remote_signed_in">Sudah masuk. Perubahan pada Addon, dan katalog beranda dapat dikirim melalui backend sinkronisasi web.</string>
     <string name="addon_remote_signed_out">Keluar. Perubahan hanya disimpan di browser ini kecuali Anda masuk kembali di ponsel ini.</string>
     <string name="addon_remote_checking_account">Memeriksa status akun...</string>

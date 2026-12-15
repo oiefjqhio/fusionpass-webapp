@@ -9,7 +9,7 @@ export function renderLayoutMarkup(model) {
   const isModernLayout = selectedLayout === "modern";
   const isModernLandscape = isModernLayout && Boolean(model.layout.modernLandscapePostersEnabled);
   const cardExpansionEnabled = Boolean(model.layout.focusedPosterBackdropExpandEnabled);
-  const trailerAutoplayEnabled = Boolean(model.player?.trailerAutoplay);
+  const trailerAutoplayEnabled = false; // Fusion Pass: no trailer autoplay on the web
   const showAutoplayRow = cardExpansionEnabled || isModernLandscape;
   const continueWatchingSortMode = String(model.layout.continueWatchingSortMode || "default");
   const continueWatchingSortLabel =
@@ -351,12 +351,7 @@ export function renderLayoutMarkup(model) {
               subtitle: t("layout_episode_ratings_sub", {}, "Choose which episode ratings are visible."),
               value: detailRatingsVisibilityLabel
             })}
-            ${this.renderToggleRow({
-              focusKey: "layout:detail:trailerAutoplay",
-              title: t("settings.playback.autoplayTrailer.title"),
-              subtitle: t("settings.playback.autoplayTrailer.subtitle"),
-              checked: trailerAutoplayEnabled
-            })}
+            ${"" /* Fusion Pass: no trailer autoplay setting */}
             ${
               trailerAutoplayEnabled
                 ? this.renderToggleRow({

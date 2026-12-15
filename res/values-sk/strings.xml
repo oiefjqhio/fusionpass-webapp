@@ -486,12 +486,12 @@
     <string name="action_none">Žiadne</string>
     <string name="action_close">Zavrieť</string>
     <string name="supporters_contributors_title">Podporovatelia a Prispievatelia</string>
-    <string name="supporters_contributors_subtitle">Ľudia podporujúci Nuvio a prispievatelia budujúci ho pre TV a mobil.</string>
+    <string name="supporters_contributors_subtitle">Ľudia podporujúci Fusion Pass a prispievatelia budujúci ho pre TV a mobil.</string>
     <string name="supporters_contributors_supporters_copy">Podporovatelia a darcovia pomáhajú posúvať projekt vpred, financujú infraštruktúru a vytvárajú priestor pre vývoj náročnejších funkcií.</string>
-    <string name="supporters_contributors_donate_copy">Nuvio zostane bezplatné a Open Source. Ak chcete podporiť projekt, môžete prispieť.</string>
-    <string name="supporters_contributors_donate_button">Prispieť Nuvio</string>
+    <string name="supporters_contributors_donate_copy">Fusion Pass zostane bezplatné a Open Source. Ak chcete podporiť projekt, môžete prispieť.</string>
+    <string name="supporters_contributors_donate_button">Prispieť Fusion Pass</string>
     <string name="supporters_contributors_qr_title">Naskenujte pre príspevok</string>
-    <string name="supporters_contributors_qr_subtitle">Otvorte odkaz v telefóne a podporte Nuvio.</string>
+    <string name="supporters_contributors_qr_subtitle">Otvorte odkaz v telefóne a podporte Fusion Pass.</string>
     <string name="supporters_contributors_qr_hint">Namierte kameru na QR kód alebo použite tlačidlo nižšie.</string>
     <string name="supporters_contributors_back_button">Späť na detaily</string>
     <string name="supporters_tab">Podporovatelia</string>
@@ -1663,7 +1663,7 @@
     <string name="layout_selection_subtitle">Vyberte rozloženie domovskej obrazovky</string>
     <string name="layout_selection_continue">Pokračovať</string>
     <string name="update_title">Aktualizácia aplikácie</string>
-    <string name="update_installer_required">Na aktualizáciu aplikácie v televízore použite Nuvio TV Installer.</string>
+    <string name="update_installer_required">Na aktualizáciu aplikácie v televízore použite Fusion Pass Installer.</string>
     <string name="update_release_notes">Poznámky k vydaniu</string>
     <string name="update_release_notes_unavailable">Popis vydania nie je k dispozícii.</string>
     <string name="update_downloading">Sťahuje sa aktualizácia</string>
@@ -2756,7 +2756,7 @@
     <string name="plugin_preserved_subtitle">Zachovaných je %1$d starších zdrojov a %2$d neznámych vzdialených riadkov, ale nikdy sa nespúšťajú ani neprepisujú.</string>
     <string name="plugin_security_note">Kód pluginu beží v obmedzenom Workeri. Sieť riadi služba TV priložená v balíku s verejnými cieľmi HTTP(S), limitmi veľkosti, časovými limitmi a zrušením; bez prístupu k úložisku TV alebo natívnym API.</string>
     <string name="plugin_default_supported_types">film/televízia</string>
-    <string name="settings.plugins.openSubtitle">Spravovať spustiteľných poskytovateľov Nuvio JS a zachované externé metadáta</string>
+    <string name="settings.plugins.openSubtitle">Spravovať spustiteľných poskytovateľov Fusion Pass JS a zachované externé metadáta</string>
     <string name="home.continueStatusWatchedPercent">Pozreté {{percent}} %</string>
     <string name="autoplay_post_play_recommendations">Odporúčania po prehratí</string>
     <string name="autoplay_post_play_recommendations_sub">Zobraziť odporúčania pred koncom filmov a seriálov.</string>
@@ -2775,7 +2775,7 @@
 <string name="server_options_title">Možnosti servera</string>
 <string name="server_options_content_description">Možnosti servera</string>
 <string name="server_options_custom_active">Pripojené k vlastnému serveru</string>
-<string name="server_options_official_active">Použitie oficiálneho servera Nuvio</string>
+<string name="server_options_official_active">Použitie oficiálneho servera Fusion Pass</string>
 <string name="server_options_connect_custom">Pripojiť k vlastnému serveru</string>
 <string name="server_options_change_custom">Pripojiť k inému serveru</string>
 <string name="server_options_use_official">Použiť oficiálny server</string>
@@ -2928,7 +2928,7 @@
     <string name="party_start_title">Sledovať spolu</string>
     <string name="party_start_description">Pozvite svojich priateľov. Každý prehráva z vlastných zdrojov a synchronizuje sa s ostatnými.</string>
     <string name="party_start_action">Spustiť spoločné sledovanie</string>
-    <string name="party_sign_in_required">Ak chcete používať spoločné sledovanie, prihláste sa do svojho účtu Nuvio.</string>
+    <string name="party_sign_in_required">Ak chcete používať spoločné sledovanie, prihláste sa do svojho účtu Fusion Pass.</string>
     <string name="party_unavailable">Spoločné sledovanie momentálne nie je k dispozícii.</string>
     <string name="party_experimental">Spoločné sledovanie je vo fáze testovania a nemusí fungovať podľa očakávaní.</string>
     <string name="party_code_label">Kód skupiny</string>
@@ -2996,7 +2996,7 @@
     <string name="party_share_unavailable">Tento stream nemožno zdieľať.</string>
     <string name="party_shared_by">Zdieľal používateľ %1$s</string>
     <string name="party_invite_scan">Naskenujte telefónom a pripojte sa</string>
-    <string name="party_invite_share">Alebo zdieľajte kód. Priatelia ho môžu zadať v sekcii Spoločné sledovanie v ľubovoľnej aplikácii Nuvio.</string>
+    <string name="party_invite_share">Alebo zdieľajte kód. Priatelia ho môžu zadať v sekcii Spoločné sledovanie v ľubovoľnej aplikácii Fusion Pass.</string>
     <string name="party_invite_qr">QR kód na pozvánku do spoločného sledovania</string>
     <string name="mdblist_tracking_description">Synchronizovať históriu sledovania a priebeh prehrávania naprieč zariadeniami</string>
     <string name="mdblist_status_syncing">Synchronizuje sa história sledovania a priebeh prehrávania…</string>
@@ -3056,10 +3056,10 @@
     <string name="advanced_section_dv_diagnostics">Diagnostika DV</string>
     <string name="supporters_level_supporter">Podporovateľ</string>
     <string name="supporters_level_supporter_plus">Podporovateľ+</string>
-    <string name="supporters_since">Podporuje Nuvio od %1$s</string>
-    <string name="supporters_since_unknown">Hrdý podporovateľ Nuvio</string>
-    <string name="supporter_membership_title">Členstvo podporovateľa Nuvio</string>
-    <string name="supporter_membership_description">Podpora aplikácie Nuvio pomáha pokrývať náklady na infraštruktúru a nepretržitý vývoj, pričom základné funkcie ostávajú pre všetkých zadarmo.</string>
+    <string name="supporters_since">Podporuje Fusion Pass od %1$s</string>
+    <string name="supporters_since_unknown">Hrdý podporovateľ Fusion Pass</string>
+    <string name="supporter_membership_title">Členstvo podporovateľa Fusion Pass</string>
+    <string name="supporter_membership_description">Podpora aplikácie Fusion Pass pomáha pokrývať náklady na infraštruktúru a nepretržitý vývoj, pričom základné funkcie ostávajú pre všetkých zadarmo.</string>
     <string name="supporter_membership_view">Zobraziť členstvo</string>
     <string name="supporter_membership_manage">Spravovať členstvo</string>
     <string name="supporter_membership_refresh">Obnoviť</string>
@@ -3072,7 +3072,7 @@
     <string name="supporter_membership_tier_supporter">Podporovateľ</string>
     <string name="supporter_membership_tier_supporter_plus">Podporovateľ+</string>
     <string name="supporter_membership_connected_title">Patreon je pripojený</string>
-    <string name="supporter_membership_connected_description">Na tomto účte Patreon sa nenašla žiadna aktívna úroveň Nuvio. Pozrite si dostupné možnosti alebo obnovte stav po zmene členstva na Patreone.</string>
+    <string name="supporter_membership_connected_description">Na tomto účte Patreon sa nenašla žiadna aktívna úroveň Fusion Pass. Pozrite si dostupné možnosti alebo obnovte stav po zmene členstva na Patreone.</string>
     <string name="supporter_membership_scan_support">Naskenujte pre zobrazenie členstva</string>
     <string name="supporter_membership_scan_support_description">Otvorte stránku Členstvo podporovateľa na svojom telefóne.</string>
     <string name="supporter_membership_scan_manage">Naskenujte pre správu členstva</string>
@@ -3190,7 +3190,7 @@
     <string name="layout_perf_reduced">Obmedzené efekty</string>
     <string name="layout_perf_full">Plné efekty</string>
     <string name="settings_stream_badges_description">Zobraziť informácie o kvalite, HDR, kodeku, zvuku a veľkosti v výsledkoch vyhľadávania zdrojov.</string>
-    <string name="profile_background_member_note">Vlastné URL adresy pozadia je možné nastaviť vo webovom paneli Nuvio.</string>
+    <string name="profile_background_member_note">Vlastné URL adresy pozadia je možné nastaviť vo webovom paneli Fusion Pass.</string>
     <string name="p2p_resolving_stream">Riešenie P2P streamu</string>
     <string name="p2p_resolution_failed">Tento torrentový stream sa nepodarilo spustiť.</string>
     <string name="enginefs_resolution_failed">Tento torrentový stream sa nepodarilo spustiť.</string>
@@ -3246,7 +3246,7 @@
     <string name="player_post_play_manual_subtitle">Prehrať</string>
     <string name="player_audio_dts_conversion_warning">Zvuk vo formáte DTS nemusí na tomto televízore fungovať, pretože pre túto zvukovú stopu nie je k dispozícii automatická konverzia.</string>
     <string name="player_audio_conversion_warning">Zvuk nemusí na tomto televízore fungovať, pretože pre túto stopu nie je k dispozícii automatická konverzia.</string>
-    <string name="addon_remote_title">Nuvio TV – Správa doplnkov</string>
+    <string name="addon_remote_title">Fusion Pass – Správa doplnkov</string>
     <string name="addon_remote_signed_in">Prihlásený. Zmeny v doplnkoch a domovskom katalógu je možné synchronizovať prostredníctvom webového synchronizačného backendu.</string>
     <string name="addon_remote_signed_out">Odhlásili ste sa. Zmeny sa uložia len v tomto prehliadači, pokiaľ sa neprihlásite na tomto telefóne.</string>
     <string name="addon_remote_checking_account">Kontrola stavu účtu...</string>
@@ -3458,7 +3458,7 @@
     <string name="sub_background">Pozadie</string>
     <string name="sub_outline_width">Šírka obrysu</string>
     <string name="addon_tracking_consent_title">Doplnok na sledovanie</string>
-    <string name="addon_tracking_consent_body">%1$s je doplnok na sledovanie. Nuvio mu bude odosielať vašu aktivitu: čo prehrávate, pozastavíte a zastavíte s pozíciou prehrávania, čo pridáte do knižnice alebo z nej odstránite, a čo označíte ako pozreté alebo nepozreté. Tieto údaje opúšťajú Nuvio a spracúva ich vývojár doplnku a služba, ku ktorej sa pripája.</string>
+    <string name="addon_tracking_consent_body">%1$s je doplnok na sledovanie. Fusion Pass mu bude odosielať vašu aktivitu: čo prehrávate, pozastavíte a zastavíte s pozíciou prehrávania, čo pridáte do knižnice alebo z nej odstránite, a čo označíte ako pozreté alebo nepozreté. Tieto údaje opúšťajú Fusion Pass a spracúva ich vývojár doplnku a služba, ku ktorej sa pripája.</string>
     <string name="addon_tracking_consent_checkbox">Súhlasím so zdieľaním aktivity sledovania a knižnice s týmto doplnkom</string>
     <string name="addon_tracking_consent_cancel">Zrušiť</string>
     <string name="addon_tracking_consent_install">Inštalovať</string>

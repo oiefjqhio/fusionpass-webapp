@@ -477,7 +477,7 @@
     <string name="supporters_contributors_donate_copy">Fusion Pass bo ostal brezplačen in odprtokoden. Če želite podpreti projekt, lahko pomagate pokriti porabljen čas in infrastrukturo, ki stoji za njim.</string>
     <string name="supporters_contributors_donate_button">Donirajte za Fusion Pass</string>
     <string name="supporters_contributors_qr_title">Skenirajte za donacijo</string>
-    <string name="supporters_contributors_qr_subtitle">Odprite povezavo v telefonu in podprite Nuvio.</string>
+    <string name="supporters_contributors_qr_subtitle">Odprite povezavo v telefonu in podprite Fusion Pass.</string>
     <string name="supporters_contributors_qr_hint">Usmerite kamero v QR kodo ali uporabite spodnji gumb.</string>
     <string name="supporters_contributors_back_button">Nazaj na podrobnosti</string>
     <string name="supporters_tab">Podporniki</string>
@@ -2500,13 +2500,13 @@
     <string name="plugin_preserved_subtitle">Ohranjenih je %1$d starejših virov in %2$d neznanih oddaljenih vrstic, vendar se nikoli ne izvajajo ali prepisujejo.</string>
     <string name="plugin_security_note">Koda vtičnika se izvaja v omejenem Workerju. Omrežje posreduje storitev TV v paketu z javnimi cilji HTTP(S), omejitvami velikosti, časovnimi omejitvami in preklicem, brez dostopa do pomnilnika TV ali izvornih API-jev.</string>
     <string name="plugin_default_supported_types">film/televizija</string>
-    <string name="settings.plugins.openSubtitle">Upravljaj izvedljive ponudnike Nuvio JS in ohranjene zunanje metapodatke</string>
+    <string name="settings.plugins.openSubtitle">Upravljaj izvedljive ponudnike Fusion Pass JS in ohranjene zunanje metapodatke</string>
     <string name="home.continueStatusWatchedPercent">Ogledano {{percent}} %</string>
     <string name="player_post_play_play_manually">Ročna izbira vira</string>
 <string name="server_options_title">Možnosti strežnika</string>
 <string name="server_options_content_description">Možnosti strežnika</string>
 <string name="server_options_custom_active">Povezana z lastnim strežnikom</string>
-<string name="server_options_official_active">Uporaba uradnega strežnika Nuvio</string>
+<string name="server_options_official_active">Uporaba uradnega strežnika Fusion Pass</string>
 <string name="server_options_connect_custom">Povezava s prilagojenim strežnikom</string>
 <string name="server_options_change_custom">Poveži se z drugim strežnikom</string>
 <string name="server_options_use_official">Uporabi uradni strežnik</string>
@@ -2567,7 +2567,7 @@
     <string name="auth_qr_terms_prefix">Z registracijo/prijavo se strinjam s</string>
     <string name="auth_qr_terms_link">Izrazi</string>
     <string name="auth_qr_manual_instruction">Ali pa obiščite %1$s in vnesite</string>
-    <string name="unsupported_device_warning">Kljub temu lahko poskusite zagnati Nuvio TV, vendar aplikacija na tem televizorju morda ne bo delovala pravilno. Ta konfiguracija ni uradno podprta.</string>
+    <string name="unsupported_device_warning">Kljub temu lahko poskusite zagnati Fusion Pass, vendar aplikacija na tem televizorju morda ne bo delovala pravilno. Ta konfiguracija ni uradno podprta.</string>
     <string name="unsupported_device_try_anyway">Vseeno zaženi</string>
 
     <string name="player_post_play_because">Ker ste gledali %1$s</string>
@@ -2722,10 +2722,10 @@
     <string name="settings_debrid_subtitle">Eksperimentalni viri računov v oblaku</string>
     <string name="supporters_level_supporter">Supporter</string>
     <string name="supporters_level_supporter_plus">Supporter+</string>
-    <string name="supporters_since">Podpora podjetju Nuvio od %1$s</string>
-    <string name="supporters_since_unknown">Z ponosom podpiramo Nuvio</string>
-    <string name="supporter_membership_title">Članstvo v skupnosti podpornikov Nuvio</string>
-    <string name="supporter_membership_description">Podpora podjetju Nuvio pomaga kriti stroške infrastrukture in nadaljnjega razvoja, hkrati pa omogoča, da ostane osnovna uporabniška izkušnja brezplačna za vse.</string>
+    <string name="supporters_since">Podpora podjetju Fusion Pass od %1$s</string>
+    <string name="supporters_since_unknown">Z ponosom podpiramo Fusion Pass</string>
+    <string name="supporter_membership_title">Članstvo v skupnosti podpornikov Fusion Pass</string>
+    <string name="supporter_membership_description">Podpora podjetju Fusion Pass pomaga kriti stroške infrastrukture in nadaljnjega razvoja, hkrati pa omogoča, da ostane osnovna uporabniška izkušnja brezplačna za vse.</string>
     <string name="supporter_membership_view">Poglej članstvo</string>
     <string name="supporter_membership_manage">Upravljanje članstva</string>
     <string name="supporter_membership_refresh">Frekvenca osveževanja</string>
@@ -2738,7 +2738,7 @@
     <string name="supporter_membership_tier_supporter">Supporter</string>
     <string name="supporter_membership_tier_supporter_plus">Supporter Plus</string>
     <string name="supporter_membership_connected_title">Patreon je povezan</string>
-    <string name="supporter_membership_connected_description">Na tem računu Patreon ni bilo najdeno nobeno aktivno Nuvio-stopnjo. Oglejte si razpoložljive možnosti ali osvežite stran po spremembi članstva na Patreonu.</string>
+    <string name="supporter_membership_connected_description">Na tem računu Patreon ni bilo najdeno nobeno aktivno Fusion Pass-stopnjo. Oglejte si razpoložljive možnosti ali osvežite stran po spremembi članstva na Patreonu.</string>
     <string name="supporter_membership_scan_support">Preglejte članstvo</string>
     <string name="supporter_membership_scan_support_description">Na telefonu odprite stran »Članstvo podpornikov«.</string>
     <string name="supporter_membership_scan_manage">Skenirajte za upravljanje članstva</string>
@@ -2835,7 +2835,7 @@
     <string name="profile_editor_tab_avatar">Avatar</string>
     <string name="profile_editor_tab_background">Ozadje</string>
     <string name="profile_choose_background">Izberite ozadje profila</string>
-    <string name="profile_background_member_note">URL-je za prilagojeno ozadje lahko nastavite v nadzornem panelu računa Nuvio.</string>
+    <string name="profile_background_member_note">URL-je za prilagojeno ozadje lahko nastavite v nadzornem panelu računa Fusion Pass.</string>
     <string name="profile_background_normal">Običajno</string>
     <string name="profile_background_custom">Po meri</string>
     <string name="profile_pin_overlay_delete_verify_support">Pred izbrisom tega profila vnesite trenutno 4-mestno PIN-kodo.</string>
@@ -2996,8 +2996,8 @@
     <string name="tracking_status_connected">Povezano</string>
     <string name="tracking_status_disconnected">Ni povezave</string>
     <string name="tracking_status_waiting">Čakanje na odobritev…</string>
-    <string name="tracking_watch_progress_dialog_subtitle">Izberite storitev, ki jo Nuvio bere za nadaljevanje in nadaljnje gledanje. Scrobbling ostane aktiven za vsako povezano storitev.</string>
-    <string name="tracking_library_source_dialog_subtitle">Izberite storitev, ki jo Nuvio bere za vašo knjižnico. Podatki o predvajanju se sinhronizirajo z vsako povezano storitvijo.</string>
+    <string name="tracking_watch_progress_dialog_subtitle">Izberite storitev, ki jo Fusion Pass bere za nadaljevanje in nadaljnje gledanje. Scrobbling ostane aktiven za vsako povezano storitev.</string>
+    <string name="tracking_library_source_dialog_subtitle">Izberite storitev, ki jo Fusion Pass bere za vašo knjižnico. Podatki o predvajanju se sinhronizirajo z vsako povezano storitvijo.</string>
     <string name="tracking_trakt_features_title">Značilnosti Trakta</string>
     <string name="tracking_simkl_anime_id_title">Nastavitev ID-ja animeja</string>
     <string name="tracking_simkl_anime_id_subtitle">Določa, kako se prepoznavajo anime serije.</string>
@@ -3009,9 +3009,9 @@
     <string name="simkl_visit">Obiščite Simkl</string>
     <string name="simkl_sync_info_action">Kako deluje sinhronizacija</string>
     <string name="simkl_sync_info_title">Kako deluje sinhronizacijSimkl</string>
-    <string name="simkl_sync_info_description">Nuvio samodejno preverja Simkl največ enkrat na %1$d minut. Spremembe, narejene prek druge aplikacije ali spletne strani Simkl, se lahko prikažejo šele po tem času.</string>
+    <string name="simkl_sync_info_description">Fusion Pass samodejno preverja Simkl največ enkrat na %1$d minut. Spremembe, narejene prek druge aplikacije ali spletne strani Simkl, se lahko prikažejo šele po tem času.</string>
     <string name="simkl_sync_info_activity">Pri vsaki osvežitvi se najprej preveri, ali je Simkl poročal o kakršnih koli spremembah, in prenesejo se le posodobitve.</string>
-    <string name="simkl_sync_info_manual">Spremembe, narejene v Nuvio, se takoj pošljejo v Simkl. Uporabite »Sinhroniziraj zdaj«, da spremembe na daljavo preverite hitreje.</string>
+    <string name="simkl_sync_info_manual">Spremembe, narejene v Fusion Pass, se takoj pošljejo v Simkl. Uporabite »Sinhroniziraj zdaj«, da spremembe na daljavo preverite hitreje.</string>
     <string name="simkl_sync_info_library_statuses">Serije, ki so uvrščene na Simklov seznam »V čakanju« ali »Opuščene«, so skrite v razdelku »Nadaljuj z gledanjem«.</string>
     <string name="simkl_sync_info_docs">Preberite navodila za sinhronizacijo Simkl</string>
     <string name="simkl_status_syncing">Sinhronizacija Simkla…</string>
@@ -3030,7 +3030,7 @@
     <string name="settings_style_zen_desc">Preprosta, ploska postavitev</string>
     <string name="settings_style_horizon_desc">Navigacijski zavihki na vrhu</string>
     <string name="tracking_accounts_subtitle">Povezovanje in upravljanje storitev sledenja</string>
-    <string name="tracking_sources_subtitle">Izberite, kje naj Nuvio bere vašo knjižnico, in spremljajte napredek. Predvajanje se sinhronizira z vsemi povezanimi storitvami.</string>
+    <string name="tracking_sources_subtitle">Izberite, kje naj Fusion Pass bere vašo knjižnico, in spremljajte napredek. Predvajanje se sinhronizira z vsemi povezanimi storitvami.</string>
     <string name="tracking_trakt_features_subtitle">Zgodovina, ocene in priporočila, značilna za Trakt</string>
     <string name="tracking_simkl_features_title">Značilnosti Simkl</string>
     <string name="tracking_simkl_features_subtitle">Nastavitve, specifične za Simkl</string>
@@ -3106,12 +3106,12 @@
     <string name="audio_trailer_delay_sub">Zamik pred začetkom predvajanja napovednika</string>
     <string name="sub_secondary_lang_sub">Nadomestni jezik, kadar želeni jezik ni na voljo</string>
     <string name="trakt_manual_code_description">Tukaj se bo prikazala koda za ročno aktivacijo. QR-koda ni potrebna.</string>
-    <string name="licenses_attributions_simkl_body">Nuvio se poveže s Simkl za avtentifikacijo računa, sezname za spremljanje, zgodovino ogledov, napredek predvajanja in scrobbling. Podatke o spremljanju filmov, televizijskih oddaj in animejev zagotavlja Simkl. Nuvio ni povezan s Simkl niti ga ta ne podpira.</string>
+    <string name="licenses_attributions_simkl_body">Fusion Pass se poveže s Simkl za avtentifikacijo računa, sezname za spremljanje, zgodovino ogledov, napredek predvajanja in scrobbling. Podatke o spremljanju filmov, televizijskih oddaj in animejev zagotavlja Simkl. Fusion Pass ni povezan s Simkl niti ga ta ne podpira.</string>
     <string name="licenses_attributions_simkl_title">Simkl</string>
     <string name="licenses_attributions_premiumize_title">Premiumize</string>
-    <string name="licenses_attributions_premiumize_body">Nuvio se poveže s Premiumize za avtentifikacijo računa, dostop do knjižnice v oblaku, preverjanje predpomnilnika in funkcije predvajanja iz oblaka. Nuvio ni povezan s Premiumize niti ga ta ne podpira.</string>
+    <string name="licenses_attributions_premiumize_body">Fusion Pass se poveže s Premiumize za avtentifikacijo računa, dostop do knjižnice v oblaku, preverjanje predpomnilnika in funkcije predvajanja iz oblaka. Fusion Pass ni povezan s Premiumize niti ga ta ne podpira.</string>
     <string name="licenses_attributions_torbox_title">TorBox</string>
-    <string name="licenses_attributions_torbox_body">Nuvio se poveže s TorBox za avtentifikacijo računa, dostop do knjižnice v oblaku, preverjanje predpomnilnika in funkcije predvajanja iz oblaka. Nuvio ni povezan s TorBox niti ga ta ne podpira.</string>
+    <string name="licenses_attributions_torbox_body">Fusion Pass se poveže s TorBox za avtentifikacijo računa, dostop do knjižnice v oblaku, preverjanje predpomnilnika in funkcije predvajanja iz oblaka. Fusion Pass ni povezan s TorBox niti ga ta ne podpira.</string>
     <string name="layout_episode_ratings">Ocene epizod</string>
     <string name="layout_episode_ratings_sub">Izberite, katere ocene epizod so vidne.</string>
     <string name="layout_ratings_show">Prikaži</string>
@@ -3124,7 +3124,7 @@
     <string name="player_post_play_manual_subtitle">Predvajaj</string>
     <string name="player_audio_dts_conversion_warning">Zvočni format DTS morda ne bo deloval na tem televizorju, ker za to zvočno skladbo ni na voljo samodejna pretvorba.</string>
     <string name="player_audio_conversion_warning">Zvok na tem televizorju morda ne bo deloval, ker za to skladbo ni na voljo samodejna pretvorba.</string>
-    <string name="addon_remote_title">Nuvio TV – Upravljanje dodatkov</string>
+    <string name="addon_remote_title">Fusion Pass – Upravljanje dodatkov</string>
     <string name="addon_remote_signed_in">Prijavljen. Spremembe dodatkov in domačega kataloga se lahko posredujejo prek strežnika za spletno sinhronizacijo.</string>
     <string name="addon_remote_signed_out">Odjavljen. Spremembe se shranijo le v tem brskalniku, razen če se prijavite na tem telefonu.</string>
     <string name="addon_remote_checking_account">Preverjanje stanja računa...</string>

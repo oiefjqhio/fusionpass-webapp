@@ -485,7 +485,7 @@
     <string name="supporters_contributors_donate_copy">Fusion Pass எப்போதும் இலவசமாகவும் திறந்த மூலமாகவும் இருக்கும். திட்டத்தை ஆதரிக்க விரும்பினால், இதற்கான நேரம் மற்றும் கட்டமைப்பு செலவுகளுக்கு உதவலாம்.</string>
     <string name="supporters_contributors_donate_button">Fusion Pass-க்கு நன்கொடை அளிக்கவும்</string>
     <string name="supporters_contributors_qr_title">நன்கொடை அளிக்க ஸ்கேன் செய்யவும்</string>
-    <string name="supporters_contributors_qr_subtitle">Nuvio-வை ஆதரிக்க உங்கள் தொலைபேசியில் இணைப்பைத் திறக்கவும்.</string>
+    <string name="supporters_contributors_qr_subtitle">Fusion Pass-வை ஆதரிக்க உங்கள் தொலைபேசியில் இணைப்பைத் திறக்கவும்.</string>
     <string name="supporters_contributors_qr_hint">QR குறியீட்டை கேமராவால் ஸ்கேன் செய்யவும் அல்லது கீழே உள்ள பொத்தானைப் பயன்படுத்தவும்.</string>
     <string name="supporters_contributors_back_button">விவரங்களுக்கு திரும்பு</string>
     <string name="supporters_tab">ஆதரவாளர்கள்</string>
@@ -2393,7 +2393,7 @@
 <string name="server_options_title">சர்வர் விருப்பங்கள்</string>
 <string name="server_options_content_description">சர்வர் விருப்பங்கள்</string>
 <string name="server_options_custom_active">சுயமாக ஹோஸ்ட் செய்யப்பட்ட சேவையகத்துடன் இணைக்கப்பட்டுள்ளது</string>
-<string name="server_options_official_active">அதிகாரப்பூர்வ Nuvio சேவையகத்தைப் பயன்படுத்தி</string>
+<string name="server_options_official_active">அதிகாரப்பூர்வ Fusion Pass சேவையகத்தைப் பயன்படுத்தி</string>
 <string name="server_options_connect_custom">தனிப்பயன் சேவையகத்துடன் இணைக்கவும்</string>
 <string name="server_options_change_custom">மற்றொரு சேவையகத்துடன் இணைக்கவும்</string>
 <string name="server_options_use_official">அதிகாரப்பூர்வ சேவையகத்தைப் பயன்படுத்தவும்</string>
@@ -2454,7 +2454,7 @@
     <string name="auth_qr_terms_prefix">பதிவு செய்வதன் / உள்நுழைவதன் மூலம், நான் ஒப்புக்கொள்கிறேன்</string>
     <string name="auth_qr_terms_link">விளக்கங்கள்</string>
     <string name="auth_qr_manual_instruction">அல்லது %1$s-க்குச் சென்று உள்ளிடவும்</string>
-    <string name="unsupported_device_warning">இருந்தாலும் Nuvio TV-ஐ தொடங்க முயற்சிக்கலாம், ஆனால் இந்தத் தொலைக்காட்சியில் பயன்பாடு சரியாக இயங்காமல் இருக்கலாம். இந்த அமைப்பு அதிகாரப்பூர்வமாக ஆதரிக்கப்படவில்லை.</string>
+    <string name="unsupported_device_warning">இருந்தாலும் Fusion Pass-ஐ தொடங்க முயற்சிக்கலாம், ஆனால் இந்தத் தொலைக்காட்சியில் பயன்பாடு சரியாக இயங்காமல் இருக்கலாம். இந்த அமைப்பு அதிகாரப்பூர்வமாக ஆதரிக்கப்படவில்லை.</string>
     <string name="unsupported_device_try_anyway">இருந்தாலும் தொடங்கு</string>
 
     <string name="player_post_play_because">நீங்கள் %1$s பார்த்ததால்</string>
@@ -2601,10 +2601,10 @@
     <string name="settings_debrid_subtitle">சோதனை மேகக் கணக்கு ஆதாரங்கள்</string>
     <string name="supporters_level_supporter">Supporter</string>
     <string name="supporters_level_supporter_plus">Supporter+</string>
-    <string name="supporters_since">%1$s-ஐ Nuvio முதல் ஆதரிக்கிறது</string>
-    <string name="supporters_since_unknown">Nuvio-ஐ பெருமையுடன் ஆதரிக்கிறோம்</string>
-    <string name="supporter_membership_title">Nuvio ஆதரவாளர் உறுப்பினர்நிலை</string>
-    <string name="supporter_membership_description">Nuvio-ஐ ஆதரிப்பது, உள்கட்டமைப்பு மற்றும் தொடர்ச்சியான மேம்பாட்டை ஈடுசெய்ய உதவுகிறது, அதே நேரத்தில் முக்கிய அனுபவத்தை அனைவருக்கும் இலவசமாக வைத்திருக்கிறது.</string>
+    <string name="supporters_since">%1$s-ஐ Fusion Pass முதல் ஆதரிக்கிறது</string>
+    <string name="supporters_since_unknown">Fusion Pass-ஐ பெருமையுடன் ஆதரிக்கிறோம்</string>
+    <string name="supporter_membership_title">Fusion Pass ஆதரவாளர் உறுப்பினர்நிலை</string>
+    <string name="supporter_membership_description">Fusion Pass-ஐ ஆதரிப்பது, உள்கட்டமைப்பு மற்றும் தொடர்ச்சியான மேம்பாட்டை ஈடுசெய்ய உதவுகிறது, அதே நேரத்தில் முக்கிய அனுபவத்தை அனைவருக்கும் இலவசமாக வைத்திருக்கிறது.</string>
     <string name="supporter_membership_view">காண்க உறுப்பினர் தகுதி</string>
     <string name="supporter_membership_manage">உறுப்பினத்துவத்தை நிர்வகிக்கவும்</string>
     <string name="supporter_membership_refresh">புதுப்பிப்பு</string>
@@ -2617,7 +2617,7 @@
     <string name="supporter_membership_tier_supporter">Supporter</string>
     <string name="supporter_membership_tier_supporter_plus">Supporter Plus</string>
     <string name="supporter_membership_connected_title">பேட்ரியான் இணைக்கப்பட்டுள்ளது</string>
-    <string name="supporter_membership_connected_description">இந்த Patreon கணக்கில் எந்தச் செயலில் உள்ள Nuvio நிலை கண்டறியப்படவில்லை. கிடைக்கக்கூடிய விருப்பங்களைப் பார்க்கவும் அல்லது உங்கள் Patreon உறுப்பினர் தகுதியை மாற்றிய பிறகு புதுப்பிக்கவும்.</string>
+    <string name="supporter_membership_connected_description">இந்த Patreon கணக்கில் எந்தச் செயலில் உள்ள Fusion Pass நிலை கண்டறியப்படவில்லை. கிடைக்கக்கூடிய விருப்பங்களைப் பார்க்கவும் அல்லது உங்கள் Patreon உறுப்பினர் தகுதியை மாற்றிய பிறகு புதுப்பிக்கவும்.</string>
     <string name="supporter_membership_scan_support">உறுப்பினத்துவத்தைப் பார்க்க ஸ்கேன் செய்யவும்</string>
     <string name="supporter_membership_scan_support_description">உங்கள் தொலைபேசியில் ஆதரவாளர் உறுப்பினர் பக்கத்தைத் திறக்கவும்.</string>
     <string name="supporter_membership_scan_manage">உறுப்பினத்துவத்தை நிர்வகிக்க ஸ்கேன் செய்யவும்</string>
@@ -2712,7 +2712,7 @@
     <string name="profile_editor_tab_avatar">அவதார்</string>
     <string name="profile_editor_tab_background">பின்னணி</string>
     <string name="profile_choose_background">சுயவிவரப் பின்னணியைத் தேர்ந்தெடுக்கவும்</string>
-    <string name="profile_background_member_note">Nuvio கணக்குப் பேனலில் இருந்து தனிப்பயன் பின்னணி URL-களை உள்ளமைக்கலாம்.</string>
+    <string name="profile_background_member_note">Fusion Pass கணக்குப் பேனலில் இருந்து தனிப்பயன் பின்னணி URL-களை உள்ளமைக்கலாம்.</string>
     <string name="profile_background_normal">சாதாரணம்</string>
     <string name="profile_background_custom">தனிப்பயன்</string>
     <string name="addons_badge_disabled">முடக்கப்பட்டது</string>
@@ -2996,8 +2996,8 @@
     <string name="tracking_status_connected">இணைக்கப்பட்டது</string>
     <string name="tracking_status_disconnected">இணைக்கப்படவில்லை</string>
     <string name="tracking_status_waiting">அனுமதிக்காக காத்திருக்கிறது…</string>
-    <string name="tracking_watch_progress_dialog_subtitle">தொடரப் படி மற்றும் தொடர்ந்து பார்க்குNuvio படிக்க வேண்டிய சேவையைத் தேர்ந்தெடுக்கவும். இணைக்கப்பட்ட ஒவ்வொரு சேவைக்கும் ஸ்கிராப்பிங் செயலில் இருக்கும்.</string>
-    <string name="tracking_library_source_dialog_subtitle">உங்கள் நூலகத்திற்கு Nuvio படிக்கின்ற சேவையைத் தேர்ந்தெடுக்கவும். பிளேபேக் ஒவ்வொரு இணைக்கப்பட்ட சேவைக்கும் ஸ்கிராபிள் செய்கிறது.</string>
+    <string name="tracking_watch_progress_dialog_subtitle">தொடரப் படி மற்றும் தொடர்ந்து பார்க்குFusion Pass படிக்க வேண்டிய சேவையைத் தேர்ந்தெடுக்கவும். இணைக்கப்பட்ட ஒவ்வொரு சேவைக்கும் ஸ்கிராப்பிங் செயலில் இருக்கும்.</string>
+    <string name="tracking_library_source_dialog_subtitle">உங்கள் நூலகத்திற்கு Fusion Pass படிக்கின்ற சேவையைத் தேர்ந்தெடுக்கவும். பிளேபேக் ஒவ்வொரு இணைக்கப்பட்ட சேவைக்கும் ஸ்கிராபிள் செய்கிறது.</string>
     <string name="tracking_trakt_features_title">Trakt அம்சங்கள்</string>
     <string name="tracking_simkl_anime_id_title">ஆனிமே ஐடி விருப்பத்தேர்வு</string>
     <string name="tracking_simkl_anime_id_subtitle">ஆனிமே தொடர்கள் எவ்வாறு அடையாளம் காணப்படுகின்றன என்பதைக் கட்டுப்படுத்துகிறது.</string>
@@ -3009,9 +3009,9 @@
     <string name="simkl_visit">Simkl-ஐப் பார்வையிடவும்</string>
     <string name="simkl_sync_info_action">ஒத்திசைவு எவ்வாறு செயல்படுகிறது</string>
     <string name="simkl_sync_info_title">Simkl-இன் ஒத்திசைவு எவ்வாறு செயல்படுகிறது</string>
-    <string name="simkl_sync_info_description">Nuvio, Simkl-ஐ அதிகபட்சமாக ஒவ்வொரு %1$d நிமிடங்களுக்கும் ஒருமுறை தானாகவே சரிபார்க்கிறது. மற்றொரு செயலி அல்லது Simkl இணையதளம் மூலம் செய்யப்படும் மாற்றங்கள் தோன்ற அந்த அளவு நேரம் ஆகலாம்.</string>
+    <string name="simkl_sync_info_description">Fusion Pass, Simkl-ஐ அதிகபட்சமாக ஒவ்வொரு %1$d நிமிடங்களுக்கும் ஒருமுறை தானாகவே சரிபார்க்கிறது. மற்றொரு செயலி அல்லது Simkl இணையதளம் மூலம் செய்யப்படும் மாற்றங்கள் தோன்ற அந்த அளவு நேரம் ஆகலாம்.</string>
     <string name="simkl_sync_info_activity">ஒவ்வொரு ரீஃப்ரெஷ்-மும் முதலில் Simkl ஏதேனும் மாற்றங்களைத் தெரிவிக்கிறதா எனச் சரிபார்த்து, புதுப்பிப்புகளை மட்டும் பதிவிறக்குகிறது.</string>
-    <string name="simkl_sync_info_manual">Nuvio-இல் செய்யப்படும் மாற்றங்கள் உடனடியாக Simkl-க்கு அனுப்பப்படும். தொலைநிலை மாற்றங்களை விரைவாகச் சரிபார்க்க, \'இப்போதே ஒத்திசை\' என்பதைப் பயன்படுத்தவும்.</string>
+    <string name="simkl_sync_info_manual">Fusion Pass-இல் செய்யப்படும் மாற்றங்கள் உடனடியாக Simkl-க்கு அனுப்பப்படும். தொலைநிலை மாற்றங்களை விரைவாகச் சரிபார்க்க, \'இப்போதே ஒத்திசை\' என்பதைப் பயன்படுத்தவும்.</string>
     <string name="simkl_sync_info_library_statuses">Simkl-இன் On Hold அல்லது Dropped பட்டியல்களில் சேர்க்கப்பட்ட நிகழ்ச்சிகள், \'தொடர்ந்து பார்க்கும்\' என்பதிலிருந்து மறைக்கப்படும்.</string>
     <string name="simkl_sync_info_docs">Simkl ஒத்திசைவு வழிகாட்டியைப் படிக்கவும்</string>
     <string name="simkl_status_syncing">Simkl-ஐ ஒத்திசைத்தல்…</string>
@@ -3030,7 +3030,7 @@
     <string name="settings_style_zen_desc">எளிய, தட்டையான அமைப்பு</string>
     <string name="settings_style_horizon_desc">மேல் பகுதியில் உள்ள வழிசெலுத்தல் தாவல்கள்</string>
     <string name="tracking_accounts_subtitle">கண்காணிப்பு சேவைகளை இணைத்து நிர்வகிக்கவும்</string>
-    <string name="tracking_sources_subtitle">Nuvio உங்கள் நூலகத்தை எங்கு படிக்கிறது என்பதைத் தேர்ந்தெடுத்து, பார்க்கும் முன்னேற்றத்தைக் கவனியுங்கள். பிளேபேக் ஒவ்வொரு இணைக்கப்பட்ட சேவைக்கும் ஸ்கிராபிள் செய்கிறது.</string>
+    <string name="tracking_sources_subtitle">Fusion Pass உங்கள் நூலகத்தை எங்கு படிக்கிறது என்பதைத் தேர்ந்தெடுத்து, பார்க்கும் முன்னேற்றத்தைக் கவனியுங்கள். பிளேபேக் ஒவ்வொரு இணைக்கப்பட்ட சேவைக்கும் ஸ்கிராபிள் செய்கிறது.</string>
     <string name="tracking_trakt_features_subtitle">Trakt-க்கான பிரத்யேக வரலாறு, விமர்சனங்கள் மற்றும் பரிந்துரைகள்</string>
     <string name="tracking_simkl_features_title">Simkl அம்சங்கள்</string>
     <string name="tracking_simkl_features_subtitle">Simkl-க்கான பிரத்யேக அமைப்புகள்</string>
@@ -3106,12 +3106,12 @@
     <string name="audio_trailer_delay_sub">டிரெய்லர் பிளேபேக் தொடங்குவதற்கு முன் தாமதம்</string>
     <string name="sub_secondary_lang_sub">முன்னுரிமை மொழி கிடைக்காதபோது பயன்படுத்தப்படும் மாற்று மொழி</string>
     <string name="trakt_manual_code_description">ஒரு கைமுறைச் செயல்படுத்தல் குறியீடு இங்கே காட்டப்படும். QR குறியீடு தேவையில்லை.</string>
-    <string name="licenses_attributions_simkl_body">Nuvio, கணக்குச் சரிபார்ப்பு, பார்க்க வேண்டிய பட்டியல்கள், பார்த்த வரலாறு, பிளேபேக் முன்னேற்றம் மற்றும் ஸ்கிராப்பிங் ஆகியவற்றிற்காக Simkl உடன் இணைகிறது. திரைப்படம், தொலைக்காட்சி மற்றும் அனிமே கண்காணிப்புத் தரவுகள் Simkl மூலம் வழங்கப்படுகின்றன. Nuvio, Simkl உடன் இணைக்கப்படவில்லை அல்லது Simkl ஆல் அங்கீகரிக்கப்படவில்லை.</string>
+    <string name="licenses_attributions_simkl_body">Fusion Pass, கணக்குச் சரிபார்ப்பு, பார்க்க வேண்டிய பட்டியல்கள், பார்த்த வரலாறு, பிளேபேக் முன்னேற்றம் மற்றும் ஸ்கிராப்பிங் ஆகியவற்றிற்காக Simkl உடன் இணைகிறது. திரைப்படம், தொலைக்காட்சி மற்றும் அனிமே கண்காணிப்புத் தரவுகள் Simkl மூலம் வழங்கப்படுகின்றன. Fusion Pass, Simkl உடன் இணைக்கப்படவில்லை அல்லது Simkl ஆல் அங்கீகரிக்கப்படவில்லை.</string>
     <string name="licenses_attributions_simkl_title">Simkl</string>
     <string name="licenses_attributions_premiumize_title">Premiumize</string>
-    <string name="licenses_attributions_premiumize_body">Nuvio, கணக்குச் சரிபார்ப்பு, கிளவுட் நூலக அணுகல், கேச் சரிபார்ப்புகள் மற்றும் கிளவுட் பிளேபேக் அம்சங்களுக்காக Premiumize உடன் இணைகிறது. Nuvio, Premiumize உடன் இணைக்கப்படவில்லை அல்லது Premiumize ஆல் அங்கீகரிக்கப்படவில்லை.</string>
+    <string name="licenses_attributions_premiumize_body">Fusion Pass, கணக்குச் சரிபார்ப்பு, கிளவுட் நூலக அணுகல், கேச் சரிபார்ப்புகள் மற்றும் கிளவுட் பிளேபேக் அம்சங்களுக்காக Premiumize உடன் இணைகிறது. Fusion Pass, Premiumize உடன் இணைக்கப்படவில்லை அல்லது Premiumize ஆல் அங்கீகரிக்கப்படவில்லை.</string>
     <string name="licenses_attributions_torbox_title">TorBox</string>
-    <string name="licenses_attributions_torbox_body">Nuvio, கணக்குச் சரிபார்ப்பு, கிளவுட் நூலக அணுகல், கேச் சரிபார்ப்புகள் மற்றும் கிளவுட் பிளேபேக் அம்சங்களுக்காக TorBox உடன் இணைகிறது. Nuvio, TorBox உடன் இணைக்கப்படவில்லை அல்லது TorBox ஆல் அங்கீகரிக்கப்படவில்லை.</string>
+    <string name="licenses_attributions_torbox_body">Fusion Pass, கணக்குச் சரிபார்ப்பு, கிளவுட் நூலக அணுகல், கேச் சரிபார்ப்புகள் மற்றும் கிளவுட் பிளேபேக் அம்சங்களுக்காக TorBox உடன் இணைகிறது. Fusion Pass, TorBox உடன் இணைக்கப்படவில்லை அல்லது TorBox ஆல் அங்கீகரிக்கப்படவில்லை.</string>
     <string name="layout_episode_ratings">அத்தியாய மதிப்பீடுகள்</string>
     <string name="layout_episode_ratings_sub">எந்த அத்தியாய மதிப்பீடுகள் தெரியும் என்பதைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="layout_ratings_show">காட்டு</string>
@@ -3124,7 +3124,7 @@
     <string name="player_post_play_manual_subtitle">இயக்கு</string>
     <string name="player_audio_dts_conversion_warning">இந்த டிராக்கிற்கு தானியங்கி மாற்றம் கிடைக்காததால், இந்த டிவி-யில் DTS ஆடியோ வேலை செய்யாமல் போகலாம்.</string>
     <string name="player_audio_conversion_warning">இந்த டிராக்கிற்கு தானியங்கி மாற்றம் கிடைக்காததால், இந்த டிவியில் ஆடியோ வேலை செய்யாமல் போகலாம்.</string>
-    <string name="addon_remote_title">Nuvio TV - அடாான்களை நிர்வகிக்கவும்</string>
+    <string name="addon_remote_title">Fusion Pass - அடாான்களை நிர்வகிக்கவும்</string>
     <string name="addon_remote_signed_in">உள்நுழைந்தது. அட்-ஆன் மற்றும் முகப்புப் பட்டியலில் ஏற்படும் மாற்றங்களை வலை ஒத்திசைவுப் பின்னணி மூலம் அனுப்பலாம்.</string>
     <string name="addon_remote_signed_out">உள்நுழைவு நீக்கப்பட்டது. இந்தத் தொலைபேசியில் நீங்கள் மீண்டும் உள்நுழையாத வரை, மாற்றங்கள் இந்த உலாவியில் மட்டுமே சேமிக்கப்படும்.</string>
     <string name="addon_remote_checking_account">சரிபார்க்கும் கணக்கின் நிலை...</string>

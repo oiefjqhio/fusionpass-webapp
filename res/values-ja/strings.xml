@@ -241,7 +241,7 @@
     <string name="supporters_contributors_donate_copy">Fusion Passは無料のオープンソースプロジェクトです。サポートしたい方は、開発・インフラの維持にご協力いただけます</string>
     <string name="supporters_contributors_donate_button">Fusion Passに寄付</string>
     <string name="supporters_contributors_qr_title">QRをスキャンして寄付</string>
-    <string name="supporters_contributors_qr_subtitle">スマートフォンでリンクを開いてNuvioをサポート</string>
+    <string name="supporters_contributors_qr_subtitle">スマートフォンでリンクを開いてFusion Passをサポート</string>
     <string name="supporters_contributors_qr_hint">カメラをQRコードに向けるか、下のボタンを使用してください</string>
     <string name="supporters_contributors_back_button">詳細に戻る</string>
     <string name="supporters_tab">サポーター</string>
@@ -1028,7 +1028,7 @@
     <string name="layout_selection_subtitle">ホーム画面のレイアウトを選択</string>
     <string name="layout_selection_continue">続ける</string>
     <string name="update_title">アプリのアップデート</string>
-    <string name="update_installer_required">テレビのアプリを更新するには Nuvio TV Installer を使用してください。</string>
+    <string name="update_installer_required">テレビのアプリを更新するには Fusion Pass Installer を使用してください。</string>
     <string name="update_release_notes">リリースノート</string>
     <string name="update_release_notes_unavailable">リリースの説明はありません。</string>
     <string name="update_downloading">アップデートをダウンロード中</string>
@@ -1398,7 +1398,7 @@
     <string name="debrid_disconnect">切断</string>
     <string name="debrid_device_auth_connected">%1$sがこのデバイスに接続されています。</string>
     <string name="debrid_device_auth_starting">セキュアサインインを開始中...</string>
-    <string name="debrid_device_auth_instructions">QRをスキャンし、このコードを入力してNuvioを承認してください。</string>
+    <string name="debrid_device_auth_instructions">QRをスキャンし、このコードを入力してFusion Passを承認してください。</string>
     <string name="debrid_device_auth_code_copied">コードをコピーしました。</string>
     <string name="debrid_device_auth_waiting">承認待ち...</string>
     <string name="debrid_device_auth_failed">サインインを開始できませんでした。</string>
@@ -1704,11 +1704,11 @@
     <string name="licenses_attributions_torbox_title">TorBox</string>
     <string name="licenses_attributions_torbox_body">Fusion PassはTorBoxと接続し、アカウント認証、クラウドライブラリアクセス、キャッシュチェック、クラウド再生機能を利用します。Fusion PassはTorBoxと提携または承認されていません。</string>
     <string name="licenses_attributions_mdblist_title">MDBList</string>
-    <string name="licenses_attributions_mdblist_body">Nuvioは評価、視聴履歴、再生トラッキングにMDBListを使用します。NuvioはMDBListと提携または承認されていません。</string>
+    <string name="licenses_attributions_mdblist_body">Fusion Passは評価、視聴履歴、再生トラッキングにMDBListを使用します。Fusion PassはMDBListと提携または承認されていません。</string>
     <string name="licenses_attributions_introdb_title">IntroDB</string>
-    <string name="licenses_attributions_introdb_body">Nuvioはコミュニティ提供のイントロ、リキャップ、クレジット、プレビューのタイムスタンプにIntroDB APIを使用します(スキップコントロール用)。NuvioはIntroDBと提携または承認されていません。</string>
+    <string name="licenses_attributions_introdb_body">Fusion Passはコミュニティ提供のイントロ、リキャップ、クレジット、プレビューのタイムスタンプにIntroDB APIを使用します(スキップコントロール用)。Fusion PassはIntroDBと提携または承認されていません。</string>
     <string name="licenses_attributions_imdb_title">IMDb非商用データセット</string>
-    <string name="licenses_attributions_imdb_body">NuvioはIMDb非商用データセット(title.ratings.tsv.gzを含む)を使用し、IMDb評価と投票数を取得します。情報提供: IMDb (https://www.imdb.com)。許可を得て使用。IMDbデータは個人・非商用利用に限ります。</string>
+    <string name="licenses_attributions_imdb_body">Fusion PassはIMDb非商用データセット(title.ratings.tsv.gzを含む)を使用し、IMDb評価と投票数を取得します。情報提供: IMDb (https://www.imdb.com)。許可を得て使用。IMDbデータは個人・非商用利用に限ります。</string>
     <string name="licenses_attributions_exoplayer_title">AndroidX Media3 ExoPlayer 1.8.0</string>
     <string name="licenses_attributions_exoplayer_body">Android再生エンジンとして使用。Apache License, Version 2.0 の下でライセンスされています。</string>
     <string name="licenses_attributions_libmpv_title">libmpv / libmpv-android</string>
@@ -1838,13 +1838,13 @@
     <string name="plugin_test_no_results">結果が見つかりません</string>
     <string name="plugin_test_found_streams">%1$d個のストリームが見つかりました</string>
     <string name="plugin_default_supported_types">映画／テレビ</string>
-    <string name="settings.plugins.openSubtitle">実行可能なNuvio JSプロバイダーと保持された外部メタデータを管理</string>
+    <string name="settings.plugins.openSubtitle">実行可能なFusion Pass JSプロバイダーと保持された外部メタデータを管理</string>
     <string name="home.continueStatusWatchedPercent">{{percent}}% 視聴済み</string>
     <string name="player_post_play_play_manually">手動で再生</string>
 <string name="server_options_title">サーバーオプション</string>
 <string name="server_options_content_description">サーバーオプション</string>
 <string name="server_options_custom_active">自社ホスト型サーバーに接続</string>
-<string name="server_options_official_active">Nuvioの公式サーバーの利用</string>
+<string name="server_options_official_active">Fusion Passの公式サーバーの利用</string>
 <string name="server_options_connect_custom">カスタムサーバーに接続</string>
 <string name="server_options_change_custom">別のサーバーに接続</string>
 <string name="server_options_use_official">公式サーバーを使用</string>
@@ -1905,7 +1905,7 @@
     <string name="auth_qr_terms_prefix">サインアップ/ログインすることにより、以下に同意します:</string>
     <string name="auth_qr_terms_link">利用規約</string>
     <string name="auth_qr_manual_instruction">または%1$sにアクセスして入力してください</string>
-    <string name="unsupported_device_warning">それでも Nuvio TV の起動を試すことはできますが、このテレビではアプリが正しく動作しない可能性があります。この構成は公式にはサポートされていません。</string>
+    <string name="unsupported_device_warning">それでも Fusion Pass の起動を試すことはできますが、このテレビではアプリが正しく動作しない可能性があります。この構成は公式にはサポートされていません。</string>
     <string name="unsupported_device_try_anyway">それでも起動</string>
 
     <string name="player_post_play_because">%1$sを視聴したため</string>
@@ -2184,8 +2184,8 @@
     <string name="advanced_section_dv_diagnostics" translatable="false">DV Diagnostics</string>
     <string name="advanced_fast_horizontal_navigation">高速水平ナビゲーション</string>
     <string name="advanced_fast_horizontal_navigation_subtitle">D-padのリピート速度を上げます(リピートスロットリングは有効のまま)。</string>
-    <string name="advanced_nuvio_focus_scroll">Nuvioフォーカススクロール</string>
-    <string name="advanced_nuvio_focus_scroll_subtitle">Nuvioのカスタムグローバルフォーカススクロールアニメーションと位置決めを使用します。</string>
+    <string name="advanced_nuvio_focus_scroll">Fusion Passフォーカススクロール</string>
+    <string name="advanced_nuvio_focus_scroll_subtitle">Fusion Passのカスタムグローバルフォーカススクロールアニメーションと位置決めを使用します。</string>
     <string name="advanced_memory_only_vertical_scroll">メモリのみの垂直スクロール</string>
     <string name="advanced_memory_only_vertical_scroll_subtitle">ホーム行を垂直スクロール中にディスクやネットワークの画像リクエストをスキップします。</string>
     <string name="advanced_compose_highlighter">Composeハイライター</string>
@@ -2203,7 +2203,7 @@
     <string name="sponsors_loading">スポンサーを読み込み中…</string>
     <string name="sponsors_empty">まだスポンサーが見つかりません</string>
     <string name="sponsors_error_title">スポンサーを読み込めませんでした</string>
-    <string name="sponsors_detail_copy">スポンサーは開発のさまざまな部分を支援することでNuvioを前進させます。</string>
+    <string name="sponsors_detail_copy">スポンサーは開発のさまざまな部分を支援することでFusion Passを前進させます。</string>
     <string name="sponsors_channel_unavailable">スポンサーチャンネルは利用できません。</string>
     <string name="sponsors_open_channel">スポンサーチャンネルを開く</string>
     <string name="video_section">映像</string>
@@ -2287,7 +2287,7 @@
     <string name="catalog_order_follow_addons">アドオン順に従う</string>
     <string name="catalog_order_follow_addons_desc">カタログはアドオンマニフェストの順序に従います。コレクションはアドオン間で移動できます。</string>
     <string name="p2p_consent_title">P2Pストリーミング</string>
-    <string name="p2p_consent_body">このストリームはピアツーピア(P2P)技術を使用します。P2Pを有効にすると、以下を了承したものとみなされます:\n\n\u2022 あなたのIPアドレスはネットワーク上の他のピアに公開されます\n\u2022 アクセスするコンテンツに対する責任はすべてあなた自身にあります\n\u2022 あなたの管轄区域でこのコンテンツをストリーミングする法的権利を有することを確認します\n\u2022 NuvioはP2Pコンテンツをホスト、配布、または制御しません\n\u2022 NuvioはP2Pストリーミングの使用に起因する法的結果に対して一切の責任を負いません\n\nこの機能は完全に自己責任で使用してください。P2Pはいつでも設定で無効にできます。</string>
+    <string name="p2p_consent_body">このストリームはピアツーピア(P2P)技術を使用します。P2Pを有効にすると、以下を了承したものとみなされます:\n\n\u2022 あなたのIPアドレスはネットワーク上の他のピアに公開されます\n\u2022 アクセスするコンテンツに対する責任はすべてあなた自身にあります\n\u2022 あなたの管轄区域でこのコンテンツをストリーミングする法的権利を有することを確認します\n\u2022 Fusion PassはP2Pコンテンツをホスト、配布、または制御しません\n\u2022 Fusion PassはP2Pストリーミングの使用に起因する法的結果に対して一切の責任を負いません\n\nこの機能は完全に自己責任で使用してください。P2Pはいつでも設定で無効にできます。</string>
     <string name="p2p_consent_enable">P2Pを有効にする</string>
     <string name="p2p_consent_cancel">キャンセル</string>
     <string name="p2p_download_title">P2Pエンジンをダウンロード中</string>
@@ -2419,7 +2419,7 @@
     <string name="cd_preview">プレビュー</string>
     <string name="cd_test">テスト</string>
     <string name="cd_unlink">リンク解除</string>
-    <string name="cd_nuvio_logo">NuvioTV</string>
+    <string name="cd_nuvio_logo">Fusion PassTV</string>
     <string name="cd_trakt_logo">Traktロゴ</string>
     <string name="cd_trakt_qr">Trakt認証QR</string>
     <string name="cd_imdb">IMDb</string>
@@ -2430,7 +2430,7 @@
     <string name="cd_expand">%1$sを展開</string>
     <string name="cd_collapse">%1$sを折りたたむ</string>
     <string name="cd_qr_login">QRログインコード</string>
-    <string name="cd_nuvio">Nuvio</string>
+    <string name="cd_nuvio">Fusion Pass</string>
     <string name="debug_signin_success">サインイン成功</string>
     <string name="debug_generate_description">デバッグ生成 %1$s アイテム #%2$d</string>
     <string name="debug_generate_result_failed">失敗: %1$s</string>
@@ -2567,7 +2567,7 @@
     <string name="collections_editor_tmdb_list_helper">例: https://www.themoviedb.org/list/8504994 または 8504994。</string>
     <string name="collections_editor_tmdb_person_id">人物ID</string>
     <string name="collections_editor_tmdb_person_helper">例: https://www.themoviedb.org/person/31-tom-hanks または 31。</string>
-    <string name="collections_editor_tmdb_title_helper">行/タブ名として表示されます。空の場合はNuvioがソースから生成します。</string>
+    <string name="collections_editor_tmdb_title_helper">行/タブ名として表示されます。空の場合はFusion Passがソースから生成します。</string>
     <string name="collections_editor_tmdb_quick_genres">クイックジャンル</string>
     <string name="collections_editor_tmdb_quick_languages">クイック言語</string>
     <string name="collections_editor_tmdb_quick_countries">クイック国</string>
@@ -2862,10 +2862,10 @@
     <string name="debug_console_tizen_subtitle_capture_stop">Tizenの字幕取得を停止する</string>
     <string name="supporters_level_supporter">サポーター</string>
     <string name="supporters_level_supporter_plus">サポーター+</string>
-    <string name="supporters_since">%1$sからNuvioを支援</string>
-    <string name="supporters_since_unknown">Nuvioを支援中</string>
-    <string name="supporter_membership_title">Nuvioサポーターメンバーシップ</string>
-    <string name="supporter_membership_description">Nuvioを支援することで、コア体験を誰でも無料で利用できるまま、インフラと継続的な開発を支えることができます。</string>
+    <string name="supporters_since">%1$sからFusion Passを支援</string>
+    <string name="supporters_since_unknown">Fusion Passを支援中</string>
+    <string name="supporter_membership_title">Fusion Passサポーターメンバーシップ</string>
+    <string name="supporter_membership_description">Fusion Passを支援することで、コア体験を誰でも無料で利用できるまま、インフラと継続的な開発を支えることができます。</string>
     <string name="supporter_membership_view">メンバーシップを見る</string>
     <string name="supporter_membership_manage">メンバーシップを管理</string>
     <string name="supporter_membership_refresh">更新</string>
@@ -2878,7 +2878,7 @@
     <string name="supporter_membership_tier_supporter">サポーター</string>
     <string name="supporter_membership_tier_supporter_plus">サポータープラス</string>
     <string name="supporter_membership_connected_title">Patreonが接続されています</string>
-    <string name="supporter_membership_connected_description">このPatreonアカウントにはアクティブなNuvio階層が見つかりませんでした。利用可能なオプションを表示するか、Patreonメンバーシップを変更した後に更新してください。</string>
+    <string name="supporter_membership_connected_description">このPatreonアカウントにはアクティブなFusion Pass階層が見つかりませんでした。利用可能なオプションを表示するか、Patreonメンバーシップを変更した後に更新してください。</string>
     <string name="supporter_membership_scan_support">スキャンしてメンバーシップを表示</string>
     <string name="supporter_membership_scan_support_description">スマートフォンでサポーターメンバーシップページを開きます。</string>
     <string name="supporter_membership_scan_manage">スキャンしてメンバーシップを管理</string>
@@ -2905,12 +2905,12 @@
     <string name="layout_perf_reduced">エフェクトを軽減</string>
     <string name="layout_perf_full">すべてのエフェクト</string>
     <string name="settings_stream_badges_description">検索結果に画質、HDR、コーデック、音声、サイズのチップを表示する。</string>
-    <string name="profile_custom_avatar_web_panel_note">カスタムアバターURLはNuvioウェブパネルから設定できます。</string>
+    <string name="profile_custom_avatar_web_panel_note">カスタムアバターURLはFusion Passウェブパネルから設定できます。</string>
     <string name="profile_avatar_category_supporter">サポーター</string>
     <string name="profile_editor_tab_avatar">アバター</string>
     <string name="profile_editor_tab_background">背景</string>
     <string name="profile_choose_background">プロフィール背景を選択</string>
-    <string name="profile_background_member_note">カスタム背景URLはNuvioウェブパネルから設定できます。</string>
+    <string name="profile_background_member_note">カスタム背景URLはFusion Passウェブパネルから設定できます。</string>
     <string name="profile_background_normal">通常</string>
     <string name="profile_background_custom">カスタム</string>
     <string name="p2p_resolving_stream">P2Pストリームの解決</string>
@@ -3009,8 +3009,8 @@
     <string name="tracking_status_connected">接続済み</string>
     <string name="tracking_status_disconnected">未接続</string>
     <string name="tracking_status_waiting">承認待ち</string>
-    <string name="tracking_watch_progress_dialog_subtitle">Nuvioが再開と視聴を続けるに読み取るサービスを選択。スクロブルは接続されているすべてのサービスでアクティブなままです。</string>
-    <string name="tracking_library_source_dialog_subtitle">Nuvioがライブラリに読み取るサービスを選択。再生スクロブルはすべての接続サービスに送信されます。</string>
+    <string name="tracking_watch_progress_dialog_subtitle">Fusion Passが再開と視聴を続けるに読み取るサービスを選択。スクロブルは接続されているすべてのサービスでアクティブなままです。</string>
+    <string name="tracking_library_source_dialog_subtitle">Fusion Passがライブラリに読み取るサービスを選択。再生スクロブルはすべての接続サービスに送信されます。</string>
     <string name="tracking_trakt_features_title">Trakt機能</string>
     <string name="tracking_simkl_anime_id_title">アニメID設定</string>
     <string name="tracking_simkl_anime_id_subtitle">アニメシリーズの識別方法を制御します。MALまたはKitsuを選択すると、各シーズンが単一のIMDB IDにグループ化される代わりに個別のエントリになります。</string>
@@ -3022,9 +3022,9 @@
     <string name="simkl_visit">Simklにアクセス</string>
     <string name="simkl_sync_info_action">同期の仕組み</string>
     <string name="simkl_sync_info_title">Simkl同期の仕組み</string>
-    <string name="simkl_sync_info_description">Nuvioは最大でも%1$d分に1回、Simklを確認します。他のアプリやSimklウェブサイト経由の変更は反映にその時間がかかる場合があります。</string>
+    <string name="simkl_sync_info_description">Fusion Passは最大でも%1$d分に1回、Simklを確認します。他のアプリやSimklウェブサイト経由の変更は反映にその時間がかかる場合があります。</string>
     <string name="simkl_sync_info_activity">各更新ではまずSimklに変更があるかを確認し、更新のみをダウンロードします。これはSimklのAPIルールに従い、不要なデータ使用を減らし、サービスの安定性維持に役立ちます。</string>
-    <string name="simkl_sync_info_manual">Nuvioでの変更はすぐにSimklに送信されます。リモートの変更をより早く確認したい場合は「今すぐ同期」を使用してください。</string>
+    <string name="simkl_sync_info_manual">Fusion Passでの変更はすぐにSimklに送信されます。リモートの変更をより早く確認したい場合は「今すぐ同期」を使用してください。</string>
     <string name="simkl_sync_info_library_statuses">Simklの「保留」または「中断」リストにある作品は「視聴を続ける」から非表示になります。いずれかのリストにある間は非表示が続きます。</string>
     <string name="simkl_sync_info_docs">Simkl同期ガイドを読む</string>
     <string name="simkl_status_syncing">Simklを同期中…</string>
@@ -3043,7 +3043,7 @@
     <string name="settings_style_zen_desc">シンプルでフラットなレイアウト</string>
     <string name="settings_style_horizon_desc">上部にナビゲーションタブ</string>
     <string name="tracking_accounts_subtitle">トラッキングサービスを接続・管理</string>
-    <string name="tracking_sources_subtitle">Nuvioがライブラリと視聴進行状況を読み取る場所を選択。再生スクロブルはすべての接続サービスに送信されます。</string>
+    <string name="tracking_sources_subtitle">Fusion Passがライブラリと視聴進行状況を読み取る場所を選択。再生スクロブルはすべての接続サービスに送信されます。</string>
     <string name="tracking_trakt_features_subtitle">Trakt固有の履歴、レビュー、レコメンド</string>
     <string name="tracking_simkl_features_title">Simkl機能</string>
     <string name="tracking_simkl_features_subtitle">Simkl固有の設定</string>
@@ -3117,7 +3117,7 @@
     <string name="audio_trailer_delay_sub">予告編の再生開始までの遅延時間</string>
     <string name="sub_secondary_lang_sub">優先言語が利用できない場合の代替言語</string>
     <string name="trakt_manual_code_description">ここに手動でのアクティベーションコードが表示されます。QRコードは必要ありません。</string>
-    <string name="licenses_attributions_simkl_body">Nuvioはアカウント認証、ウォッチリスト、視聴履歴、再生進行状況、スクロブルのためにSimklと接続します。映画、TV、アニメのトラッキングデータはSimklから提供されます。NuvioはSimklと提携または承認されていません。</string>
+    <string name="licenses_attributions_simkl_body">Fusion Passはアカウント認証、ウォッチリスト、視聴履歴、再生進行状況、スクロブルのためにSimklと接続します。映画、TV、アニメのトラッキングデータはSimklから提供されます。Fusion PassはSimklと提携または承認されていません。</string>
     <string name="licenses_attributions_simkl_title">Simkl</string>
     <string name="layout_episode_ratings">エピソード評価</string>
     <string name="layout_episode_ratings_sub">表示するエピソード評価を選択します。</string>
@@ -3131,7 +3131,7 @@
     <string name="player_post_play_manual_subtitle">再生</string>
     <string name="player_audio_dts_conversion_warning">このトラックでは自動変換が利用できないため、このテレビではDTSオーディオが再生されない場合があります。</string>
     <string name="player_audio_conversion_warning">このトラックでは自動変換が利用できないため、このテレビでは音声が再生されない場合があります。</string>
-    <string name="addon_remote_title">Nuvio TV - アドオンの管理</string>
+    <string name="addon_remote_title">Fusion Pass - アドオンの管理</string>
     <string name="addon_remote_signed_in">ログイン済み。アドオンおよびホームカタログの変更は、Web同期バックエンドを通じて反映させることができます。</string>
     <string name="addon_remote_signed_out">サインアウトしました。このスマートフォンでサインインしない限り、変更内容はこのブラウザでのみ保存されます。</string>
     <string name="addon_remote_checking_account">アカウントの状態を確認中...</string>

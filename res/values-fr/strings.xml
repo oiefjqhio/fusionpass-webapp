@@ -94,7 +94,7 @@
     <string name="web_import_invalid_json">JSON invalide</string>
     <string name="home_no_addons">Aucun addon installé. Ajoutez-en un pour commencer.</string>
     <string name="home_no_catalog_addons">Aucun addon de catalogue installé. Installez-en un pour afficher du contenu.</string>
-    <string name="auth_notice_nuvio_logged_out">Vous avez été déconnecté de Nuvio. Veuillez vous reconnecter.</string>
+    <string name="auth_notice_nuvio_logged_out">Vous avez été déconnecté de Fusion Pass. Veuillez vous reconnecter.</string>
     <string name="auth_notice_trakt_logged_out">Vous avez été déconnecté de Trakt. Veuillez vous reconnecter.</string>
     <string name="error_generic">Une erreur est survenue</string>
     <string name="action_retry">Réessayer</string>
@@ -304,7 +304,7 @@
     <string name="about_check_updates_subtitle">Télécharger la dernière version</string>
     <string name="about_privacy_policy">Politique de confidentialité</string>
     <string name="about_privacy_policy_subtitle">Consulter notre politique de confidentialité</string>
-    <string name="about_supporters_contributors">Soutenir Nuvio</string>
+    <string name="about_supporters_contributors">Soutenir Fusion Pass</string>
     <string name="about_supporters_contributors_subtitle">Soutenez le projet et consultez les remerciements de la communauté</string>
     <string name="about_debug_console_title">Débogage en mode console</string>
     <string name="about_debug_console_subtitle">Afficher les derniers événements erreur/avertissement</string>
@@ -347,8 +347,8 @@
     <string name="advanced_section_cache">Cache</string>
     <string name="advanced_fast_horizontal_navigation">Navigation horizontale rapide</string>
     <string name="advanced_fast_horizontal_navigation_subtitle">Augmenter la vitesse de répétition du pavé directionnel dans les rangées tout en conservant la limitation de la répétition.</string>
-    <string name="advanced_nuvio_focus_scroll">Défilement de la sélection Nuvio</string>
-    <string name="advanced_nuvio_focus_scroll_subtitle">Utiliser l’animation et le positionnement globaux personnalisés de Nuvio pour le défilement de la sélection.</string>
+    <string name="advanced_nuvio_focus_scroll">Défilement de la sélection Fusion Pass</string>
+    <string name="advanced_nuvio_focus_scroll_subtitle">Utiliser l’animation et le positionnement globaux personnalisés de Fusion Pass pour le défilement de la sélection.</string>
     <string name="advanced_memory_only_vertical_scroll">Défilement vertical en mémoire uniquement</string>
     <string name="advanced_memory_only_vertical_scroll_subtitle">Ignorer les requêtes d’images sur le disque et le réseau pendant le défilement vertical des rangées de l’accueil.</string>
     <string name="advanced_compose_highlighter">Surligneur Compose</string>
@@ -384,13 +384,13 @@
     <string name="sub_opacity">Opacité</string>
     <string name="action_none">Aucun</string>
     <string name="action_close">Fermer</string>
-    <string name="supporters_contributors_title">Soutenir Nuvio</string>
-    <string name="supporters_contributors_subtitle">Les personnes qui soutiennent Nuvio et les contributeurs qui le développent sur TV et sur mobile.</string>
+    <string name="supporters_contributors_title">Soutenir Fusion Pass</string>
+    <string name="supporters_contributors_subtitle">Les personnes qui soutiennent Fusion Pass et les contributeurs qui le développent sur TV et sur mobile.</string>
     <string name="supporters_contributors_supporters_copy">Les supporters et les donateurs permettent au projet de continuer à avancer, financent l’infrastructure et laissent de la place à des fonctionnalités ambitieuses.</string>
-    <string name="supporters_contributors_donate_copy">Nuvio restera gratuit et open source. Si vous souhaitez soutenir le projet, vous pouvez aider à couvrir le temps et l’infrastructure nécessaires à son développement.</string>
-    <string name="supporters_contributors_donate_button">Soutenir Nuvio</string>
+    <string name="supporters_contributors_donate_copy">Fusion Pass restera gratuit et open source. Si vous souhaitez soutenir le projet, vous pouvez aider à couvrir le temps et l’infrastructure nécessaires à son développement.</string>
+    <string name="supporters_contributors_donate_button">Soutenir Fusion Pass</string>
     <string name="supporters_contributors_qr_title">Scanner pour soutenir</string>
-    <string name="supporters_contributors_qr_subtitle">Ouvrez le lien sur votre téléphone pour soutenir Nuvio.</string>
+    <string name="supporters_contributors_qr_subtitle">Ouvrez le lien sur votre téléphone pour soutenir Fusion Pass.</string>
     <string name="supporters_contributors_qr_hint">Pointez l’appareil photo de votre téléphone vers le code QR ou utilisez le bouton ci-dessous.</string>
     <string name="supporters_contributors_back_button">Retour aux détails</string>
     <string name="supporters_tab">Supporters</string>
@@ -404,7 +404,7 @@
     <string name="sponsors_loading">Chargement des sponsors…</string>
     <string name="sponsors_empty">Aucun sponsor trouvé pour le moment.</string>
     <string name="sponsors_error_title">Impossible de charger les sponsors</string>
-    <string name="sponsors_detail_copy">Les sponsors font avancer Nuvio en soutenant les différents aspects de son développement.</string>
+    <string name="sponsors_detail_copy">Les sponsors font avancer Fusion Pass en soutenant les différents aspects de son développement.</string>
     <string name="sponsors_channel_unavailable">Canal sponsor indisponible.</string>
     <string name="sponsors_open_channel">Ouvrir le canal sponsor</string>
     <string name="contributors_loading">Chargement des contributeurs GitHub…</string>
@@ -467,8 +467,8 @@
     <string name="playback_player_ask_desc">Choisir le lecteur à chaque fois</string>
     <string name="playback_player_auto">Auto (le mieux adapté au contenu)</string>
     <string name="playback_player_auto_desc">ExoPlayer pour les films et les séries · mpv pour les animés</string>
-    <string name="playback_engine_exoplayer_desc">Meilleure compatibilité avec les fonctionnalités actuelles de Nuvio.</string>
-    <string name="playback_engine_mvplayer_desc">Utilise libmpv avec les commandes OSD de Nuvio. Expérimental.</string>
+    <string name="playback_engine_exoplayer_desc">Meilleure compatibilité avec les fonctionnalités actuelles de Fusion Pass.</string>
+    <string name="playback_engine_mvplayer_desc">Utilise libmpv avec les commandes OSD de Fusion Pass. Expérimental.</string>
     <string name="video_section">Vidéo</string>
     <string name="audio_trailer_section">Bande-annonce</string>
     <string name="audio_autoplay_trailers">Lecture automatique des bandes-annonces</string>
@@ -799,11 +799,11 @@
     <string name="trakt_watch_progress_title">Progression de visionnage</string>
     <string name="trakt_watch_progress_subtitle">Choisir la source de progression qui alimente la reprise et Continuer à regarder</string>
     <string name="trakt_watch_progress_dialog_title">Progression de visionnage</string>
-    <string name="trakt_watch_progress_dialog_subtitle">Choisissez si la reprise et Continuer à regarder utilisent Trakt ou Nuvio Sync, le scrobbling Trakt restant actif.</string>
+    <string name="trakt_watch_progress_dialog_subtitle">Choisissez si la reprise et Continuer à regarder utilisent Trakt ou Fusion Pass Sync, le scrobbling Trakt restant actif.</string>
     <string name="trakt_watch_progress_source_trakt">Trakt</string>
     <string name="trakt_watch_progress_source_nuvio">Fusion Pass Sync</string>
     <string name="trakt_library_source_title">Source de la bibliothèque</string>
-    <string name="trakt_library_source_subtitle">Choisir la source que Nuvio lit pour votre bibliothèque</string>
+    <string name="trakt_library_source_subtitle">Choisir la source que Fusion Pass lit pour votre bibliothèque</string>
     <string name="trakt_library_source_dialog_title">Source de la bibliothèque</string>
     <string name="trakt_library_source_dialog_subtitle">Choisissez où enregistrer et gérer les éléments de votre bibliothèque</string>
     <string name="trakt_library_source_trakt">Trakt</string>
@@ -852,7 +852,7 @@
     <string name="trakt_stat_watched_hours">Heures visionnées</string>
     <string name="trakt_disconnect">Déconnecter</string>
     <string name="trakt_disconnect_title">Déconnecter Trakt&#160;?</string>
-    <string name="trakt_disconnect_subtitle">Cela déconnectera votre compte Trakt de Nuvio.</string>
+    <string name="trakt_disconnect_subtitle">Cela déconnectera votre compte Trakt de Fusion Pass.</string>
     <string name="trakt_login">Se connecter</string>
     <string name="trakt_retry">Réessayer</string>
     <string name="trakt_back">Retour</string>
@@ -958,7 +958,7 @@
     <string name="profile_pin_overlay_set_support">Ce code PIN sera demandé avant l’ouverture de ce profil.</string>
     <string name="profile_pin_overlay_confirm_support">Saisissez de nouveau les mêmes 4 chiffres pour terminer la configuration.</string>
     <string name="profile_pin_overlay_mismatch">Les codes PIN ne correspondent pas. Saisissez de nouveau un code PIN.</string>
-    <string name="profile_pin_overlay_forgot_hint">Code PIN oublié&#160;? Réinitialisez-le depuis votre compte Nuvio sur le site web de Nuvio.</string>
+    <string name="profile_pin_overlay_forgot_hint">Code PIN oublié&#160;? Réinitialisez-le depuis votre compte Fusion Pass sur le site web de Fusion Pass.</string>
     <string name="profile_pin_overlay_back_hint">Appuyez sur «&#160;Retour&#160;» pour annuler</string>
     <string name="essential_addon_setup_title">Configurer les addons</string>
     <string name="essential_addon_setup_subtitle">Installez un addon pour commencer à regarder du contenu. Vous pourrez en ajouter d’autres plus tard depuis la section Addons.</string>
@@ -1016,7 +1016,7 @@
     <string name="stream_type_torrent">Torrent</string>
     <string name="stream_type_youtube">YouTube</string>
     <string name="p2p_consent_title">Streaming P2P</string>
-    <string name="p2p_consent_body">Ce flux utilise la technologie pair-à-pair (P2P). En activant le P2P, vous reconnaissez et acceptez que&#160;:\n\n\u2022 Votre adresse IP sera visible par les autres pairs du réseau\n\u2022 Vous êtes seul responsable du contenu auquel vous accédez\n\u2022 Vous confirmez avoir le droit légal de diffuser ce contenu dans votre juridiction\n\u2022 Nuvio n’héberge, ne distribue ni ne contrôle aucun contenu P2P\n\u2022 Nuvio ne peut être tenu responsable des conséquences juridiques liées à votre utilisation du streaming P2P\n\nVous utilisez cette fonctionnalité entièrement à vos propres risques. Le P2P peut être désactivé à tout moment dans les paramètres.</string>
+    <string name="p2p_consent_body">Ce flux utilise la technologie pair-à-pair (P2P). En activant le P2P, vous reconnaissez et acceptez que&#160;:\n\n\u2022 Votre adresse IP sera visible par les autres pairs du réseau\n\u2022 Vous êtes seul responsable du contenu auquel vous accédez\n\u2022 Vous confirmez avoir le droit légal de diffuser ce contenu dans votre juridiction\n\u2022 Fusion Pass n’héberge, ne distribue ni ne contrôle aucun contenu P2P\n\u2022 Fusion Pass ne peut être tenu responsable des conséquences juridiques liées à votre utilisation du streaming P2P\n\nVous utilisez cette fonctionnalité entièrement à vos propres risques. Le P2P peut être désactivé à tout moment dans les paramètres.</string>
     <string name="p2p_consent_enable">Activer le P2P</string>
     <string name="p2p_consent_cancel">Annuler</string>
     <string name="settings_p2p_title">Streaming P2P</string>
@@ -1360,11 +1360,11 @@
     <string name="catalog_see_all_from">depuis %1$s</string>
     <string name="catalog_see_all_empty_title">Aucun élément disponible</string>
     <string name="catalog_see_all_empty_subtitle">Essayez un autre catalogue ou revenez plus tard</string>
-    <string name="layout_selection_welcome">Bienvenue sur Nuvio</string>
+    <string name="layout_selection_welcome">Bienvenue sur Fusion Pass</string>
     <string name="layout_selection_subtitle">Choisissez la disposition de votre écran d’accueil</string>
     <string name="layout_selection_continue">Continuer</string>
     <string name="update_title">Mise à jour de l’application</string>
-    <string name="update_installer_required">Utilisez Nuvio TV Installer pour mettre à jour l’application sur votre téléviseur.</string>
+    <string name="update_installer_required">Utilisez Fusion Pass Installer pour mettre à jour l’application sur votre téléviseur.</string>
     <string name="update_release_notes">Notes de version</string>
     <string name="update_release_notes_unavailable">Aucune description de la version n’est disponible.</string>
     <string name="update_downloading">Téléchargement de la mise à jour</string>
@@ -1372,7 +1372,7 @@
     <string name="update_downloading_ellipsis">Téléchargement…</string>
     <string name="update_unknown_sources">Autorisez les installations depuis des sources inconnues pour continuer.</string>
     <string name="account_title">Compte</string>
-    <string name="account_sign_in_description">Connectez-vous pour synchroniser votre bibliothèque, votre progression de visionnage, vos addons et vos plugins entre vos appareils. La bibliothèque est synchronisée via Nuvio Sync lorsque Trakt n’est pas connecté, et la progression de visionnage peut utiliser Trakt ou Nuvio Sync.</string>
+    <string name="account_sign_in_description">Connectez-vous pour synchroniser votre bibliothèque, votre progression de visionnage, vos addons et vos plugins entre vos appareils. La bibliothèque est synchronisée via Fusion Pass Sync lorsque Trakt n’est pas connecté, et la progression de visionnage peut utiliser Trakt ou Fusion Pass Sync.</string>
     <string name="account_sync_code_title">Code de synchronisation</string>
     <string name="account_sync_code_description">Synchronisez vos appareils sans créer de compte.</string>
     <string name="account_linked_devices">Appareils associés (%1$d)</string>
@@ -1547,7 +1547,7 @@
     <string name="cd_preview">Aperçu</string>
     <string name="cd_test">Tester</string>
     <string name="cd_unlink">Dissocier</string>
-    <string name="cd_nuvio_logo">NuvioTV</string>
+    <string name="cd_nuvio_logo">Fusion PassTV</string>
     <string name="cd_trakt_logo">Logo Trakt</string>
     <string name="cd_trakt_qr">Code QR d’activation Trakt</string>
     <string name="cd_imdb">IMDb</string>
@@ -1686,7 +1686,7 @@
     <string name="collections_editor_tmdb_collection_helper">Exemple&#160;: Star Wars Collection, Harry Potter Collection ou une URL de collection.</string>
     <string name="collections_editor_tmdb_network_helper">Exemples d’ID&#160;: Netflix 213, HBO 49, Disney+ 2739.</string>
     <string name="collections_editor_tmdb_list_helper">Exemple&#160;: https://www.themoviedb.org/list/8504994 ou 8504994.</string>
-    <string name="collections_editor_tmdb_title_helper">Affiché comme nom de la rangée ou de l’onglet. Si le champ est vide, Nuvio en crée un à partir de la source.</string>
+    <string name="collections_editor_tmdb_title_helper">Affiché comme nom de la rangée ou de l’onglet. Si le champ est vide, Fusion Pass en crée un à partir de la source.</string>
     <string name="collections_editor_tmdb_quick_genres">Genres rapides</string>
     <string name="collections_editor_tmdb_quick_languages">Langues rapides</string>
     <string name="collections_editor_tmdb_quick_countries">Pays rapides</string>
@@ -1834,7 +1834,7 @@
     <string name="experience_mode_confirm_essential_title">Passer en mode Essentiel&#160;?</string>
     <string name="experience_mode_essential">Essentiel</string>
     <string name="experience_mode_advanced">Avancé</string>
-    <string name="experience_mode_choose_title">Choisissez votre expérience Nuvio</string>
+    <string name="experience_mode_choose_title">Choisissez votre expérience Fusion Pass</string>
     <string name="experience_mode_choose_subtitle">Commencez simplement ou débloquez toutes les options de personnalisation. Vous pouvez changer à tout moment.</string>
     <string name="experience_mode_essential_card_subtitle">Configuration ciblée, addons, bases de la lecture, Trakt et paramètres du compte.</string>
     <string name="experience_mode_advanced_card_subtitle">Tous les paramètres, contrôles de disposition, ordre des catalogues, collections, plugins et diagnostics.</string>
@@ -1893,7 +1893,7 @@
     <string name="experience_mode_switch_to_essential_subtitle">Masquer les écrans de configuration avancée sans modifier vos valeurs enregistrées.</string>
     <string name="settings_experience">Expérience</string>
     <string name="settings_experience_subtitle">Essentiel ou avancé</string>
-    <string name="profile_custom_avatar_web_panel_note">Les URL d’avatar personnalisé peuvent être configurées depuis le panneau web de Nuvio.</string>
+    <string name="profile_custom_avatar_web_panel_note">Les URL d’avatar personnalisé peuvent être configurées depuis le panneau web de Fusion Pass.</string>
     <string name="tv_channel_continue_watching">Continuer à regarder</string>
     <string name="catalog_see_all_title_fallback">Catalogue</string>
     <string name="collections_editor_emoji_category_streaming">Streaming</string>
@@ -1933,7 +1933,7 @@
     <string name="autoplay_regex_preset_english">Anglais</string>
     <string name="autoplay_regex_preset_no_cam_ts">Sans CAM/TS</string>
     <string name="autoplay_regex_preset_no_remux_hdr">Sans REMUX/HDR</string>
-    <string name="playback_player_internal_desc">Utiliser le lecteur intégré de NuvioTV</string>
+    <string name="playback_player_internal_desc">Utiliser le lecteur intégré de Fusion PassTV</string>
     <string name="player_torrent_peer_info">%1$d seeders · %2$d pairs</string>
     <string name="player_torrent_buffered_status">%1$s en mémoire tampon · %2$s · %3$s</string>
     <string name="player_torrent_status">%1$s · %2$s</string>
@@ -2085,22 +2085,22 @@
     <string name="about_licenses_attributions">Licences et attributions</string>
     <string name="about_licenses_attributions_subtitle">Sources de données, remerciements et licences Android</string>
     <string name="licenses_attributions_title">Licences et attributions</string>
-    <string name="licenses_attributions_subtitle">Fournisseurs de données, crédits des services et licences de lecture Android utilisés par Nuvio TV.</string>
+    <string name="licenses_attributions_subtitle">Fournisseurs de données, crédits des services et licences de lecture Android utilisés par Fusion Pass.</string>
     <string name="licenses_attributions_section_app">LICENCE DE L’APPLICATION</string>
     <string name="licenses_attributions_section_data">DONNÉES ET SERVICES</string>
     <string name="licenses_attributions_section_playback">LICENCES DE LECTURE ANDROID</string>
     <string name="licenses_attributions_nuvio_title">Fusion Pass</string>
     <string name="licenses_attributions_nuvio_body">Le code source et les conditions de licence sont disponibles dans le dépôt du projet. Distribué sous licence GNU General Public License v3.0.</string>
     <string name="licenses_attributions_tmdb_title">The Movie Database (TMDB)</string>
-    <string name="licenses_attributions_tmdb_body">Nuvio utilise l’API TMDB pour les métadonnées des films et des séries, les visuels, les bandes-annonces, la distribution, les détails de production, les collections et les recommandations. Ce produit utilise l’API TMDB, mais n’est ni approuvé ni certifié par TMDB.</string>
+    <string name="licenses_attributions_tmdb_body">Fusion Pass utilise l’API TMDB pour les métadonnées des films et des séries, les visuels, les bandes-annonces, la distribution, les détails de production, les collections et les recommandations. Ce produit utilise l’API TMDB, mais n’est ni approuvé ni certifié par TMDB.</string>
     <string name="licenses_attributions_trakt_title">Trakt</string>
-    <string name="licenses_attributions_trakt_body">Nuvio se connecte à Trakt pour l’authentification du compte, l’historique de visionnage, la synchronisation de la progression, les données de la bibliothèque, les notes, les listes et les commentaires. Nuvio n’est ni affilié à Trakt ni approuvé par Trakt.</string>
+    <string name="licenses_attributions_trakt_body">Fusion Pass se connecte à Trakt pour l’authentification du compte, l’historique de visionnage, la synchronisation de la progression, les données de la bibliothèque, les notes, les listes et les commentaires. Fusion Pass n’est ni affilié à Trakt ni approuvé par Trakt.</string>
     <string name="licenses_attributions_mdblist_title">MDBList</string>
-    <string name="licenses_attributions_mdblist_body">Nuvio utilise MDBList pour les notes, l’historique de visionnage et le suivi de lecture. Nuvio n’est ni affilié à MDBList ni approuvé par MDBList.</string>
+    <string name="licenses_attributions_mdblist_body">Fusion Pass utilise MDBList pour les notes, l’historique de visionnage et le suivi de lecture. Fusion Pass n’est ni affilié à MDBList ni approuvé par MDBList.</string>
     <string name="licenses_attributions_introdb_title">IntroDB</string>
-    <string name="licenses_attributions_introdb_body">Nuvio utilise l’API IntroDB pour les repères temporels d’intro, de résumé, de générique et d’aperçu fournis par la communauté et utilisés par les commandes de saut. Nuvio n’est ni affilié à IntroDB ni approuvé par IntroDB.</string>
+    <string name="licenses_attributions_introdb_body">Fusion Pass utilise l’API IntroDB pour les repères temporels d’intro, de résumé, de générique et d’aperçu fournis par la communauté et utilisés par les commandes de saut. Fusion Pass n’est ni affilié à IntroDB ni approuvé par IntroDB.</string>
     <string name="licenses_attributions_imdb_title">Jeux de données non commerciaux d’IMDb</string>
-    <string name="licenses_attributions_imdb_body">Nuvio utilise les jeux de données non commerciaux d’IMDb, dont title.ratings.tsv.gz, pour les notes et le nombre de votes IMDb. Informations fournies par IMDb (https://www.imdb.com). Utilisées avec autorisation. Les données d’IMDb sont destinées à un usage personnel et non commercial, conformément aux conditions d’IMDb.</string>
+    <string name="licenses_attributions_imdb_body">Fusion Pass utilise les jeux de données non commerciaux d’IMDb, dont title.ratings.tsv.gz, pour les notes et le nombre de votes IMDb. Informations fournies par IMDb (https://www.imdb.com). Utilisées avec autorisation. Les données d’IMDb sont destinées à un usage personnel et non commercial, conformément aux conditions d’IMDb.</string>
     <string name="licenses_attributions_exoplayer_title">AndroidX Media3 ExoPlayer 1.8.0</string>
     <string name="licenses_attributions_exoplayer_body">Utilisé comme moteur de lecture Android. Distribué sous licence Apache, version 2.0.</string>
     <string name="licenses_attributions_libmpv_title">libmpv / libmpv-android</string>
@@ -2280,7 +2280,7 @@
     <string name="debrid_disconnect">Déconnecter</string>
     <string name="debrid_device_auth_connected">%1$s est connecté sur cet appareil.</string>
     <string name="debrid_device_auth_starting">Démarrage de la connexion sécurisée…</string>
-    <string name="debrid_device_auth_instructions">Scannez le code QR et saisissez ce code pour autoriser Nuvio.</string>
+    <string name="debrid_device_auth_instructions">Scannez le code QR et saisissez ce code pour autoriser Fusion Pass.</string>
     <string name="debrid_device_auth_code_copied">Code copié.</string>
     <string name="debrid_device_auth_waiting">En attente d’approbation…</string>
     <string name="debrid_device_auth_failed">Impossible de démarrer la connexion.</string>
@@ -2720,13 +2720,13 @@
     <string name="plugin_preserved_subtitle">%1$d source(s) héritée(s) et %2$d ligne(s) distante(s) inconnue(s) sont conservées, mais jamais exécutées ni réécrites.</string>
     <string name="plugin_security_note">Le code du plugin s’exécute dans un Worker limité. Le réseau passe par le service TV inclus dans le package, avec des cibles HTTP(S) publiques, des limites de taille, des délais et l’annulation, sans accès au stockage TV ni aux API natives.</string>
     <string name="plugin_default_supported_types">film/télévision</string>
-    <string name="settings.plugins.openSubtitle">Gérer les fournisseurs Nuvio JS exécutables et les métadonnées externes conservées</string>
+    <string name="settings.plugins.openSubtitle">Gérer les fournisseurs Fusion Pass JS exécutables et les métadonnées externes conservées</string>
     <string name="home.continueStatusWatchedPercent">{{percent}} % regardé</string>
     <string name="player_post_play_play_manually">Regarder manuellement</string>
 <string name="server_options_title">Options du serveur</string>
 <string name="server_options_content_description">Options du serveur</string>
 <string name="server_options_custom_active">Connectée à un serveur auto-hébergé</string>
-<string name="server_options_official_active">Utilisation du serveur officiel d\'Nuvio</string>
+<string name="server_options_official_active">Utilisation du serveur officiel d\'Fusion Pass</string>
 <string name="server_options_connect_custom">Se connecter à un serveur personnalisé</string>
 <string name="server_options_change_custom">Se connecter à un autre serveur</string>
 <string name="server_options_use_official">Utiliser le serveur officiel</string>
@@ -2787,7 +2787,7 @@
     <string name="auth_qr_terms_prefix">En m’inscrivant ou en me connectant, j’accepte les</string>
     <string name="auth_qr_terms_link">Conditions d’utilisation</string>
     <string name="auth_qr_manual_instruction">Ou rendez-vous sur %1$s et saisissez</string>
-    <string name="unsupported_device_warning">Vous pouvez tout de même essayer de démarrer Nuvio TV, mais l’application peut ne pas fonctionner correctement sur ce téléviseur. Cette configuration n’est pas officiellement prise en charge.</string>
+    <string name="unsupported_device_warning">Vous pouvez tout de même essayer de démarrer Fusion Pass, mais l’application peut ne pas fonctionner correctement sur ce téléviseur. Cette configuration n’est pas officiellement prise en charge.</string>
     <string name="unsupported_device_try_anyway">Essayer quand même</string>
 
     <string name="player_post_play_because">Parce que vous avez regardé %1$s</string>
@@ -2811,7 +2811,7 @@
     <string name="party_start_title">Regarder ensemble</string>
     <string name="party_start_description">Invitez vos amis. Chacun lit depuis ses propres sources et reste synchronisé.</string>
     <string name="party_start_action">Lancer une watch party</string>
-    <string name="party_sign_in_required">Connectez-vous à votre compte Nuvio pour utiliser les watch parties.</string>
+    <string name="party_sign_in_required">Connectez-vous à votre compte Fusion Pass pour utiliser les watch parties.</string>
     <string name="party_unavailable">Les watch parties ne sont pas disponibles pour le moment.</string>
     <string name="party_experimental">Les watch parties sont expérimentales et peuvent ne pas fonctionner comme prévu.</string>
     <string name="party_code_label">Code de la watch party</string>
@@ -2879,7 +2879,7 @@
     <string name="party_share_unavailable">Ce flux ne peut pas être partagé.</string>
     <string name="party_shared_by">Partagé par %1$s</string>
     <string name="party_invite_scan">Scannez avec un téléphone pour rejoindre</string>
-    <string name="party_invite_share">Ou partagez le code. Vos amis peuvent le saisir dans Watch party sur n’importe quelle application Nuvio.</string>
+    <string name="party_invite_share">Ou partagez le code. Vos amis peuvent le saisir dans Watch party sur n’importe quelle application Fusion Pass.</string>
     <string name="party_invite_qr">Code QR d’invitation à la watch party</string>
     <string name="tracking_simkl_anime_id_subtitle">Détermine la façon dont les séries d’animés sont identifiées. Choisir MAL ou Kitsu attribue à chaque saison sa propre entrée, au lieu de les regrouper sous un seul ID IMDb.</string>
     <string name="tracking_simkl_anime_id_imdb">Préférer IMDb</string>
@@ -2898,7 +2898,7 @@
     <string name="dv7_libdovi_mode_3_sub" translatable="false">Convert Profile 5 (DV5) streams to Profile 8.1. Same conversion the Convert DV5 to DV8.1 toggle uses.</string>
     <string name="dv7_libdovi_mode_4_title" translatable="false">Mode 4 — 8.4 (static)</string>
     <string name="dv7_libdovi_mode_4_sub" translatable="false">Convert to static profile 8.4.</string>
-    <string name="simkl_sync_info_description">Nuvio vérifie automatiquement Simkl au maximum une fois toutes les %1$d minutes. Les modifications effectuées depuis une autre application ou depuis le site de Simkl peuvent mettre autant de temps à apparaître.</string>
+    <string name="simkl_sync_info_description">Fusion Pass vérifie automatiquement Simkl au maximum une fois toutes les %1$d minutes. Les modifications effectuées depuis une autre application ou depuis le site de Simkl peuvent mettre autant de temps à apparaître.</string>
     <string name="stream_resume_from_time">Reprendre à %1$s</string>
     <string name="stream_resume_from_percent">Reprendre à %1$d&#160;%%</string>
     <string name="mdblist_tracking_description">Synchroniser l’historique de visionnage et la progression de lecture entre vos appareils</string>
@@ -2965,10 +2965,10 @@
     <string name="custom_theme_preview_ring">Élément sélectionné</string>
     <string name="supporters_level_supporter">Supporter</string>
     <string name="supporters_level_supporter_plus">Supporter+</string>
-    <string name="supporters_since">Soutient Nuvio depuis %1$s</string>
-    <string name="supporters_since_unknown">Soutient Nuvio avec fierté</string>
-    <string name="supporter_membership_title">Adhésion Supporter Nuvio</string>
-    <string name="supporter_membership_description">Soutenir Nuvio aide à couvrir l’infrastructure et le développement continu, tout en gardant l’expérience de base gratuite pour tous.</string>
+    <string name="supporters_since">Soutient Fusion Pass depuis %1$s</string>
+    <string name="supporters_since_unknown">Soutient Fusion Pass avec fierté</string>
+    <string name="supporter_membership_title">Adhésion Supporter Fusion Pass</string>
+    <string name="supporter_membership_description">Soutenir Fusion Pass aide à couvrir l’infrastructure et le développement continu, tout en gardant l’expérience de base gratuite pour tous.</string>
     <string name="supporter_membership_view">Voir l’adhésion</string>
     <string name="supporter_membership_manage">Gérer l’adhésion</string>
     <string name="supporter_membership_refresh">Actualiser</string>
@@ -2981,7 +2981,7 @@
     <string name="supporter_membership_tier_supporter">Supporter</string>
     <string name="supporter_membership_tier_supporter_plus">Supporter Plus</string>
     <string name="supporter_membership_connected_title">Patreon est connecté</string>
-    <string name="supporter_membership_connected_description">Aucun niveau Nuvio actif n’a été trouvé sur ce compte Patreon. Consultez les options disponibles ou actualisez après avoir modifié votre adhésion Patreon.</string>
+    <string name="supporter_membership_connected_description">Aucun niveau Fusion Pass actif n’a été trouvé sur ce compte Patreon. Consultez les options disponibles ou actualisez après avoir modifié votre adhésion Patreon.</string>
     <string name="supporter_membership_scan_support">Scanner pour voir l’adhésion</string>
     <string name="supporter_membership_scan_support_description">Ouvrez la page d’adhésion Supporter sur votre téléphone.</string>
     <string name="supporter_membership_scan_manage">Scanner pour gérer l’adhésion</string>
@@ -3024,8 +3024,8 @@
     <string name="tracking_status_connected">Connecté</string>
     <string name="tracking_status_disconnected">Non connecté</string>
     <string name="tracking_status_waiting">En attente d’approbation</string>
-    <string name="tracking_watch_progress_dialog_subtitle">Choisissez le service que Nuvio lit pour la reprise et la section Continuer à regarder. Le scrobbling reste actif pour tous les services connectés.</string>
-    <string name="tracking_library_source_dialog_subtitle">Choisissez le service que Nuvio lit pour votre bibliothèque. La lecture est scrobblée vers tous les services connectés.</string>
+    <string name="tracking_watch_progress_dialog_subtitle">Choisissez le service que Fusion Pass lit pour la reprise et la section Continuer à regarder. Le scrobbling reste actif pour tous les services connectés.</string>
+    <string name="tracking_library_source_dialog_subtitle">Choisissez le service que Fusion Pass lit pour votre bibliothèque. La lecture est scrobblée vers tous les services connectés.</string>
     <string name="tracking_trakt_features_title">Fonctionnalités Trakt</string>
     <string name="tracking_simkl_anime_id_title">Préférence d’ID pour les animés</string>
     <string name="simkl_account_title">Compte Simkl</string>
@@ -3050,7 +3050,7 @@
     <string name="settings_card_depth_surface_cast">Distribution</string>
     <string name="settings_card_depth_surface_trailers">Bandes-annonces</string>
     <string name="tracking_accounts_subtitle">Connecter et gérer les services de suivi</string>
-    <string name="tracking_sources_subtitle">Choisissez d’où Nuvio lit votre bibliothèque et votre progression de visionnage. La lecture est scrobblée vers tous les services connectés.</string>
+    <string name="tracking_sources_subtitle">Choisissez d’où Fusion Pass lit votre bibliothèque et votre progression de visionnage. La lecture est scrobblée vers tous les services connectés.</string>
     <string name="tracking_trakt_features_subtitle">Historique, critiques et recommandations propres à Trakt</string>
     <string name="tracking_simkl_features_title">Fonctionnalités Simkl</string>
     <string name="tracking_simkl_features_subtitle">Paramètres propres à Simkl</string>
@@ -3110,7 +3110,7 @@
     <string name="tracking_removal_impact_history">l’historique de visionnage</string>
     <string name="tracking_removal_impact_rating">la note</string>
     <string name="tracking_removal_impact_history_rating">l’historique de visionnage et la note</string>
-    <string name="licenses_attributions_simkl_body">Nuvio se connecte à Simkl pour l’authentification du compte, les listes de suivi, l’historique de visionnage, la progression de lecture et le scrobbling. Les données de suivi des films, des séries et des animés sont fournies par Simkl. Nuvio n’est ni affilié à Simkl ni approuvé par Simkl.</string>
+    <string name="licenses_attributions_simkl_body">Fusion Pass se connecte à Simkl pour l’authentification du compte, les listes de suivi, l’historique de visionnage, la progression de lecture et le scrobbling. Les données de suivi des films, des séries et des animés sont fournies par Simkl. Fusion Pass n’est ni affilié à Simkl ni approuvé par Simkl.</string>
     <string name="licenses_attributions_simkl_title">Simkl</string>
     <string name="layout_episode_ratings">Notes des épisodes</string>
     <string name="layout_episode_ratings_sub">Choisir quelles notes d’épisodes sont visibles.</string>
@@ -3236,7 +3236,7 @@
     <string name="layout_perf_reduced">Effets réduits</string>
     <string name="layout_perf_full">Effets complets</string>
     <string name="settings_stream_badges_description">Afficher des infobulles sur la qualité, le HDR, le codec, l\'audio et la taille dans les résultats de recherche.</string>
-    <string name="profile_background_member_note">Les URL d’arrière-plan personnalisé peuvent être configurées depuis le panneau web de Nuvio.</string>
+    <string name="profile_background_member_note">Les URL d’arrière-plan personnalisé peuvent être configurées depuis le panneau web de Fusion Pass.</string>
     <string name="p2p_resolving_stream">Résolution d\'un flux P2P</string>
     <string name="p2p_resolution_failed">Impossible de lancer ce flux torrent.</string>
     <string name="enginefs_resolution_failed">Impossible de lancer ce flux torrent.</string>
@@ -3287,7 +3287,7 @@
     <string name="skip_outro">Passer la fin du générique</string>
     <string name="settings_tracking_subtitle">Gérer les connexions à Trakt et Simkl</string>
     <string name="simkl_sync_info_activity">Chaque actualisation commence par vérifier si Simkl signale des modifications, puis ne télécharge que les mises à jour. Cela respecte les règles de l’API de Simkl, limite la consommation de données inutile et contribue à la stabilité du service.</string>
-    <string name="simkl_sync_info_manual">Les modifications effectuées dans Nuvio sont envoyées immédiatement à Simkl. Utilisez «&#160;Synchroniser maintenant&#160;» chaque fois que vous souhaitez que Nuvio recherche plus tôt les modifications distantes.</string>
+    <string name="simkl_sync_info_manual">Les modifications effectuées dans Fusion Pass sont envoyées immédiatement à Simkl. Utilisez «&#160;Synchroniser maintenant&#160;» chaque fois que vous souhaitez que Fusion Pass recherche plus tôt les modifications distantes.</string>
     <string name="simkl_sync_info_library_statuses">Les séries placées dans les listes «&#160;En pause&#160;» ou «&#160;Abandonnés&#160;» de Simkl sont masquées de Continuer à regarder. Elles restent masquées tant qu’elles figurent dans l’une de ces listes.</string>
     <string name="layout_cw_card_style">Style « carte »</string>
     <string name="audio_trailer_delay_sub">Délai avant le début de la lecture de la bande-annonce</string>
@@ -3296,7 +3296,7 @@
     <string name="player_post_play_manual_subtitle">Regarder</string>
     <string name="player_audio_dts_conversion_warning">L\'audio DTS risque de ne pas fonctionner sur ce téléviseur, car la conversion automatique n\'est pas disponible pour cette piste.</string>
     <string name="player_audio_conversion_warning">Le son risque de ne pas fonctionner sur ce téléviseur, car la conversion automatique n\'est pas disponible pour cette piste.</string>
-    <string name="addon_remote_title">Nuvio TV - Gérer les Addons</string>
+    <string name="addon_remote_title">Fusion Pass - Gérer les Addons</string>
     <string name="addon_remote_signed_in">Connexion établie. Les modifications apportées aux Addons et au catalogue d\'accueil peuvent être synchronisées via le backend de synchronisation Web.</string>
     <string name="addon_remote_signed_out">Déconnecté. Les modifications ne sont enregistrées que dans ce navigateur, sauf si vous vous connectez sur ce téléphone.</string>
     <string name="addon_remote_checking_account">Vérification de l\'état du compte...</string>
@@ -3506,7 +3506,7 @@
     <string name="sub_reset_appearance">Réinitialiser l’apparence</string>
     <string name="sub_background">Arrière-plan</string>
     <string name="addon_tracking_consent_title">Addon de suivi</string>
-    <string name="addon_tracking_consent_body">%1$s est un addon de suivi. Nuvio lui enverra votre activité&#160;: ce que vous lancez, mettez en pause et arrêtez avec la position de lecture, ce que vous ajoutez à votre bibliothèque ou en retirez, et ce que vous marquez comme vu ou non vu. Ces données quittent Nuvio et sont traitées par le développeur de l’addon et par le service auquel il se connecte.</string>
+    <string name="addon_tracking_consent_body">%1$s est un addon de suivi. Fusion Pass lui enverra votre activité&#160;: ce que vous lancez, mettez en pause et arrêtez avec la position de lecture, ce que vous ajoutez à votre bibliothèque ou en retirez, et ce que vous marquez comme vu ou non vu. Ces données quittent Fusion Pass et sont traitées par le développeur de l’addon et par le service auquel il se connecte.</string>
     <string name="addon_tracking_consent_checkbox">J’accepte de partager mon activité de visionnage et ma bibliothèque avec cet addon</string>
     <string name="addon_tracking_consent_cancel">Annuler</string>
     <string name="addon_tracking_consent_install">Installer</string>

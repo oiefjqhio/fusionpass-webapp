@@ -96,7 +96,7 @@
     <string name="web_import_invalid_json">Érvénytelen JSON</string>
     <string name="home_no_addons">Nincsenek telepített bővítmények. A kezdéshez adj hozzá egyet.</string>
     <string name="home_no_catalog_addons">Nincsenek katalógusbővítmények. Telepíts egyet a tartalom megtekintéséhez.</string>
-    <string name="auth_notice_nuvio_logged_out">Kijelentkeztél a Nuvio-ból. Kérlek, jelentkezz be újra.</string>
+    <string name="auth_notice_nuvio_logged_out">Kijelentkeztél a Fusion Pass-ból. Kérlek, jelentkezz be újra.</string>
     <string name="auth_notice_trakt_logged_out">Kijelentkeztél a Trakt-ból. Kérlek, csatlakozz újra.</string>
     <string name="error_generic">Hiba történt</string>
     <string name="action_retry">Próbáld újra</string>
@@ -332,7 +332,7 @@
     <string name="about_check_updates_subtitle">A legújabb verzió letöltése</string>
     <string name="about_privacy_policy">Adatvédelmi irányelvek</string>
     <string name="about_privacy_policy_subtitle">Adatvédelmi irányelvek megtekintése</string>
-    <string name="about_supporters_contributors">Nuvio támogatása</string>
+    <string name="about_supporters_contributors">Fusion Pass támogatása</string>
     <string name="about_supporters_contributors_subtitle">Támogasd a projektet, és nézd meg a közösségi közreműködőket</string>
     <string name="about_debug_console_title">Debug konzol</string>
     <string name="about_debug_console_subtitle">Legutóbbi hibák/figyelmeztetések megjelenítése</string>
@@ -345,7 +345,7 @@
     <string name="about_licenses_attributions">Licencek és forrásmegjelölések</string>
     <string name="about_licenses_attributions_subtitle">Adatforrások, köszönetnyilvánítások és Android licencek</string>
     <string name="licenses_attributions_title">Licencek és forrásmegjelölések</string>
-    <string name="licenses_attributions_subtitle">A Nuvio TV által használt adatszolgáltatók, szolgáltatási köszönetnyilvánítások és Android lejátszási licencek.</string>
+    <string name="licenses_attributions_subtitle">A Fusion Pass által használt adatszolgáltatók, szolgáltatási köszönetnyilvánítások és Android lejátszási licencek.</string>
     <string name="licenses_attributions_section_app">ALKALMAZÁS LICENC</string>
     <string name="licenses_attributions_section_data">ADATOK ÉS SZOLGÁLTATÁSOK</string>
     <string name="licenses_attributions_section_playback">ANDROID LEJÁTSZÁSI LICENCEK</string>
@@ -354,9 +354,9 @@
     <string name="licenses_attributions_tmdb_title">The Movie Database (TMDB)</string>
     <string name="licenses_attributions_tmdb_body">A Fusion Pass a TMDB API-t használja a filmek és tévéműsorok metaadataihoz, borítóképekhez, előzetesekhez, stáblistákhoz, gyártási adatokhoz, gyűjteményekhez és ajánlásokhoz. Ez a termék a TMDB API-t használja, de a TMDB nem támogatja és nem hagyta jóvá.</string>
     <string name="licenses_attributions_trakt_title">Trakt</string>
-    <string name="licenses_attributions_trakt_body">A Nuvio a Trakt-hoz csatlakozik a fiók hitelesítéséhez, a megtekintési előzményekhez, a folyamat szinkronizálásához, a könyvtári adatokhoz, az értékelésekhez, a listákhoz és a véleményekhez. A Nuvio nem áll kapcsolatban a Trakt-tal, és az nem hagyta jóvá.</string>
+    <string name="licenses_attributions_trakt_body">A Fusion Pass a Trakt-hoz csatlakozik a fiók hitelesítéséhez, a megtekintési előzményekhez, a folyamat szinkronizálásához, a könyvtári adatokhoz, az értékelésekhez, a listákhoz és a véleményekhez. A Fusion Pass nem áll kapcsolatban a Trakt-tal, és az nem hagyta jóvá.</string>
     <string name="licenses_attributions_mdblist_title">MDBList</string>
-    <string name="licenses_attributions_mdblist_body">A Nuvio az MDBList-et használja az értékelésekhez, a megtekintési előzményekhez és a lejátszás követéséhez. A Nuvio nem áll kapcsolatban az MDBList-tel, és az nem hagyta jóvá.</string>
+    <string name="licenses_attributions_mdblist_body">A Fusion Pass az MDBList-et használja az értékelésekhez, a megtekintési előzményekhez és a lejátszás követéséhez. A Fusion Pass nem áll kapcsolatban az MDBList-tel, és az nem hagyta jóvá.</string>
     <string name="licenses_attributions_introdb_title">IntroDB</string>
     <string name="licenses_attributions_introdb_body">A Fusion Pass az IntroDB API-t használja a közösség által biztosított intro, összefoglaló, stáblista és előzetes időbélyegekhez, amelyeket az átugrási vezérlők használnak. A Fusion Pass nem áll kapcsolatban az IntroDB-vel, és az nem hagyta jóvá.</string>
     <string name="licenses_attributions_imdb_title">IMDb nem kereskedelmi adatkészletek</string>
@@ -390,7 +390,7 @@
     <string name="settings_advanced_subtitle">Teljesítmény, navigáció, gyorsítótár és diagnosztika</string>
     <string name="experience_mode_essential">Alapvető</string>
     <string name="experience_mode_advanced">Haladó</string>
-    <string name="experience_mode_choose_title">Válaszd ki a Nuvio élményt</string>
+    <string name="experience_mode_choose_title">Válaszd ki a Fusion Pass élményt</string>
     <string name="experience_mode_choose_subtitle">Kezdd egyszerűen, vagy oldj fel minden testreszabást. Bármikor válthatsz.</string>
     <string name="experience_mode_essential_card_subtitle">Fókuszált beállítás, bővítmények, lejátszási alapok, Trakt és fiókbeállítások.</string>
     <string name="experience_mode_advanced_card_subtitle">Teljes beállítások, elrendezés vezérlők, katalógus sorrend, gyűjtemények, beépülő modulok és diagnosztika.</string>
@@ -470,8 +470,8 @@
     <string name="advanced_section_dv_diagnostics" translatable="false">DV Diagnostics</string>
     <string name="advanced_fast_horizontal_navigation">Gyors vízszintes navigáció</string>
     <string name="advanced_fast_horizontal_navigation_subtitle">Növeli az iránygomb (D-pad) ismétlési sebességét a sorokban, miközben a görgetés korlátozása aktív marad.</string>
-    <string name="advanced_nuvio_focus_scroll">Nuvio fókusz görgetés</string>
-    <string name="advanced_nuvio_focus_scroll_subtitle">A Nuvio saját, globális fókusz görgetési animációjának és pozicionálásának használata.</string>
+    <string name="advanced_nuvio_focus_scroll">Fusion Pass fókusz görgetés</string>
+    <string name="advanced_nuvio_focus_scroll_subtitle">A Fusion Pass saját, globális fókusz görgetési animációjának és pozicionálásának használata.</string>
     <string name="advanced_memory_only_vertical_scroll">Csak memóriás függőleges görgetés</string>
     <string name="advanced_memory_only_vertical_scroll_subtitle">A lemez- és hálózati képkérések kihagyása a kezdőlap sorainak függőleges görgetése közben.</string>
     <string name="advanced_compose_highlighter">Compose Kiemelő</string>
@@ -987,7 +987,7 @@
     <string name="debrid_disconnect">Leválasztás</string>
     <string name="debrid_device_auth_connected">A %1$s csatlakoztatva van ezen az eszközön.</string>
     <string name="debrid_device_auth_starting">Biztonságos bejelentkezés indítása...</string>
-    <string name="debrid_device_auth_instructions">Olvasd be a QR-kódot, és írd be ezt a kódot a Nuvio jóváhagyásához.</string>
+    <string name="debrid_device_auth_instructions">Olvasd be a QR-kódot, és írd be ezt a kódot a Fusion Pass jóváhagyásához.</string>
     <string name="debrid_device_auth_code_copied">Kód másolva.</string>
     <string name="debrid_device_auth_waiting">Várakozás a jóváhagyásra...</string>
     <string name="debrid_device_auth_failed">Nem sikerült elindítani a bejelentkezést.</string>
@@ -1171,11 +1171,11 @@
     <string name="trakt_watch_progress_title">Megtekintési folyamat</string>
     <string name="trakt_watch_progress_subtitle">Válaszd ki, melyik folyamatforrás vezérelje a lejátszás folytatását</string>
     <string name="trakt_watch_progress_dialog_title">Megtekintési folyamat</string>
-    <string name="trakt_watch_progress_dialog_subtitle">Válaszd ki, hogy a folytatás és a Megtekintés folytatása a Traktot vagy a Nuvio Sync-et használja-e; a Trakt scrobbling közben aktív marad.</string>
+    <string name="trakt_watch_progress_dialog_subtitle">Válaszd ki, hogy a folytatás és a Megtekintés folytatása a Traktot vagy a Fusion Pass Sync-et használja-e; a Trakt scrobbling közben aktív marad.</string>
     <string name="trakt_watch_progress_source_trakt">Trakt</string>
     <string name="trakt_watch_progress_source_nuvio">Fusion Pass Sync</string>
     <string name="trakt_library_source_title">Könyvtár forrása</string>
-    <string name="trakt_library_source_subtitle">Válaszd ki, melyik forrásból olvassa a Nuvio a könyvtáradat</string>
+    <string name="trakt_library_source_subtitle">Válaszd ki, melyik forrásból olvassa a Fusion Pass a könyvtáradat</string>
     <string name="trakt_library_source_dialog_title">Könyvtár forrása</string>
     <string name="trakt_library_source_dialog_subtitle">Válaszd ki, hol szeretnéd menteni és kezelni a könyvtárelemeidet</string>
     <string name="trakt_library_source_trakt">Trakt</string>
@@ -1202,7 +1202,7 @@
     <string name="tracking_ratings_simkl_description">Filmek és sorozatok értékelése. Ha olyan címet értékelsz, amely nincs a Simkl-listáidon, az hozzáadódik azokhoz.</string>
     <string name="tracking_ratings_mdblist_description">Filmek, sorozatok és epizódok értékelése.</string>
     <string name="trakt_watch_progress_trakt_selected">Megtekintési folyamat forrása: Trakt</string>
-    <string name="trakt_watch_progress_nuvio_selected">Megtekintési folyamat forrása: Nuvio Sync</string>
+    <string name="trakt_watch_progress_nuvio_selected">Megtekintési folyamat forrása: Fusion Pass Sync</string>
     <string name="trakt_continue_watching_window">Folytatási időablak</string>
     <string name="trakt_continue_watching_subtitle">A Trakt előzmények figyelembe vétele a folytatáshoz</string>
     <string name="trakt_unaired_next_up">Még nem vetített epizódok</string>
@@ -1294,7 +1294,7 @@
     <string name="profile_addons">bővítmények</string>
     <string name="profile_plugins">beépülő modulok</string>
     <string name="profile_choose_avatar">Avatar választása</string>
-    <string name="profile_custom_avatar_web_panel_note">Az egyedi avatar URL-ek a Nuvio webes felületén konfigurálhatók.</string>
+    <string name="profile_custom_avatar_web_panel_note">Az egyedi avatar URL-ek a Fusion Pass webes felületén konfigurálhatók.</string>
     <string name="profile_avatar_none_selected">Nincs avatar kiválasztva</string>
     <string name="profile_avatar_focus_hint">Jelölj ki egy avatart a név megjelenítéséhez</string>
     <string name="profile_avatar_category_all">Összes</string>
@@ -1307,7 +1307,7 @@
     <string name="profile_editor_tab_avatar">Avatar</string>
     <string name="profile_editor_tab_background">Háttér</string>
     <string name="profile_choose_background">Profil hátterének választása</string>
-    <string name="profile_background_member_note">Az egyedi háttér URL-ek a Nuvio webes felületén konfigurálhatók.</string>
+    <string name="profile_background_member_note">Az egyedi háttér URL-ek a Fusion Pass webes felületén konfigurálhatók.</string>
     <string name="profile_background_normal">Normál</string>
     <string name="profile_background_custom">Egyedi</string>
     <string name="profile_add_new">Új profil</string>
@@ -1344,7 +1344,7 @@
     <string name="profile_pin_overlay_set_support">Ez a PIN szükséges lesz a profil megnyitása előtt.</string>
     <string name="profile_pin_overlay_confirm_support">Írd be újra ugyanazt a 4 számjegyet a beállítás befejezéséhez.</string>
     <string name="profile_pin_overlay_mismatch">A PIN-kódok nem egyeznek. Add meg újra az új PIN-t.</string>
-    <string name="profile_pin_overlay_forgot_hint">Elfelejtetted a PIN-t? Állítsd alaphelyzetbe a Nuvio fiókodból a weboldalon.</string>
+    <string name="profile_pin_overlay_forgot_hint">Elfelejtetted a PIN-t? Állítsd alaphelyzetbe a Fusion Pass fiókodból a weboldalon.</string>
     <string name="profile_pin_overlay_back_hint">Nyomd meg a vissza gombot a kilépéshez</string>
     <string name="essential_addon_setup_title">Bővítmények beállítása</string>
     <string name="essential_addon_setup_subtitle">Telepíts egy bővítményt a streaming megkezdéséhez. Később továbbiakat is hozzáadhatsz a Bővítmények menüből.</string>
@@ -1782,7 +1782,7 @@
     <string name="server_options_title">Szerverbeállítások</string>
     <string name="server_options_content_description">Szerver beállításai</string>
     <string name="server_options_custom_active">Saját szerverhez csatlakoztatva</string>
-    <string name="server_options_official_active">A hivatalos Nuvio-szerver használatban</string>
+    <string name="server_options_official_active">A hivatalos Fusion Pass-szerver használatban</string>
     <string name="server_options_connect_custom">Csatlakozás egyéni szerverhez</string>
     <string name="server_options_change_custom">Csatlakozás másik szerverhez</string>
     <string name="server_options_use_official">Hivatalos szerver használata</string>
@@ -1982,7 +1982,7 @@
     <string name="layout_selection_subtitle">Válaszd ki a kezdőképernyő elrendezését</string>
     <string name="layout_selection_continue">Folytatás</string>
     <string name="update_title">Alkalmazásfrissítés</string>
-    <string name="update_installer_required">A TV-n lévő alkalmazás frissítéséhez használd a Nuvio TV Installert.</string>
+    <string name="update_installer_required">A TV-n lévő alkalmazás frissítéséhez használd a Fusion Pass Installert.</string>
     <string name="update_release_notes">Kiadási jegyzetek</string>
     <string name="update_release_notes_unavailable">Nem érhető el kiadási leírás.</string>
     <string name="update_downloading">Frissítés letöltése</string>
@@ -2123,7 +2123,7 @@
     <string name="cd_expand">Kibontás: %1$s</string>
     <string name="cd_collapse">Összecsukás: %1$s</string>
     <string name="cd_qr_login">QR-kódos bejelentkezés</string>
-    <string name="cd_nuvio">Nuvio</string>
+    <string name="cd_nuvio">Fusion Pass</string>
     <string name="debug_signin_success">Sikeres bejelentkezés</string>
     <string name="debug_generate_description">Debug-generált %1$s elem #%2$d</string>
     <string name="debug_generate_result_failed">Sikertelen: %1$s</string>
@@ -2260,7 +2260,7 @@
     <string name="collections_editor_tmdb_list_helper">Példa: https://www.themoviedb.org/list/8504994 vagy 8504994.</string>
     <string name="collections_editor_tmdb_person_id">Személy ID</string>
     <string name="collections_editor_tmdb_person_helper">Példa: https://www.themoviedb.org/person/31-tom-hanks vagy 31.</string>
-    <string name="collections_editor_tmdb_title_helper">A sor/fül neveként jelenik meg. Ha üres, a Nuvio létrehoz egyet a forrásból.</string>
+    <string name="collections_editor_tmdb_title_helper">A sor/fül neveként jelenik meg. Ha üres, a Fusion Pass létrehoz egyet a forrásból.</string>
     <string name="collections_editor_tmdb_quick_genres">Gyors műfajok</string>
     <string name="collections_editor_tmdb_quick_languages">Gyors nyelvek</string>
     <string name="collections_editor_tmdb_quick_countries">Gyors országok</string>
@@ -2425,7 +2425,7 @@
     <string name="autoplay_regex_preset_english">Angol</string>
     <string name="autoplay_regex_preset_no_cam_ts">Nincs CAM/TS</string>
     <string name="autoplay_regex_preset_no_remux_hdr">Nincs REMUX/HDR</string>
-    <string name="playback_player_internal_desc">A NuvioTV beépített lejátszójának használata</string>
+    <string name="playback_player_internal_desc">A Fusion PassTV beépített lejátszójának használata</string>
     <string name="player_torrent_peer_info">%1$d seed · %2$d peer</string>
     <string name="player_torrent_buffered_status">%1$s pufferelve · %2$s · %3$s</string>
     <string name="player_torrent_status">%1$s · %2$s</string>
@@ -3036,7 +3036,7 @@ Próbálj meg egy másik forrást. [%1$s]</string>
     <string name="auth_qr_terms_prefix">A regisztrációval / bejelentkezéssel elfogadom a</string>
     <string name="auth_qr_terms_link">Feltételeket</string>
     <string name="auth_qr_manual_instruction">Vagy nyisd meg ezt a címet: %1$s, és írd be a kódot</string>
-    <string name="unsupported_device_warning">Ennek ellenére megpróbálhatja elindítani a Nuvio TV-t, de előfordulhat, hogy az alkalmazás nem működik megfelelően ezen a tévén. Ez a konfiguráció hivatalosan nem támogatott.</string>
+    <string name="unsupported_device_warning">Ennek ellenére megpróbálhatja elindítani a Fusion Pass-t, de előfordulhat, hogy az alkalmazás nem működik megfelelően ezen a tévén. Ez a konfiguráció hivatalosan nem támogatott.</string>
     <string name="unsupported_device_try_anyway">Próbálja meg mégis</string>
     <string name="player_audio_dts_conversion_warning">Előfordulhat, hogy a DTS-hang nem működik ezen a tévén, mert ehhez a hangsávhoz nem érhető el automatikus átalakítás.</string>
     <string name="player_audio_conversion_warning">Előfordulhat, hogy a hang nem működik ezen a tévén, mert ehhez a hangsávhoz nem érhető el automatikus átalakítás.</string>
@@ -3193,7 +3193,7 @@ Próbálj meg egy másik forrást. [%1$s]</string>
     <string name="party_start_title">Nézzétek együtt</string>
     <string name="party_start_description">Hívd meg a barátaidat. Mindenki a saját forrásáról játszik le, és a lejátszás szinkronban marad.</string>
     <string name="party_start_action">Közös nézés indítása</string>
-    <string name="party_sign_in_required">Jelentkezz be a Nuvio-fiókodba a közös nézés használatához.</string>
+    <string name="party_sign_in_required">Jelentkezz be a Fusion Pass-fiókodba a közös nézés használatához.</string>
     <string name="party_unavailable">A közös nézés jelenleg nem érhető el.</string>
     <string name="party_experimental">A közös nézés kísérleti funkció, ezért előfordulhat, hogy nem a várt módon működik.</string>
     <string name="party_code_label">Közös nézés kódja</string>
@@ -3261,7 +3261,7 @@ Próbálj meg egy másik forrást. [%1$s]</string>
     <string name="party_share_unavailable">Ez a stream nem osztható meg.</string>
     <string name="party_shared_by">Megosztotta: %1$s</string>
     <string name="party_invite_scan">A csatlakozáshoz olvasd be telefonnal</string>
-    <string name="party_invite_share">Vagy oszd meg a kódot. A barátaid bármelyik Nuvio-alkalmazásban megadhatják a Közös nézésnél.</string>
+    <string name="party_invite_share">Vagy oszd meg a kódot. A barátaid bármelyik Fusion Pass-alkalmazásban megadhatják a Közös nézésnél.</string>
     <string name="party_invite_qr">Közös nézés meghívójának QR-kódja</string>
     <string name="mdblist_tracking_description">Megtekintési előzmények és lejátszási állapot szinkronizálása az eszközök között</string>
     <string name="mdblist_status_syncing">Megtekintési előzmények és lejátszási pozíciók szinkronizálása…</string>
@@ -3310,7 +3310,7 @@ Próbálj meg egy másik forrást. [%1$s]</string>
     <string name="player_live_watched">ÉLŐ  %1$s</string>
     <string name="stream_resume_from_time">Folytatás innen: %1$s</string>
     <string name="cd_seek_bar">Lejátszási pozíció csúszkája</string>
-    <string name="addon_remote_title">Nuvio TV - Bővítmények kezelése</string>
+    <string name="addon_remote_title">Fusion Pass - Bővítmények kezelése</string>
     <string name="addon_remote_signed_in">Bejelentkezve. A bővítmény- és kezdőlapi katalógusmódosítások a webes szinkronizációs háttérszolgáltatáson keresztül küldhetők.</string>
     <string name="addon_remote_signed_out">Kijelentkezve. A módosítások csak ebben a böngészőben mentődnek, hacsak nem jelentkezel be a telefonon.</string>
     <string name="addon_remote_checking_account">Fiók állapotának ellenőrzése...</string>

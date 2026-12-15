@@ -447,8 +447,8 @@
     <string name="advanced_section_cache">Caché</string>
     <string name="advanced_fast_horizontal_navigation">Navegación horizontal rápida</string>
     <string name="advanced_fast_horizontal_navigation_subtitle">Aumenta la velocidad de repetición del D-pad en las filas mientras mantiene habilitada la limitación de repetición.</string>
-    <string name="advanced_nuvio_focus_scroll">Desplazamiento de enfoque de Nuvio</string>
-    <string name="advanced_nuvio_focus_scroll_subtitle">Usa la animación y posicionamiento global personalizado de enfoque de Nuvio.</string>
+    <string name="advanced_nuvio_focus_scroll">Desplazamiento de enfoque de Fusion Pass</string>
+    <string name="advanced_nuvio_focus_scroll_subtitle">Usa la animación y posicionamiento global personalizado de enfoque de Fusion Pass.</string>
     <string name="advanced_memory_only_vertical_scroll">Desplazamiento vertical solo en memoria</string>
     <string name="advanced_memory_only_vertical_scroll_subtitle">Omite solicitudes de imágenes desde disco y red al desplazarte verticalmente por las filas de inicio.</string>
     <string name="advanced_compose_highlighter">Resaltador de Compose</string>
@@ -491,7 +491,7 @@
     <string name="supporters_contributors_donate_copy">Fusion Pass seguirá siendo gratuito y de código abierto. Si quieres apoyar el proyecto, puedes ayudar a cubrir el tiempo y la infraestructura necesarios para mantenerlo.</string>
     <string name="supporters_contributors_donate_button">Donar a Fusion Pass</string>
     <string name="supporters_contributors_qr_title">Escanear para donar</string>
-    <string name="supporters_contributors_qr_subtitle">Abre el enlace en tu teléfono para apoyar a Nuvio.</string>
+    <string name="supporters_contributors_qr_subtitle">Abre el enlace en tu teléfono para apoyar a Fusion Pass.</string>
     <string name="supporters_contributors_qr_hint">Apunta la cámara al código QR o usa el botón de abajo.</string>
     <string name="supporters_contributors_back_button">Volver a los detalles</string>
     <string name="supporters_tab">Patrocinadores</string>
@@ -1647,7 +1647,7 @@
     <string name="layout_selection_subtitle">Elige el diseño de tu pantalla de inicio</string>
     <string name="layout_selection_continue">Continuar</string>
     <string name="update_title">Actualización de la App</string>
-    <string name="update_installer_required">Usa Nuvio TV Installer para actualizar la app en tu televisor.</string>
+    <string name="update_installer_required">Usa Fusion Pass Installer para actualizar la app en tu televisor.</string>
     <string name="update_release_notes">Notas de la versión</string>
     <string name="update_release_notes_unavailable">No hay una descripción de la versión disponible.</string>
     <string name="update_downloading">Descargando actualización</string>
@@ -2525,7 +2525,7 @@
 <string name="server_options_title">Opciones del servidor</string>
 <string name="server_options_content_description">Opciones del servidor</string>
 <string name="server_options_custom_active">Conectada a un servidor autohospedado</string>
-<string name="server_options_official_active">Uso del servidor oficial de Nuvio</string>
+<string name="server_options_official_active">Uso del servidor oficial de Fusion Pass</string>
 <string name="server_options_connect_custom">Conectarse a un servidor personalizado</string>
 <string name="server_options_change_custom">Conectarse a otro servidor</string>
 <string name="server_options_use_official">Usar el servidor oficial</string>
@@ -2722,7 +2722,7 @@
     <string name="party_start_title">Ver juntos</string>
     <string name="party_start_description">Invita a tus amigos. Cada quien reproduce desde sus propias fuentes y todos se mantienen sincronizados.</string>
     <string name="party_start_action">Iniciar sesión para ver en grupo</string>
-    <string name="party_sign_in_required">Inicia sesión en tu cuenta de Nuvio para usar las sesiones para ver en grupo.</string>
+    <string name="party_sign_in_required">Inicia sesión en tu cuenta de Fusion Pass para usar las sesiones para ver en grupo.</string>
     <string name="party_unavailable">Las sesiones para ver en grupo no están disponibles en este momento.</string>
     <string name="party_experimental">Las sesiones para ver en grupo son experimentales y podrían no funcionar como se espera.</string>
     <string name="party_code_label">Código del grupo</string>
@@ -2790,7 +2790,7 @@
     <string name="party_share_unavailable">No se puede compartir este stream.</string>
     <string name="party_shared_by">Compartido por %1$s</string>
     <string name="party_invite_scan">Escanea con un teléfono para unirte</string>
-    <string name="party_invite_share">O comparte el código. Tus amigos pueden ingresarlo en Ver en grupo desde cualquier app de Nuvio.</string>
+    <string name="party_invite_share">O comparte el código. Tus amigos pueden ingresarlo en Ver en grupo desde cualquier app de Fusion Pass.</string>
     <string name="party_invite_qr">Código QR de invitación para ver en grupo</string>
     <string name="autosync_setting_title">Sincronización automática de subtítulos</string>
     <string name="autosync_setting_description">Ajusta el subtítulo del addon seleccionado al tiempo de los subtítulos integrados en el video.</string>
@@ -2845,10 +2845,10 @@
     <string name="advanced_section_dv_diagnostics" translatable="false">DV Diagnostics</string>
     <string name="supporters_level_supporter">Colaborador</string>
     <string name="supporters_level_supporter_plus">Colaborador+</string>
-    <string name="supporters_since">Apoyando a Nuvio desde %1$s</string>
-    <string name="supporters_since_unknown">Apoyando con orgullo a Nuvio</string>
-    <string name="supporter_membership_title">Membresía de Supporter de Nuvio</string>
-    <string name="supporter_membership_description">Apoyar a Nuvio ayuda a cubrir la infraestructura y el desarrollo continuo, mientras se mantiene la experiencia principal gratuita para todos.</string>
+    <string name="supporters_since">Apoyando a Fusion Pass desde %1$s</string>
+    <string name="supporters_since_unknown">Apoyando con orgullo a Fusion Pass</string>
+    <string name="supporter_membership_title">Membresía de Supporter de Fusion Pass</string>
+    <string name="supporter_membership_description">Apoyar a Fusion Pass ayuda a cubrir la infraestructura y el desarrollo continuo, mientras se mantiene la experiencia principal gratuita para todos.</string>
     <string name="supporter_membership_view">Ver membresía</string>
     <string name="supporter_membership_manage">Administrar membresía</string>
     <string name="supporter_membership_refresh">Actualizar</string>
@@ -2861,7 +2861,7 @@
     <string name="supporter_membership_tier_supporter">Supporter</string>
     <string name="supporter_membership_tier_supporter_plus">Supporter Plus</string>
     <string name="supporter_membership_connected_title">Patreon está conectado</string>
-    <string name="supporter_membership_connected_description">No se encontró ningún nivel activo de Nuvio en esta cuenta de Patreon. Consulta las opciones disponibles o actualiza después de cambiar tu membresía de Patreon.</string>
+    <string name="supporter_membership_connected_description">No se encontró ningún nivel activo de Fusion Pass en esta cuenta de Patreon. Consulta las opciones disponibles o actualiza después de cambiar tu membresía de Patreon.</string>
     <string name="supporter_membership_scan_support">Escanea para ver la membresía</string>
     <string name="supporter_membership_scan_support_description">Abre la página de Membresía de Supporter en tu teléfono.</string>
     <string name="supporter_membership_scan_manage">Escanea para administrar la membresía</string>
@@ -2930,7 +2930,7 @@
     <string name="collections_delete_confirm_title">¿Eliminar colección?</string>
     <string name="subtitle_language_unknown">Desconocido</string>
     <string name="settings_tracking_title">Seguimiento</string>
-    <string name="settings_tracking_description">Conecta servicios de seguimiento y elige cuál usará Nuvio para tu Biblioteca y Continuar viendo.</string>
+    <string name="settings_tracking_description">Conecta servicios de seguimiento y elige cuál usará Fusion Pass para tu Biblioteca y Continuar viendo.</string>
     <string name="settings_card_depth_title">Efecto de profundidad de las tarjetas</string>
     <string name="settings_card_depth_description">Agrega un borde superior iluminado y un brillo suave a las tarjetas con imágenes para dar una sutil sensación de profundidad.</string>
     <string name="settings_card_depth_enabled">Activar efecto de profundidad</string>
@@ -3043,7 +3043,7 @@
     <string name="layout_perf_reduced">Efectos reducidos</string>
     <string name="layout_perf_full">Efectos completos</string>
     <string name="settings_stream_badges_description">Mostrar información sobre calidad, HDR, códec, audio y tamaño en los resultados de la búsqueda.</string>
-    <string name="profile_background_member_note">Las URL de fondos personalizados se pueden configurar desde el panel web de Nuvio.</string>
+    <string name="profile_background_member_note">Las URL de fondos personalizados se pueden configurar desde el panel web de Fusion Pass.</string>
     <string name="p2p_resolving_stream">Resolución de transmisiones P2P</string>
     <string name="p2p_resolution_failed">No se pudo iniciar esta transmisión por torrent.</string>
     <string name="enginefs_resolution_failed">No se pudo iniciar esta transmisión por torrent.</string>
@@ -3230,7 +3230,7 @@
     <string name="player_post_play_manual_subtitle">Reproducir</string>
     <string name="player_audio_dts_conversion_warning">Es posible que el audio DTS no funcione en este televisor porque la conversión automática no está disponible para esta pista.</string>
     <string name="player_audio_conversion_warning">Es posible que el audio no funcione en este televisor porque la conversión automática no está disponible para esta pista.</string>
-    <string name="addon_remote_title">Nuvio TV - Administrar Addons</string>
+    <string name="addon_remote_title">Fusion Pass - Administrar Addons</string>
     <string name="addon_remote_signed_in">Iniciado sesión. Los cambios en los Addons y el catálogo de inicio se pueden sincronizar a través del servidor de sincronización web.</string>
     <string name="addon_remote_signed_out">Ha cerrado sesión. Los cambios solo se guardarán en este navegador, a menos que inicie sesión en este teléfono.</string>
     <string name="addon_remote_checking_account">Verificando el estado de la cuenta...</string>

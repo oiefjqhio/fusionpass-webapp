@@ -491,7 +491,7 @@
     <string name="supporters_contributors_donate_copy">Το Fusion Pass θα παραμείνει δωρεάν και ανοιχτού κώδικα. Αν θέλετε να υποστηρίξετε το έργο, μπορείτε να βοηθήσετε στην κάλυψη του χρόνου και της υποδομής πίσω από αυτό.</string>
     <string name="supporters_contributors_donate_button">Δωρεά στο Fusion Pass</string>
     <string name="supporters_contributors_qr_title">Σάρωση για δωρεά</string>
-    <string name="supporters_contributors_qr_subtitle">Ανοίξτε τον σύνδεσμο στο κινητό σας για να υποστηρίξετε το Nuvio.</string>
+    <string name="supporters_contributors_qr_subtitle">Ανοίξτε τον σύνδεσμο στο κινητό σας για να υποστηρίξετε το Fusion Pass.</string>
     <string name="supporters_contributors_qr_hint">Στρέψτε την κάμερα στο QR code ή χρησιμοποιήστε το κουμπί παρακάτω.</string>
     <string name="supporters_contributors_back_button">Επιστροφή σε λεπτομέρειες</string>
     <string name="supporters_tab">Υποστηρικτές</string>
@@ -1131,7 +1131,7 @@
     <string name="profile_addons">πρόσθετα</string>
     <string name="profile_plugins">πρόσθετα</string>
     <string name="profile_choose_avatar">Επιλογή avatar</string>
-    <string name="profile_custom_avatar_web_panel_note">Οι URL προσαρμοσμένων avatar μπορούν να ρυθμιστούν από το web panel Nuvio.</string>
+    <string name="profile_custom_avatar_web_panel_note">Οι URL προσαρμοσμένων avatar μπορούν να ρυθμιστούν από το web panel Fusion Pass.</string>
     <string name="profile_avatar_none_selected">Δεν επιλέχθηκε avatar</string>
     <string name="profile_avatar_focus_hint">Εστιάστε σε ένα avatar για να δείτε το όνομά του</string>
     <string name="profile_avatar_category_all">Όλα</string>
@@ -1240,7 +1240,7 @@
     <string name="stream_type_torrent">Torrent</string>
     <string name="stream_type_youtube">YouTube</string>
     <string name="p2p_consent_title">Ροή P2P</string>
-    <string name="p2p_consent_body">Αυτή η ροή χρησιμοποιεί τεχνολογία peer-to-peer (P2P). Ενεργοποιώντας το P2P, αναγνωρίζετε και αποδέχεστε ότι:\n\n• Η διεύθυνση IP σας θα είναι ορατή σε άλλους ομότιμους κόμβους (peers) στο δίκτυο\n• Είστε αποκλειστικά υπεύθυνοι για το περιεχόμενο που προσπελάζετε\n• Επιβεβαιώνετε ότι έχετε το νομικό δικαίωμα να κάνετε streaming αυτού του περιεχομένου στη δικαιοδοσία σας\n• Το Nuvio δεν φιλοξενεί, δεν διανέμει και δεν ελέγχει κανένα περιεχόμενο P2P\n• Το Nuvio δεν φέρει καμία ευθύνη για νομικές συνέπειες που προκύπτουν από τη χρήση του P2P streaming\n\nΧρησιμοποιείτε αυτή τη λειτουργία αποκλειστικά με δική σας ευθύνη. Το P2P μπορεί να απενεργοποιηθεί οποιαδήποτε στιγμή στις Ρυθμίσεις.</string>
+    <string name="p2p_consent_body">Αυτή η ροή χρησιμοποιεί τεχνολογία peer-to-peer (P2P). Ενεργοποιώντας το P2P, αναγνωρίζετε και αποδέχεστε ότι:\n\n• Η διεύθυνση IP σας θα είναι ορατή σε άλλους ομότιμους κόμβους (peers) στο δίκτυο\n• Είστε αποκλειστικά υπεύθυνοι για το περιεχόμενο που προσπελάζετε\n• Επιβεβαιώνετε ότι έχετε το νομικό δικαίωμα να κάνετε streaming αυτού του περιεχομένου στη δικαιοδοσία σας\n• Το Fusion Pass δεν φιλοξενεί, δεν διανέμει και δεν ελέγχει κανένα περιεχόμενο P2P\n• Το Fusion Pass δεν φέρει καμία ευθύνη για νομικές συνέπειες που προκύπτουν από τη χρήση του P2P streaming\n\nΧρησιμοποιείτε αυτή τη λειτουργία αποκλειστικά με δική σας ευθύνη. Το P2P μπορεί να απενεργοποιηθεί οποιαδήποτε στιγμή στις Ρυθμίσεις.</string>
     <string name="p2p_consent_enable">Ενεργοποίηση P2P</string>
     <string name="p2p_consent_cancel">Ακύρωση</string>
     <string name="settings_p2p_title">Ροή P2P</string>
@@ -1636,7 +1636,7 @@
     <string name="layout_selection_subtitle">Επιλέξτε τη διάταξη αρχικής οθόνης</string>
     <string name="layout_selection_continue">Συνέχεια</string>
   <string name="update_title">Ενημέρωση εφαρμογής</string>
-  <string name="update_installer_required">Χρησιμοποιήστε το Nuvio TV Installer για να ενημερώσετε την εφαρμογή στην τηλεόρασή σας.</string>
+  <string name="update_installer_required">Χρησιμοποιήστε το Fusion Pass Installer για να ενημερώσετε την εφαρμογή στην τηλεόρασή σας.</string>
   <string name="update_release_notes">Σημειώσεις έκδοσης</string>
   <string name="update_release_notes_unavailable">Δεν υπάρχει διαθέσιμη περιγραφή έκδοσης.</string>
     <string name="update_downloading">Λήψη ενημέρωσης</string>
@@ -2648,7 +2648,7 @@
 <string name="server_options_title">Επιλογές διακομιστή</string>
 <string name="server_options_content_description">Επιλογές διακομιστή</string>
 <string name="server_options_custom_active">Συνδεδεμένη με έναν αυτο-φιλοξενούμενο διακομιστή</string>
-<string name="server_options_official_active">Χρήση του επίσημου διακομιστή Nuvio</string>
+<string name="server_options_official_active">Χρήση του επίσημου διακομιστή Fusion Pass</string>
 <string name="server_options_connect_custom">Σύνδεση σε προσαρμοσμένο διακομιστή</string>
 <string name="server_options_change_custom">Σύνδεση σε άλλο διακομιστή</string>
 <string name="server_options_use_official">Χρήση επίσημου διακομιστή</string>
@@ -2814,7 +2814,7 @@
     <string name="party_start_title">Παρακολούθηση μαζί</string>
     <string name="party_start_description">Προσκαλέστε τους φίλους σας. Όλοι αναπαράγουν από τις δικές τους πηγές και μένουν συγχρονισμένοι.</string>
     <string name="party_start_action">Έναρξη πάρτι προβολής</string>
-    <string name="party_sign_in_required">Συνδεθείτε στον λογαριασμό σας Nuvio για να χρησιμοποιήσετε τα πάρτι προβολής.</string>
+    <string name="party_sign_in_required">Συνδεθείτε στον λογαριασμό σας Fusion Pass για να χρησιμοποιήσετε τα πάρτι προβολής.</string>
     <string name="party_unavailable">Τα πάρτι προβολής δεν είναι διαθέσιμα αυτή τη στιγμή.</string>
     <string name="party_experimental">Τα πάρτι προβολής είναι πειραματικά και ενδέχεται να μη λειτουργήσουν όπως αναμένεται.</string>
     <string name="party_code_label">Κωδικός πάρτι</string>
@@ -2882,7 +2882,7 @@
     <string name="party_share_unavailable">Αυτή η ροή δεν μπορεί να κοινοποιηθεί.</string>
     <string name="party_shared_by">Κοινοποιήθηκε από %1$s</string>
     <string name="party_invite_scan">Σαρώστε με ένα τηλέφωνο για συμμετοχή</string>
-    <string name="party_invite_share">Ή μοιραστείτε τον κωδικό. Οι φίλοι μπορούν να τον εισάγουν στο Πάρτι προβολής σε οποιαδήποτε εφαρμογή Nuvio.</string>
+    <string name="party_invite_share">Ή μοιραστείτε τον κωδικό. Οι φίλοι μπορούν να τον εισάγουν στο Πάρτι προβολής σε οποιαδήποτε εφαρμογή Fusion Pass.</string>
     <string name="party_invite_qr">Κωδικός QR πρόσκλησης πάρτι προβολής</string>
     <string name="mdblist_tracking_description">Συγχρονισμός ιστορικού παρακολούθησης και προόδου αναπαραγωγής σε όλες τις συσκευές</string>
     <string name="mdblist_status_syncing">Συγχρονισμός ιστορικού παρακολούθησης και προόδου αναπαραγωγής…</string>
@@ -2942,10 +2942,10 @@
     <string name="advanced_section_dv_diagnostics">Διαγνωστικά DV</string>
     <string name="supporters_level_supporter">Υποστηρικτής</string>
     <string name="supporters_level_supporter_plus">Υποστηρικτής+</string>
-    <string name="supporters_since">Υποστηρίζει το Nuvio από %1$s</string>
-    <string name="supporters_since_unknown">Υποστηρίζει με υπερηφάνεια το Nuvio</string>
-    <string name="supporter_membership_title">Συνδρομή υποστηρικτή Nuvio</string>
-    <string name="supporter_membership_description">Η υποστήριξη του Nuvio βοηθά στην κάλυψη της υποδομής και της συνεχούς ανάπτυξης, διατηρώντας παράλληλα τη βασική εμπειρία δωρεάν για όλους.</string>
+    <string name="supporters_since">Υποστηρίζει το Fusion Pass από %1$s</string>
+    <string name="supporters_since_unknown">Υποστηρίζει με υπερηφάνεια το Fusion Pass</string>
+    <string name="supporter_membership_title">Συνδρομή υποστηρικτή Fusion Pass</string>
+    <string name="supporter_membership_description">Η υποστήριξη του Fusion Pass βοηθά στην κάλυψη της υποδομής και της συνεχούς ανάπτυξης, διατηρώντας παράλληλα τη βασική εμπειρία δωρεάν για όλους.</string>
     <string name="supporter_membership_view">Προβολή συνδρομής</string>
     <string name="supporter_membership_manage">Διαχείριση συνδρομής</string>
     <string name="supporter_membership_refresh">Ανανέωση</string>
@@ -2958,7 +2958,7 @@
     <string name="supporter_membership_tier_supporter">Υποστηρικτής</string>
     <string name="supporter_membership_tier_supporter_plus">Υποστηρικτής Plus</string>
     <string name="supporter_membership_connected_title">Το Patreon είναι συνδεδεμένο</string>
-    <string name="supporter_membership_connected_description">Δεν βρέθηκε ενεργή βαθμίδα Nuvio σε αυτόν τον λογαριασμό Patreon. Δείτε τις διαθέσιμες επιλογές ή ανανεώστε μετά την αλλαγή της συνδρομής σας στο Patreon.</string>
+    <string name="supporter_membership_connected_description">Δεν βρέθηκε ενεργή βαθμίδα Fusion Pass σε αυτόν τον λογαριασμό Patreon. Δείτε τις διαθέσιμες επιλογές ή ανανεώστε μετά την αλλαγή της συνδρομής σας στο Patreon.</string>
     <string name="supporter_membership_scan_support">Σάρωση για προβολή συνδρομής</string>
     <string name="supporter_membership_scan_support_description">Ανοίξτε τη σελίδα Συνδρομή υποστηρικτή στο κινητό σας.</string>
     <string name="supporter_membership_scan_manage">Σάρωση για διαχείριση συνδρομής</string>
@@ -3063,7 +3063,7 @@
     <string name="layout_perf_reduced">Περιορισμένα εφέ</string>
     <string name="layout_perf_full">Πλήρη εφέ</string>
     <string name="settings_stream_badges_description">Εμφάνιση εικονιδίων ποιότητας, HDR, κωδικοποιητή, ήχου και μεγέθους στα αποτελέσματα πηγής.</string>
-    <string name="profile_background_member_note">Οι URL προσαρμοσμένων φόντων μπορούν να ρυθμιστούν από το web panel Nuvio.</string>
+    <string name="profile_background_member_note">Οι URL προσαρμοσμένων φόντων μπορούν να ρυθμιστούν από το web panel Fusion Pass.</string>
     <string name="p2p_resolving_stream">Επίλυση ροής P2P</string>
     <string name="p2p_resolution_failed">Δεν ήταν δυνατή η εκκίνηση αυτής της ροής torrent.</string>
     <string name="enginefs_resolution_failed">Δεν ήταν δυνατή η εκκίνηση αυτής της ροής torrent.</string>
@@ -3248,7 +3248,7 @@
     <string name="player_post_play_manual_subtitle">Αναπαραγωγή</string>
     <string name="player_audio_dts_conversion_warning">Ο ήχος DTS ενδέχεται να μην λειτουργεί σε αυτήν την τηλεόραση, καθώς η αυτόματη μετατροπή δεν είναι διαθέσιμη για αυτό το κομμάτι.</string>
     <string name="player_audio_conversion_warning">Ενδέχεται ο ήχος να μην λειτουργεί σε αυτήν την τηλεόραση, καθώς η αυτόματη μετατροπή δεν είναι διαθέσιμη για αυτό το κομμάτι.</string>
-    <string name="addon_remote_title">Nuvio TV - Διαχείριση πρόσθετων</string>
+    <string name="addon_remote_title">Fusion Pass - Διαχείριση πρόσθετων</string>
     <string name="addon_remote_signed_in">Συνδεθήκατε. Οι αλλαγές στα πρόσθετα και στον κατάλογο της αρχικής σελίδας μπορούν να μεταφερθούν μέσω του backend συγχρονισμού μέσω διαδικτύου.</string>
     <string name="addon_remote_signed_out">Έχετε αποσυνδεθεί. Οι αλλαγές αποθηκεύονται μόνο σε αυτόν τον περιηγητή, εκτός αν συνδεθείτε σε αυτό το τηλέφωνο.</string>
     <string name="addon_remote_checking_account">Έλεγχος κατάστασης λογαριασμού...</string>

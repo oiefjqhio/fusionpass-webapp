@@ -485,7 +485,7 @@
     <string name="supporters_contributors_donate_copy">Fusion Pass bleibt kostenlos und Open Source. Wenn Sie das Projekt unterstützen möchten, können Sie dazu beitragen, die damit verbundenen Zeit- und Infrastrukturkosten zu decken.</string>
     <string name="supporters_contributors_donate_button">Spenden Sie an Fusion Pass</string>
     <string name="supporters_contributors_qr_title">Zum Spenden scannen</string>
-    <string name="supporters_contributors_qr_subtitle">Öffnen Sie den Link auf Ihrem Smartphone, um Nuvio zu unterstützen.</string>
+    <string name="supporters_contributors_qr_subtitle">Öffnen Sie den Link auf Ihrem Smartphone, um Fusion Pass zu unterstützen.</string>
     <string name="supporters_contributors_qr_hint">Richten Sie Ihre Kamera auf den QR-Code oder verwenden Sie die Schaltfläche unten.</string>
     <string name="supporters_contributors_back_button">Zurück zu den Details</string>
     <string name="supporters_tab">Unterstützer</string>
@@ -1007,7 +1007,7 @@
     <string name="profile_addons">Add-ons</string>
     <string name="profile_plugins">Plugins</string>
     <string name="profile_choose_avatar">Avatar auswählen</string>
-    <string name="profile_custom_avatar_web_panel_note">Eigene Avatar-URLs können in der Nuvio Web-Oberfläche konfiguriert werden.</string>
+    <string name="profile_custom_avatar_web_panel_note">Eigene Avatar-URLs können in der Fusion Pass Web-Oberfläche konfiguriert werden.</string>
     <string name="profile_avatar_none_selected">Kein Avatar ausgewählt</string>
     <string name="profile_avatar_focus_hint">Avatar fokussieren, um seinen Namen anzuzeigen</string>
     <string name="profile_avatar_category_all">Alle</string>
@@ -2390,7 +2390,7 @@
 <string name="server_options_title">Serveroptionen</string>
 <string name="server_options_content_description">Serveroptionen</string>
 <string name="server_options_custom_active">Verbunden mit einem selbst gehosteten Server</string>
-<string name="server_options_official_active">Nutzung des offiziellen Nuvio-Servers</string>
+<string name="server_options_official_active">Nutzung des offiziellen Fusion Pass-Servers</string>
 <string name="server_options_connect_custom">Mit benutzerdefiniertem Server verbinden</string>
 <string name="server_options_change_custom">Mit einem anderen Server verbinden</string>
 <string name="server_options_use_official">Offiziellen Server verwenden</string>
@@ -2451,7 +2451,7 @@
     <string name="auth_qr_terms_prefix">Mit der Registrierung bzw. Anmeldung stimme ich den</string>
     <string name="auth_qr_terms_link">Begriffe</string>
     <string name="auth_qr_manual_instruction">Oder gehen Sie zu %1$s und geben Sie Folgendes ein:</string>
-    <string name="unsupported_device_warning">Du kannst trotzdem versuchen, Nuvio TV zu starten, aber die App funktioniert auf diesem Fernseher möglicherweise nicht richtig. Diese Konfiguration wird offiziell nicht unterstützt.</string>
+    <string name="unsupported_device_warning">Du kannst trotzdem versuchen, Fusion Pass zu starten, aber die App funktioniert auf diesem Fernseher möglicherweise nicht richtig. Diese Konfiguration wird offiziell nicht unterstützt.</string>
     <string name="unsupported_device_try_anyway">Trotzdem starten</string>
 
     <string name="player_post_play_because">Weil du %1$s gesehen hast</string>
@@ -2598,10 +2598,10 @@
     <string name="settings_debrid_subtitle">Experimentelle Quellen für Cloud-Konten</string>
     <string name="supporters_level_supporter">Supporter</string>
     <string name="supporters_level_supporter_plus">Supporter+</string>
-    <string name="supporters_since">Unterstützung von Nuvio seit %1$s</string>
-    <string name="supporters_since_unknown">Wir unterstützen stolz Nuvio</string>
-    <string name="supporter_membership_title">Nuvio-Unterstützer-Mitgliedschaft</string>
-    <string name="supporter_membership_description">Durch die Unterstützung von Nuvio werden die Kosten für die Infrastruktur und die weitere Entwicklung gedeckt, während das Kernangebot für alle kostenlos bleibt.</string>
+    <string name="supporters_since">Unterstützung von Fusion Pass seit %1$s</string>
+    <string name="supporters_since_unknown">Wir unterstützen stolz Fusion Pass</string>
+    <string name="supporter_membership_title">Fusion Pass-Unterstützer-Mitgliedschaft</string>
+    <string name="supporter_membership_description">Durch die Unterstützung von Fusion Pass werden die Kosten für die Infrastruktur und die weitere Entwicklung gedeckt, während das Kernangebot für alle kostenlos bleibt.</string>
     <string name="supporter_membership_view">Mitgliedschaft anzeigen</string>
     <string name="supporter_membership_manage">Mitgliedschaft verwalten</string>
     <string name="supporter_membership_refresh">Bildwiederholrate</string>
@@ -2614,7 +2614,7 @@
     <string name="supporter_membership_tier_supporter">Supporter</string>
     <string name="supporter_membership_tier_supporter_plus">Supporter Plus</string>
     <string name="supporter_membership_connected_title">Patreon ist verbunden</string>
-    <string name="supporter_membership_connected_description">Für dieses Patreon-Konto wurde keine aktive Nuvio-Stufe gefunden. Sehen Sie sich die verfügbaren Optionen an oder aktualisieren Sie die Seite, nachdem Sie Ihre Patreon-Mitgliedschaft geändert haben.</string>
+    <string name="supporter_membership_connected_description">Für dieses Patreon-Konto wurde keine aktive Fusion Pass-Stufe gefunden. Sehen Sie sich die verfügbaren Optionen an oder aktualisieren Sie die Seite, nachdem Sie Ihre Patreon-Mitgliedschaft geändert haben.</string>
     <string name="supporter_membership_scan_support">Scannen, um die Mitgliedschaft anzuzeigen</string>
     <string name="supporter_membership_scan_support_description">Öffnen Sie die Seite „Supporter-Mitgliedschaft“ auf Ihrem Smartphone.</string>
     <string name="supporter_membership_scan_manage">Scannen, um die Mitgliedschaft zu verwalten</string>
@@ -2709,7 +2709,7 @@
     <string name="profile_editor_tab_avatar">Avatar</string>
     <string name="profile_editor_tab_background">Hintergrund</string>
     <string name="profile_choose_background">Profilhintergrund auswählen</string>
-    <string name="profile_background_member_note">Benutzerdefinierte Hintergrund-URLs können über das Nuvio-Konto-Dashboard konfiguriert werden.</string>
+    <string name="profile_background_member_note">Benutzerdefinierte Hintergrund-URLs können über das Fusion Pass-Konto-Dashboard konfiguriert werden.</string>
     <string name="profile_background_normal">Normal</string>
     <string name="profile_background_custom">Benutzerdefiniert</string>
     <string name="addons_badge_disabled">Deaktiviert</string>
@@ -2996,8 +2996,8 @@
     <string name="tracking_status_connected">Verbunden</string>
     <string name="tracking_status_disconnected">Keine Verbindung</string>
     <string name="tracking_status_waiting">Warten auf Genehmigung…</string>
-    <string name="tracking_watch_progress_dialog_subtitle">Wählen Sie den Dienst aus, den Nuvio für „Fortsetzen“ und „Weiter ansehen“ ausliest. Das Scrobbeln bleibt für jeden verbundenen Dienst aktiv.</string>
-    <string name="tracking_library_source_dialog_subtitle">Wählen Sie den Dienst aus, den Nuvio für Ihre Bibliothek ausliest. Die Wiedergabe wird an jeden verbundenen Dienst gescrobbelt.</string>
+    <string name="tracking_watch_progress_dialog_subtitle">Wählen Sie den Dienst aus, den Fusion Pass für „Fortsetzen“ und „Weiter ansehen“ ausliest. Das Scrobbeln bleibt für jeden verbundenen Dienst aktiv.</string>
+    <string name="tracking_library_source_dialog_subtitle">Wählen Sie den Dienst aus, den Fusion Pass für Ihre Bibliothek ausliest. Die Wiedergabe wird an jeden verbundenen Dienst gescrobbelt.</string>
     <string name="tracking_trakt_features_title">Trakt-Funktionen</string>
     <string name="tracking_simkl_anime_id_title">Einstellung für Anime-ID</string>
     <string name="tracking_simkl_anime_id_subtitle">Legt fest, wie Anime-Serien identifiziert werden.</string>
@@ -3009,9 +3009,9 @@
     <string name="simkl_visit">Besuchen Sie Simkl</string>
     <string name="simkl_sync_info_action">So funktioniert die Synchronisierung</string>
     <string name="simkl_sync_info_title">So funktioniert die Synchronisierung mit Simkl</string>
-    <string name="simkl_sync_info_description">Nuvio überprüft Simkl automatisch höchstens einmal alle %1$d Minuten. Änderungen, die über eine andere App oder die Simkl-Website vorgenommen wurden, können so lange dauern, bis sie angezeigt werden.</string>
+    <string name="simkl_sync_info_description">Fusion Pass überprüft Simkl automatisch höchstens einmal alle %1$d Minuten. Änderungen, die über eine andere App oder die Simkl-Website vorgenommen wurden, können so lange dauern, bis sie angezeigt werden.</string>
     <string name="simkl_sync_info_activity">Bei jeder Aktualisierung wird zunächst geprüft, ob Simkl Änderungen meldet, und es werden nur die entsprechenden Updates heruntergeladen.</string>
-    <string name="simkl_sync_info_manual">In Nuvio vorgenommene Änderungen werden sofort an Simkl gesendet. Verwenden Sie „Jetzt synchronisieren“, um Änderungen auf dem Remote-Gerät schneller zu überprüfen.</string>
+    <string name="simkl_sync_info_manual">In Fusion Pass vorgenommene Änderungen werden sofort an Simkl gesendet. Verwenden Sie „Jetzt synchronisieren“, um Änderungen auf dem Remote-Gerät schneller zu überprüfen.</string>
     <string name="simkl_sync_info_library_statuses">Sendungen, die in den Listen „On Hold“ oder „Dropped“ vSimkl abgelegt sind, werden unter „Weiter ansehen“ ausgeblendet.</string>
     <string name="simkl_sync_info_docs">Lesen Sie die Simkl-Synchronisierungsanleitung</string>
     <string name="simkl_status_syncing">Simkl synchronisieren…</string>
@@ -3030,7 +3030,7 @@
     <string name="settings_style_zen_desc">Einfaches, flaches Layout</string>
     <string name="settings_style_horizon_desc">Navigationsregisterkarten oben</string>
     <string name="tracking_accounts_subtitle">Tracking-Dienste verbinden und verwalten</string>
-    <string name="tracking_sources_subtitle">Wählen Sie aus, wo Nuvio Ihre Mediathek einlesen soll, und verfolgen Sie den Fortschritt. Die Wiedergabe wird an jeden verbundenen Dienst gescrobbelt.</string>
+    <string name="tracking_sources_subtitle">Wählen Sie aus, wo Fusion Pass Ihre Mediathek einlesen soll, und verfolgen Sie den Fortschritt. Die Wiedergabe wird an jeden verbundenen Dienst gescrobbelt.</string>
     <string name="tracking_trakt_features_subtitle">Trakt-spezifischer Verlauf, Rezensionen und Empfehlungen</string>
     <string name="tracking_simkl_features_title">Simkl-Funktionen</string>
     <string name="tracking_simkl_features_subtitle">Simkl-spezifische Einstellungen</string>
@@ -3106,12 +3106,12 @@
     <string name="audio_trailer_delay_sub">Verzögerung vor Beginn der Trailer-Wiedergabe</string>
     <string name="sub_secondary_lang_sub">Ausweichsprache, wenn die bevorzugte Sprache nicht verfügbar ist</string>
     <string name="trakt_manual_code_description">Hier wird ein manueller Aktivierungscode angezeigt. Ein QR-Code ist nicht erforderlich.</string>
-    <string name="licenses_attributions_simkl_body">Nuvio verbindet sich mit Simkl für die Kontoauthentifizierung, Watchlists, den Verlauf der angesehenen Inhalte, den Wiedergabefortschritt und das Scrobbeln. Die Daten zur Nachverfolgung von Filmen, Fernsehsendungen und Anime werden von Simkl bereitgestellt. Nuvio steht in keiner Verbindung zu Simkl und wird von Simkl nicht unterstützt.</string>
+    <string name="licenses_attributions_simkl_body">Fusion Pass verbindet sich mit Simkl für die Kontoauthentifizierung, Watchlists, den Verlauf der angesehenen Inhalte, den Wiedergabefortschritt und das Scrobbeln. Die Daten zur Nachverfolgung von Filmen, Fernsehsendungen und Anime werden von Simkl bereitgestellt. Fusion Pass steht in keiner Verbindung zu Simkl und wird von Simkl nicht unterstützt.</string>
     <string name="licenses_attributions_simkl_title">Simkl</string>
     <string name="licenses_attributions_premiumize_title">Premiumize</string>
-    <string name="licenses_attributions_premiumize_body">Nuvio stellt eine Verbindung zu Premiumize her, um die Kontoauthentifizierung, den Zugriff auf die Cloud-Bibliothek, Cache-Prüfungen und Cloud-Wiedergabefunktionen zu ermöglichen. Nuvio steht in keiner Verbindung zu Premiumize und wird von diesem Unternehmen nicht unterstützt.</string>
+    <string name="licenses_attributions_premiumize_body">Fusion Pass stellt eine Verbindung zu Premiumize her, um die Kontoauthentifizierung, den Zugriff auf die Cloud-Bibliothek, Cache-Prüfungen und Cloud-Wiedergabefunktionen zu ermöglichen. Fusion Pass steht in keiner Verbindung zu Premiumize und wird von diesem Unternehmen nicht unterstützt.</string>
     <string name="licenses_attributions_torbox_title">TorBox</string>
-    <string name="licenses_attributions_torbox_body">Nuvio stellt eine Verbindung zu TorBox her, um die Kontoauthentifizierung, den Zugriff auf die Cloud-Bibliothek, Cache-Prüfungen und Cloud-Wiedergabefunktionen zu ermöglichen. Nuvio steht in keiner Verbindung zu TorBox und wird von TorBox nicht unterstützt.</string>
+    <string name="licenses_attributions_torbox_body">Fusion Pass stellt eine Verbindung zu TorBox her, um die Kontoauthentifizierung, den Zugriff auf die Cloud-Bibliothek, Cache-Prüfungen und Cloud-Wiedergabefunktionen zu ermöglichen. Fusion Pass steht in keiner Verbindung zu TorBox und wird von TorBox nicht unterstützt.</string>
     <string name="layout_episode_ratings">Bewertungen von Episoden</string>
     <string name="layout_episode_ratings_sub">Wählen Sie aus, welche Bewertungen der Episoden angezeigt werden sollen.</string>
     <string name="layout_ratings_show">Serie</string>
@@ -3124,7 +3124,7 @@
     <string name="player_post_play_manual_subtitle">Abspielen</string>
     <string name="player_audio_dts_conversion_warning">DTS-Audio funktioniert auf diesem Fernseher möglicherweise nicht, da für diese Tonspur keine automatische Konvertierung verfügbar ist.</string>
     <string name="player_audio_conversion_warning">Der Ton funktioniert auf diesem Fernseher möglicherweise nicht, da für diese Tonspur keine automatische Konvertierung verfügbar ist.</string>
-    <string name="addon_remote_title">Nuvio-TV – Addons verwalten</string>
+    <string name="addon_remote_title">Fusion Pass-TV – Addons verwalten</string>
     <string name="addon_remote_signed_in">Angemeldet. Änderungen an Addons und am Startkatalog können über das Web-Sync-Backend übertragen werden.</string>
     <string name="addon_remote_signed_out">Abgemeldet. Änderungen werden nur in diesem Browser gespeichert, es sei denn, Sie melden sich auf diesem Smartphone an.</string>
     <string name="addon_remote_checking_account">Kontostand wird überprüft...</string>

@@ -333,12 +333,12 @@
     <string name="action_none">Nessuno</string>
     <string name="action_close">Chiudi</string>
     <string name="supporters_contributors_title">Sostenitori &amp; Collaboratori</string>
-    <string name="supporters_contributors_subtitle">Le persone che sostengono Nuvio e i collaboratori che lo sviluppano su TV e mobile.</string>
+    <string name="supporters_contributors_subtitle">Le persone che sostengono Fusion Pass e i collaboratori che lo sviluppano su TV e mobile.</string>
     <string name="supporters_contributors_supporters_copy">Sostenitori e donatori aiutano a mantenere il progetto vivo, a pagare le infrastrutture e a fare spazio per feature ambiziose.</string>
-    <string name="supporters_contributors_donate_copy">Nuvio è gratuito e open source. Se vuoi supportare il progetto, puoi aiutare a coprire il tempo e l\'infrastruttura dietro allo stesso.</string>
-    <string name="supporters_contributors_donate_button">Dona a Nuvio</string>
+    <string name="supporters_contributors_donate_copy">Fusion Pass è gratuito e open source. Se vuoi supportare il progetto, puoi aiutare a coprire il tempo e l\'infrastruttura dietro allo stesso.</string>
+    <string name="supporters_contributors_donate_button">Dona a Fusion Pass</string>
     <string name="supporters_contributors_qr_title">Scansiona per donare</string>
-    <string name="supporters_contributors_qr_subtitle">Apri il link sul tuo telefono per supportare Nuvio.</string>
+    <string name="supporters_contributors_qr_subtitle">Apri il link sul tuo telefono per supportare Fusion Pass.</string>
     <string name="supporters_contributors_qr_hint">Punta la fotocamera verso il QR code o usa il bottone in basso.</string>
     <string name="supporters_contributors_back_button">Torna ai dettagli</string>
     <string name="supporters_tab">Sostenitori</string>
@@ -349,8 +349,8 @@
     <string name="supporters_no_message">Nessun messaggio condiviso.</string>
     <string name="supporters_level_supporter">Supporter</string>
     <string name="supporters_level_supporter_plus">Supporter+</string>
-    <string name="supporters_since">Sostenitore di Nuvio dal %1$s</string>
-    <string name="supporters_since_unknown">Orgogliosamente sostenitore di Nuvio</string>
+    <string name="supporters_since">Sostenitore di Fusion Pass dal %1$s</string>
+    <string name="supporters_since_unknown">Orgogliosamente sostenitore di Fusion Pass</string>
     <string name="supporters_open_donations">Apri pagina donatori</string>
     <string name="contributors_loading">Caricamento collaboratori GitHub…</string>
     <string name="contributors_empty">Nessun collaboratore trovato per ora.</string>
@@ -856,7 +856,7 @@
     <string name="profile_editor_tab_avatar">Avatar</string>
     <string name="profile_editor_tab_background">Sfondo</string>
     <string name="profile_choose_background">Scegli sfondo profilo</string>
-    <string name="profile_background_member_note">Gli URL personalizzati per lo sfondo possono essere configurati dal pannello web di Nuvio.</string>
+    <string name="profile_background_member_note">Gli URL personalizzati per lo sfondo possono essere configurati dal pannello web di Fusion Pass.</string>
     <string name="profile_background_normal">Normale</string>
     <string name="profile_background_custom">Personalizzato</string>
     <string name="profile_add_new">Aggiungi Profilo</string>
@@ -1324,7 +1324,7 @@
     <string name="layout_selection_subtitle">Scegli il layout della tua schermata home</string>
     <string name="layout_selection_continue">Continua</string>
     <string name="update_title">Aggiornamento App</string>
-    <string name="update_installer_required">Usa Nuvio TV Installer per aggiornare l\'app sulla TV.</string>
+    <string name="update_installer_required">Usa Fusion Pass Installer per aggiornare l\'app sulla TV.</string>
     <string name="update_release_notes">Note di rilascio</string>
     <string name="update_release_notes_unavailable">Non è disponibile una descrizione della release.</string>
     <string name="update_downloading">Download aggiornamento in corso</string>
@@ -2852,8 +2852,8 @@
     <string name="tracking_status_connected">Connesso</string>
     <string name="tracking_status_disconnected">Non connesso</string>
     <string name="tracking_status_waiting">In attesa di approvazione</string>
-    <string name="tracking_watch_progress_dialog_subtitle">Scegli il servizio da cui Nuvio legge la ripresa e Continua a guardare. Lo scrobbling resta attivo per ogni servizio collegato.</string>
-    <string name="tracking_library_source_dialog_subtitle">Scegli il servizio da cui Nuvio legge la tua Libreria. La riproduzione viene sincronizzata (scrobbling) su ogni servizio collegato.</string>
+    <string name="tracking_watch_progress_dialog_subtitle">Scegli il servizio da cui Fusion Pass legge la ripresa e Continua a guardare. Lo scrobbling resta attivo per ogni servizio collegato.</string>
+    <string name="tracking_library_source_dialog_subtitle">Scegli il servizio da cui Fusion Pass legge la tua Libreria. La riproduzione viene sincronizzata (scrobbling) su ogni servizio collegato.</string>
     <string name="tracking_trakt_features_title">Funzioni Trakt</string>
     <string name="tracking_simkl_anime_id_title">Preferenza ID anime</string>
     <string name="tracking_simkl_anime_id_subtitle">Controlla come vengono identificate le serie anime. Scegliendo MAL o Kitsu, ogni stagione ottiene una voce propria invece di essere raggruppata sotto un unico ID IMDB.</string>
@@ -2865,9 +2865,9 @@
     <string name="simkl_visit">Visita Simkl</string>
     <string name="simkl_sync_info_action">Come funziona la sincronizzazione</string>
     <string name="simkl_sync_info_title">Come funziona la sincronizzazione con Simkl</string>
-    <string name="simkl_sync_info_description">Nuvio controlla automaticamente Simkl al massimo una volta ogni %1$d minuti. Le modifiche effettuate tramite un\'altra app o il sito web di Simkl possono impiegare fino a questo tempo per comparire.</string>
+    <string name="simkl_sync_info_description">Fusion Pass controlla automaticamente Simkl al massimo una volta ogni %1$d minuti. Le modifiche effettuate tramite un\'altra app o il sito web di Simkl possono impiegare fino a questo tempo per comparire.</string>
     <string name="simkl_sync_info_activity">Ogni aggiornamento verifica prima se Simkl segnala modifiche e scarica solo gli aggiornamenti. Questo rispetta le regole dell\'API di Simkl, riduce l\'uso di dati non necessario e aiuta a mantenere stabile il servizio.</string>
-    <string name="simkl_sync_info_manual">Le modifiche effettuate in Nuvio vengono inviate a Simkl immediatamente. Usa Sincronizza ora ogni volta che vuoi che Nuvio controlli prima le modifiche remote.</string>
+    <string name="simkl_sync_info_manual">Le modifiche effettuate in Fusion Pass vengono inviate a Simkl immediatamente. Usa Sincronizza ora ogni volta che vuoi che Fusion Pass controlli prima le modifiche remote.</string>
     <string name="simkl_sync_info_library_statuses">I contenuti inseriti nelle liste "In pausa" o "Abbandonati" di Simkl sono nascosti da Continua a guardare. Restano nascosti finché rimangono in una di queste liste.</string>
     <string name="simkl_sync_info_docs">Leggi la guida alla sincronizzazione Simkl</string>
     <string name="simkl_status_syncing">Sincronizzazione Simkl in corso…</string>
@@ -2897,7 +2897,7 @@
     <string name="sub_secondary_lang_sub">Lingua alternativa se quella preferita non è disponibile</string>
     <string name="debrid_selection_count_value">{{count}} selezionati</string>
     <string name="trakt_manual_code_description">Qui verrà mostrato un codice di attivazione manuale. Non è richiesto alcun codice QR.</string>
-    <string name="licenses_attributions_simkl_body">Nuvio si collega a Simkl per l\'autenticazione dell\'account, le watchlist, la cronologia visti, i progressi di riproduzione e lo scrobbling. I dati di tracciamento di film, serie TV e anime sono forniti da Simkl. Nuvio non è affiliata né approvata da Simkl.</string>
+    <string name="licenses_attributions_simkl_body">Fusion Pass si collega a Simkl per l\'autenticazione dell\'account, le watchlist, la cronologia visti, i progressi di riproduzione e lo scrobbling. I dati di tracciamento di film, serie TV e anime sono forniti da Simkl. Fusion Pass non è affiliata né approvata da Simkl.</string>
     <string name="licenses_attributions_premiumize_title">Premiumize</string>
     <string name="licenses_attributions_premiumize_body">Fusion Pass si connette a Premiumize per l\'autenticazione dell\'account, l\'accesso alla libreria cloud, i controlli della cache e le funzioni di riproduzione cloud. Fusion Pass non è affiliato né approvato da Premiumize.</string>
     <string name="licenses_attributions_torbox_title">TorBox</string>
@@ -3054,7 +3054,7 @@
     <string name="settings_style_zen_desc">Layout semplice e piatto</string>
     <string name="settings_style_horizon_desc">Schede di navigazione in alto</string>
     <string name="tracking_accounts_subtitle">Collega e gestisci i servizi di tracciamento</string>
-    <string name="tracking_sources_subtitle">Scegli da dove Nuvio legge la tua libreria e i progressi di visione. La riproduzione viene sincronizzata (scrobbling) su ogni servizio collegato.</string>
+    <string name="tracking_sources_subtitle">Scegli da dove Fusion Pass legge la tua libreria e i progressi di visione. La riproduzione viene sincronizzata (scrobbling) su ogni servizio collegato.</string>
     <string name="tracking_trakt_features_subtitle">Cronologia, recensioni e consigliati specifici di Trakt</string>
     <string name="tracking_simkl_features_title">Funzioni Simkl</string>
     <string name="tracking_simkl_features_subtitle">Impostazioni specifiche di Simkl</string>
@@ -3309,7 +3309,7 @@
     <string name="party_start_title">Guarda insieme</string>
     <string name="party_start_description">Invita i tuoi amici. Ognuno riproduce dalle proprie sorgenti e resta sincronizzato.</string>
     <string name="party_start_action">Avvia watch party</string>
-    <string name="party_sign_in_required">Accedi al tuo account Nuvio per usare le watch party.</string>
+    <string name="party_sign_in_required">Accedi al tuo account Fusion Pass per usare le watch party.</string>
     <string name="party_unavailable">Le watch party non sono disponibili al momento.</string>
     <string name="party_experimental">Le watch party sono sperimentali e potrebbero non funzionare come previsto.</string>
     <string name="party_code_label">Codice party</string>
@@ -3377,7 +3377,7 @@
     <string name="party_share_unavailable">Questo flusso non può essere condiviso.</string>
     <string name="party_shared_by">Condiviso da %1$s</string>
     <string name="party_invite_scan">Scansiona con un telefono per unirti</string>
-    <string name="party_invite_share">Oppure condividi il codice. Gli amici possono inserirlo in Watch party da qualsiasi app Nuvio.</string>
+    <string name="party_invite_share">Oppure condividi il codice. Gli amici possono inserirlo in Watch party da qualsiasi app Fusion Pass.</string>
     <string name="party_invite_qr">Codice QR di invito alla watch party</string>
 
     <string name="stream_resume_from_time">Riprendi da %1$s</string>
@@ -3561,7 +3561,7 @@
     <string name="sub_shadow_size">Dimensione ombra</string>
     <string name="sub_background">Sfondo</string>
     <string name="addon_tracking_consent_title">Addon di tracciamento</string>
-    <string name="addon_tracking_consent_body">%1$s è un addon di tracciamento. Nuvio gli invierà la tua attività: cosa riproduci, metti in pausa e interrompi con la posizione di riproduzione, cosa aggiungi o togli dalla libreria e cosa segni come visto o non visto. Questi dati escono da Nuvio e vengono gestiti dallo sviluppatore dell\'addon e dal servizio a cui si collega.</string>
+    <string name="addon_tracking_consent_body">%1$s è un addon di tracciamento. Fusion Pass gli invierà la tua attività: cosa riproduci, metti in pausa e interrompi con la posizione di riproduzione, cosa aggiungi o togli dalla libreria e cosa segni come visto o non visto. Questi dati escono da Fusion Pass e vengono gestiti dallo sviluppatore dell\'addon e dal servizio a cui si collega.</string>
     <string name="addon_tracking_consent_checkbox">Accetto di condividere con questo addon la mia attività di visione e la mia libreria</string>
     <string name="addon_tracking_consent_cancel">Annulla</string>
     <string name="addon_tracking_consent_install">Installa</string>

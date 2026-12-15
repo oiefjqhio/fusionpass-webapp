@@ -342,7 +342,8 @@ export function createMetaDetailsScreenMethods17() {
         this.params?.autoOpenContinueWatching ||
         this.pendingEpisodeSelection ||
         this.pendingMovieSelection ||
-        this.shouldSuppressTrailerAutoplay()
+        this.shouldSuppressTrailerAutoplay() ||
+        true // Fusion Pass: never on the web (the synced setting stays as the TV/phone left it)
       ) {
         return;
       }

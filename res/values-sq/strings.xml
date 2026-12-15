@@ -2972,7 +2972,7 @@
     <string name="player_post_play_play_manually">Luaj manualisht</string>
 <string name="server_options_title">Opsionet e serverit</string>
 <string name="server_options_custom_active">I lidhur me një server të vetë-mikpritjes</string>
-<string name="server_options_official_active">Duke përdorur serverin zyrtar të Nuvio</string>
+<string name="server_options_official_active">Duke përdorur serverin zyrtar të Fusion Pass</string>
 <string name="auth_email_email_label">Email</string>
 <string name="auth_email_password_label">Fjalëkalimi</string>
 <string name="auth_email_required">Futni emailin dhe fjalëkalimin tuaj.</string>
@@ -3135,8 +3135,8 @@
     <string name="debug_console_event_count">Ngjarjet %d</string>
     <string name="debug_console_tizen_subtitle_capture_start">Kapni diagnostikën e titrave të Tizen</string>
     <string name="debug_console_tizen_subtitle_capture_stop">Ndalo kapjen e titrave tëTizen</string>
-    <string name="supporter_membership_title">Anëtarësia Mbështetëse e Nuvio</string>
-    <string name="supporter_membership_description">Mbështetja eNuviondihmon në mbulimin e infrastrukturës dhe zhvillimit të vazhdueshëm, duke mbajtur përvojën themelore falas për të gjithë.</string>
+    <string name="supporter_membership_title">Anëtarësia Mbështetëse e Fusion Pass</string>
+    <string name="supporter_membership_description">Mbështetja eFusion Passndihmon në mbulimin e infrastrukturës dhe zhvillimit të vazhdueshëm, duke mbajtur përvojën themelore falas për të gjithë.</string>
     <string name="supporter_membership_view">Shiko anëtarësinë</string>
     <string name="supporter_membership_manage">Menaxho anëtarësimin</string>
     <string name="supporter_membership_refresh">Rifresko</string>
@@ -3149,7 +3149,7 @@
     <string name="supporter_membership_tier_supporter">Supporter</string>
     <string name="supporter_membership_tier_supporter_plus">Supporter Plus</string>
     <string name="supporter_membership_connected_title">Patreon është i lidhur</string>
-    <string name="supporter_membership_connected_description">Nuk u gjet asnjë nivel aktiv i Nuvio në këtë llogari Patreon. Shikoni opsionet e disponueshme ose rifreskoni pasi të keni ndryshuar anëtarësimin tuaj në Patreon.</string>
+    <string name="supporter_membership_connected_description">Nuk u gjet asnjë nivel aktiv i Fusion Pass në këtë llogari Patreon. Shikoni opsionet e disponueshme ose rifreskoni pasi të keni ndryshuar anëtarësimin tuaj në Patreon.</string>
     <string name="supporter_membership_scan_support">Skano për të parë anëtarësinë</string>
     <string name="supporter_membership_scan_support_description">Hapni faqen e anëtarësimit të mbështetësve në telefonin tuaj.</string>
     <string name="supporter_membership_scan_manage">Skano për të menaxhuar anëtarësimin</string>
@@ -3228,7 +3228,7 @@
     <string name="server_options_login_with_qr">Hyr me QR</string>
     <string name="server_options_login_with_email">Hyni me email</string>
     <string name="plugin_disable">Çaktivizo</string>
-    <string name="update_installer_required">Përdorni instaluesin e televizionitNuvio për të përditësuar aplikacionin në televizorin tuaj.</string>
+    <string name="update_installer_required">Përdorni instaluesin e televizionitFusion Pass për të përditësuar aplikacionin në televizorin tuaj.</string>
     <string name="update_release_notes_unavailable">Nuk ka përshkrim të versionit të disponueshëm.</string>
     <string name="player_error_p2p_disabled">Transmetimi P2P është ç\'aktivizuar. Aktivizoni P2P në Cilësimet për të luajtur transmetimet torrent.</string>
     <string name="cd_membership_qr">Kodi QR i anëtarësimit</string>
@@ -3431,7 +3431,7 @@
     <string name="player_post_play_manual_subtitle">Luaj</string>
     <string name="player_audio_dts_conversion_warning">Audioja DTS mund të mos funksionojë në këtë televizor sepse konvertimi automatik nuk është i disponueshëm për këtë pistë.</string>
     <string name="player_audio_conversion_warning">Audio mund të mos funksionojë në këtë televizor sepse konvertimi automatik nuk është i disponueshëm për këtë pistë.</string>
-    <string name="addon_remote_title">Nuvio TV - Menaxho shtojcat</string>
+    <string name="addon_remote_title">Fusion Pass - Menaxho shtojcat</string>
     <string name="addon_remote_signed_in">Të kyçur. Ndryshimet në shtojca dhe në katalogun kryesor mund të dërgohen përmes backend-it të sinkronizimit në web.</string>
     <string name="addon_remote_signed_out">Disiologimi. Ndryshimet ruhen vetëm në këtë shfletues, përveç nëse hyni me llogari në këtë telefon.</string>
     <string name="addon_remote_checking_account">Po kontrollohet gjendja e llogarisë...</string>
