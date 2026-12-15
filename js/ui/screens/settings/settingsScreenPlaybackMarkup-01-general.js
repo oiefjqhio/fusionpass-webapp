@@ -1,7 +1,7 @@
 /* eslint-disable no-unused-vars */
 import * as internals from "./settingsScreenContext.js";
 
-export function renderPlaybackGeneralBody(model) {
+export function renderPlaybackGroups(model) {
   const {
     Platform,
     formatHalfStepSettingValue,
@@ -14,7 +14,131 @@ export function renderPlaybackGeneralBody(model) {
     arePluginsSupported,
     translateOptionCaption
   } = internals;
-  return `
+  return {
+    stream: `
+          <div class="settings-stack">
+            ${this.renderToggleRow({
+              focusKey: "playback:reuseLastLink",
+              title: t("autoplay_reuse_last_link", {}, "Reuse Last Link"),
+              subtitle: t(
+                "autoplay_reuse_last_link_sub",
+                {},
+                "Auto-play your last working stream for this same movie or episode while the cache is valid."
+              ),
+              checked: Boolean(model.player.streamReuseLastLinkEnabled)
+            })}
+            ${
+              model.player.streamReuseLastLinkEnabled
+                ? this.renderActionRow({
+                    focusKey: "playback:reuseLastLinkCache",
+                    title: t("autoplay_last_link_cache", {}, "Last Link Cache Duration"),
+                    subtitle: t("autoplay_reuse_last_link_sub", {}, "Auto-play your last working stream while the cache is valid."),
+                    value: formatReuseCacheDuration(model.player.streamReuseLastLinkCacheHours)
+                  })
+                : ""
+            }
+            ${this.renderActionRow({
+              focusKey: "playback:autoStreamMode",
+              title: t("autoplay_stream_selection", {}, "Auto Stream Selection"),
+              subtitle: translateOptionCaption(
+                STREAM_AUTOPLAY_MODE_OPTIONS.find((option) => String(option.id) === String(model.player.streamAutoPlayMode)),
+                t("autoplay_mode_manual_desc", {}, "Always show the source list and let me choose.")
+              ),
+              value: labelForOptionId(STREAM_AUTOPLAY_MODE_OPTIONS, model.player.streamAutoPlayMode, "Manual (choose stream)")
+            })}
+            ${this.renderActionRow({
+              focusKey: "playback:autoStreamTimeout",
+              title: t("autoplay_timeout_title", {}, "Stream Selection Timeout"),
+              subtitle: t("autoplay_timeout_sub", {}, "Wait time for addons before selecting."),
+              value: labelForOptionId(
+                STREAM_AUTOPLAY_TIMEOUT_OPTIONS,
+                model.player.streamAutoPlayTimeoutSeconds,
+                `${model.player.streamAutoPlayTimeoutSeconds}s`
+              )
+            })}
+            ${
+              String(model.player.streamAutoPlayMode || "MANUAL") !== "MANUAL"
+                ? `
+            ${this.renderToggleRow({
+              focusKey: "playback:autoStreamFallback",
+              title: t("autoplay_fallback_next_source", {}, "Fallback to next matching source on failure"),
+              subtitle: t(
+                "autoplay_fallback_next_source_sub",
+                {},
+                "If the auto-selected source fails or does not start in time, quietly try the next matching sources."
+              ),
+              checked: model.player.streamAutoPlayFallbackOnFailure === true
+            })}
+            ${
+              model.player.streamAutoPlayFallbackOnFailure === true
+                ? `${this.renderActionRow({
+                    focusKey: "playback:autoStreamFallbackMaxSources",
+                    title: t("autoplay_fallback_max_sources", {}, "Sources to try on failure"),
+                    subtitle: t("autoplay_fallback_max_sources_sub", {}, "How many more matching sources to try before showing the error."),
+                    value: String(model.player.streamAutoPlayFallbackMaxSources)
+                  })}
+            ${this.renderActionRow({
+              focusKey: "playback:autoStreamFallbackTimeout",
+              title: t("autoplay_fallback_startup_timeout", {}, "Time for a source to start"),
+              subtitle: t(
+                "autoplay_fallback_startup_timeout_sub",
+                {},
+                "How long to wait for a source to start before trying the next one."
+              ),
+              value: t(
+                "autoplay_fallback_startup_timeout_value",
+                [model.player.streamAutoPlayFallbackStartupTimeoutSeconds],
+                `${model.player.streamAutoPlayFallbackStartupTimeoutSeconds}s`
+              )
+            })}`
+                : ""
+            }
+            ${this.renderActionRow({
+              focusKey: "playback:autoStreamSource",
+              title: t("autoplay_scope", {}, "Auto-play Source Scope"),
+              subtitle: labelForOptionId(STREAM_AUTOPLAY_SOURCE_OPTIONS, model.player.streamAutoPlaySource, "All sources"),
+              value: labelForOptionId(STREAM_AUTOPLAY_SOURCE_OPTIONS, model.player.streamAutoPlaySource, "All sources")
+            })}
+            ${
+              String(model.player.streamAutoPlaySource || "ALL_SOURCES") !== "ENABLED_PLUGINS_ONLY"
+                ? this.renderActionRow({
+                    focusKey: "playback:autoStreamAddons",
+                    title: t("autoplay_allowed_addons", {}, "Allowed Addons"),
+                    subtitle: t("autoplay_scope_addons_desc", {}, "Auto-play only considers selected installed addons."),
+                    value: model.player.streamAutoPlaySelectedAddons?.length
+                      ? String(model.player.streamAutoPlaySelectedAddons.length)
+                      : t("autoplay_all_addons", {}, "All installed addons")
+                  })
+                : ""
+            }
+            ${
+              arePluginsSupported() && String(model.player.streamAutoPlaySource || "ALL_SOURCES") !== "INSTALLED_ADDONS_ONLY"
+                ? this.renderActionRow({
+                    focusKey: "playback:autoStreamPlugins",
+                    title: t("autoplay_allowed_plugins", {}, "Allowed Plugins"),
+                    subtitle: t("autoplay_scope_plugins_desc", {}, "Auto-play only considers selected enabled plugins."),
+                    value: model.player.streamAutoPlaySelectedPlugins?.length
+                      ? String(model.player.streamAutoPlaySelectedPlugins.length)
+                      : t("autoplay_all_plugins", {}, "All enabled plugins")
+                  })
+                : ""
+            }`
+                : ""
+            }
+            ${
+              String(model.player.streamAutoPlayMode || "MANUAL") === "REGEX_MATCH"
+                ? `
+            ${this.renderActionRow({
+              focusKey: "playback:autoStreamRegex",
+              title: t("autoplay_regex_title", {}, "Regex Pattern"),
+              subtitle: t("autoplay_regex_matches", {}, "Matches stream name, title, description, addon and URL."),
+              value: String(model.player.streamAutoPlayRegex || "").trim() || t("common.notSet", {}, "Not set")
+            })}`
+                : ""
+            }
+          </div>
+        `,
+    upNext: `
           <div class="settings-stack">
             ${this.renderToggleRow({
               focusKey: "playback:autoplay",
@@ -58,37 +182,6 @@ export function renderPlaybackGeneralBody(model) {
                   })
                 : ""
             }
-            ${this.renderToggleRow({
-              focusKey: "playback:skipIntro",
-              title: t("settings.playback.skipIntro.title", {}, "Skip Intro"),
-              subtitle: t(
-                "settings.playback.skipIntro.subtitle",
-                {},
-                "Use IntroDB to detect intro, recap, outro and movie-credit segments when available."
-              ),
-              checked: Boolean(model.player.skipIntroEnabled)
-            })}
-            ${this.renderToggleRow({ focusKey: "playback:loadingOverlay", title: t("playback_loading_overlay"), subtitle: t("playback_loading_overlay_sub"), checked: model.player.loadingOverlayEnabled !== false })}
-            ${this.renderToggleRow({ focusKey: "playback:loadingStatus", title: t("playback_show_loading_status", {}, "Detailed loading status"), subtitle: t("playback_show_loading_status_sub", {}, "Show detailed player loading progress"), checked: model.player.showPlayerLoadingStatus !== false })}
-            ${this.renderToggleRow({ focusKey: "playback:pauseOverlay", title: t("playback_pause_overlay"), subtitle: t("playback_pause_overlay_sub"), checked: model.player.pauseOverlayEnabled !== false })}
-            ${this.renderToggleRow({ focusKey: "playback:parentalGuide", title: t("playback_parental_guide"), subtitle: t("playback_parental_guide_sub"), checked: model.player.parentalGuideEnabled !== false })}
-            ${["intro", "recap", "outro", "movie-credits"]
-              .map((type) => {
-                const translationType = type.replace(/-/g, "_");
-                return this.renderToggleRow({
-                  focusKey: `playback:autoSkip:${type}`,
-                  title: t(`auto_skip_${translationType}`, {}, `Auto-skip ${type}`),
-                  subtitle: t(`auto_skip_${translationType}_sub`, {}, `Skip ${type} segments automatically`),
-                  checked: model.player.autoSkipSegmentTypes?.includes(type)
-                });
-              })
-              .join("")}
-            ${this.renderToggleRow({
-              focusKey: "playback:osdClock",
-              title: t("playback_osd_clock", {}, "OSD Clock"),
-              subtitle: t("playback_show_clock_sub", {}, "Show current time and end time while controls are visible."),
-              checked: Boolean(model.player.osdClockEnabled)
-            })}
             ${this.renderActionRow({
               focusKey: "playback:nextEpisodeThresholdMode",
               title: t("settings.playback.nextEpisodeThresholdMode.title", {}, "Next episode threshold"),
@@ -139,91 +232,32 @@ export function renderPlaybackGeneralBody(model) {
             `
                 : ""
             }
-            ${this.renderToggleRow({
-              focusKey: "playback:reuseLastLink",
-              title: t("autoplay_reuse_last_link", {}, "Reuse Last Link"),
-              subtitle: t(
-                "autoplay_reuse_last_link_sub",
-                {},
-                "Auto-play your last working stream for this same movie or episode while the cache is valid."
-              ),
-              checked: Boolean(model.player.streamReuseLastLinkEnabled)
-            })}
-            ${
-              model.player.streamReuseLastLinkEnabled
-                ? this.renderActionRow({
-                    focusKey: "playback:reuseLastLinkCache",
-                    title: t("autoplay_last_link_cache", {}, "Last Link Cache Duration"),
-                    subtitle: t("autoplay_reuse_last_link_sub", {}, "Auto-play your last working stream while the cache is valid."),
-                    value: formatReuseCacheDuration(model.player.streamReuseLastLinkCacheHours)
-                  })
-                : ""
-            }
-            ${this.renderActionRow({
-              focusKey: "playback:autoStreamMode",
-              title: t("autoplay_stream_selection", {}, "Auto Stream Selection"),
-              subtitle: translateOptionCaption(
-                STREAM_AUTOPLAY_MODE_OPTIONS.find((option) => String(option.id) === String(model.player.streamAutoPlayMode)),
-                t("autoplay_mode_manual_desc", {}, "Always show the source list and let me choose.")
-              ),
-              value: labelForOptionId(STREAM_AUTOPLAY_MODE_OPTIONS, model.player.streamAutoPlayMode, "Manual (choose stream)")
-            })}
-            ${this.renderActionRow({
-              focusKey: "playback:autoStreamTimeout",
-              title: t("autoplay_timeout_title", {}, "Stream Selection Timeout"),
-              subtitle: t("autoplay_timeout_sub", {}, "Wait time for addons before selecting."),
-              value: labelForOptionId(
-                STREAM_AUTOPLAY_TIMEOUT_OPTIONS,
-                model.player.streamAutoPlayTimeoutSeconds,
-                `${model.player.streamAutoPlayTimeoutSeconds}s`
-              )
-            })}
-            ${
-              String(model.player.streamAutoPlayMode || "MANUAL") !== "MANUAL"
-                ? `
-            ${this.renderActionRow({
-              focusKey: "playback:autoStreamSource",
-              title: t("autoplay_scope", {}, "Auto-play Source Scope"),
-              subtitle: labelForOptionId(STREAM_AUTOPLAY_SOURCE_OPTIONS, model.player.streamAutoPlaySource, "All sources"),
-              value: labelForOptionId(STREAM_AUTOPLAY_SOURCE_OPTIONS, model.player.streamAutoPlaySource, "All sources")
-            })}
-            ${
-              String(model.player.streamAutoPlaySource || "ALL_SOURCES") !== "ENABLED_PLUGINS_ONLY"
-                ? this.renderActionRow({
-                    focusKey: "playback:autoStreamAddons",
-                    title: t("autoplay_allowed_addons", {}, "Allowed Addons"),
-                    subtitle: t("autoplay_scope_addons_desc", {}, "Auto-play only considers selected installed addons."),
-                    value: model.player.streamAutoPlaySelectedAddons?.length
-                      ? String(model.player.streamAutoPlaySelectedAddons.length)
-                      : t("autoplay_all_addons", {}, "All installed addons")
-                  })
-                : ""
-            }
-            ${
-              arePluginsSupported() && String(model.player.streamAutoPlaySource || "ALL_SOURCES") !== "INSTALLED_ADDONS_ONLY"
-                ? this.renderActionRow({
-                    focusKey: "playback:autoStreamPlugins",
-                    title: t("autoplay_allowed_plugins", {}, "Allowed Plugins"),
-                    subtitle: t("autoplay_scope_plugins_desc", {}, "Auto-play only considers selected enabled plugins."),
-                    value: model.player.streamAutoPlaySelectedPlugins?.length
-                      ? String(model.player.streamAutoPlaySelectedPlugins.length)
-                      : t("autoplay_all_plugins", {}, "All enabled plugins")
-                  })
-                : ""
-            }`
-                : ""
-            }
-            ${
-              String(model.player.streamAutoPlayMode || "MANUAL") === "REGEX_MATCH"
-                ? `
-            ${this.renderActionRow({
-              focusKey: "playback:autoStreamRegex",
-              title: t("autoplay_regex_title", {}, "Regex Pattern"),
-              subtitle: t("autoplay_regex_matches", {}, "Matches stream name, title, description, addon and URL."),
-              value: String(model.player.streamAutoPlayRegex || "").trim() || t("common.notSet", {}, "Not set")
-            })}`
-                : ""
-            }
           </div>
-        `;
+        `,
+    skip: `
+          <div class="settings-stack">
+            ${this.renderToggleRow({
+              focusKey: "playback:skipIntro",
+              title: t("settings.playback.skipIntro.title", {}, "Skip Intro"),
+              subtitle: t(
+                "settings.playback.skipIntro.subtitle",
+                {},
+                "Use IntroDB to detect intro, recap, outro and movie-credit segments when available."
+              ),
+              checked: Boolean(model.player.skipIntroEnabled)
+            })}
+            ${["intro", "recap", "outro", "movie-credits"]
+              .map((type) => {
+                const translationType = type.replace(/-/g, "_");
+                return this.renderToggleRow({
+                  focusKey: `playback:autoSkip:${type}`,
+                  title: t(`auto_skip_${translationType}`, {}, `Auto-skip ${type}`),
+                  subtitle: t(`auto_skip_${translationType}_sub`, {}, `Skip ${type} segments automatically`),
+                  checked: model.player.autoSkipSegmentTypes?.includes(type)
+                });
+              })
+              .join("")}
+          </div>
+        `
+  };
 }

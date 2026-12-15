@@ -8,6 +8,7 @@ import { SyncCodeScreen } from "../screens/account/syncCodeScreen.js";
 import { ProfileSelectionScreen } from "../../core/profile/profileSelectionScreen.js";
 import { MetaDetailsScreen } from "../screens/detail/metaDetailsScreen.js";
 import { LibraryScreen } from "../screens/library/libraryScreen.js";
+import { CalendarScreen } from "../screens/calendar/calendarScreen.js";
 import { SearchScreen } from "../screens/search/searchScreen.js";
 import { DiscoverScreen } from "../screens/search/discoverScreen.js";
 import { SettingsScreen } from "../screens/settings/settingsScreen.js";
@@ -20,14 +21,18 @@ import { LicensesAttributionsScreen } from "../screens/settings/licensesAttribut
 import { PluginScreen } from "../screens/plugin/pluginScreen.js";
 import { PluginsScreen } from "../screens/plugin/pluginsScreen.js";
 import { CatalogOrderScreen } from "../screens/plugin/catalogOrderScreen.js";
+import { AddonOrderScreen } from "../screens/plugin/addonOrderScreen.js";
 import { StreamScreen } from "../screens/stream/streamScreen.js";
 import { CastDetailScreen } from "../screens/cast/castDetailScreen.js";
 import { CatalogSeeAllScreen } from "../screens/catalog/catalogSeeAllScreen.js";
 import { TmdbEntityBrowseScreen } from "../screens/tmdb/tmdbEntityBrowseScreen.js";
 import { FolderDetailScreen } from "../screens/collection/folderDetailScreen.js";
+import { CollectionsScreen } from "../screens/collection/collectionsScreen.js";
+import { CollectionEditorScreen } from "../screens/collection/collectionEditorScreen.js";
 import { PartyScreen } from "../screens/party/partyScreen.js";
 import { Platform } from "../../platform/index.js";
 import { TizenCapabilities } from "../../platform/tizen/tizenCapabilities.js";
+import { markBootTiming } from "../../core/diagnostics/bootTiming.js";
 import { RouteStateStore } from "./routeStateStore.js";
 import { Router } from "./routerState.js";
 import { LocalStore } from "../../core/storage/localStore.js";
@@ -35,6 +40,7 @@ import { LocalStore } from "../../core/storage/localStore.js";
 import { createRouterMethods01 } from "./routerMethods-01-get-route-state-key.js";
 import { createRouterMethods02 } from "./routerMethods-02-complete-route-return-back-guard.js";
 import { createRouterMethods03 } from "./routerMethods-03-back.js";
+import { openPendingLaunchDeepLink } from "../../core/deeplink/launchDeepLink.js";
 
 export {
   Router,
@@ -48,6 +54,7 @@ export {
   ProfileSelectionScreen,
   MetaDetailsScreen,
   LibraryScreen,
+  CalendarScreen,
   SearchScreen,
   DiscoverScreen,
   SettingsScreen,
@@ -60,6 +67,7 @@ export {
   PluginScreen,
   PluginsScreen,
   CatalogOrderScreen,
+  AddonOrderScreen,
   StreamScreen,
   CastDetailScreen,
   CatalogSeeAllScreen,
@@ -73,7 +81,9 @@ export {
   ROUTER_PERF_DEBUG,
   routerPerfNow,
   logRouterPerf,
+  markBootTiming,
   NON_BACKSTACK_ROUTES,
+  openPendingLaunchDeepLink,
   WEBOS_RESUME_ROUTE_KEY,
   WEBOS_RESUME_ROUTE_TTL_MS,
   TIZEN_ROUTE_RETURN_BACK_GUARD_MS,
@@ -119,6 +129,9 @@ const WEBOS_NON_RESTORABLE_ROUTES = new Set([
   "plugin",
   "plugins",
   "catalogOrder",
+  "addonOrder",
+  "collections",
+  "collectionEditor",
   "detail",
   "player",
   "stream",
@@ -177,6 +190,7 @@ Object.assign(Router, {
     essentialAddonSetup: EssentialAddonSetupScreen,
     detail: MetaDetailsScreen,
     library: LibraryScreen,
+    calendar: CalendarScreen,
     search: SearchScreen,
     discover: DiscoverScreen,
     settings: SettingsScreen,
@@ -187,11 +201,14 @@ Object.assign(Router, {
     plugin: PluginScreen,
     plugins: PluginsScreen,
     catalogOrder: CatalogOrderScreen,
+    addonOrder: AddonOrderScreen,
     stream: StreamScreen,
     castDetail: CastDetailScreen,
     catalogSeeAll: CatalogSeeAllScreen,
     tmdbEntityBrowse: TmdbEntityBrowseScreen,
     folderDetail: FolderDetailScreen,
+    collections: CollectionsScreen,
+    collectionEditor: CollectionEditorScreen,
     watchParty: PartyScreen
   },
   ...createRouterMethods01(),

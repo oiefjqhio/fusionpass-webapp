@@ -211,6 +211,16 @@ function mergeStreamBadges(existing = [], matched = []) {
   return Array.from(merged.values());
 }
 
+// Android matches badges against behaviorHints.bingeGroup too, up to 1,024 characters.
+const MAX_BINGE_GROUP_LENGTH = 1024;
+
+function bingeGroupBadgeCandidate(stream = {}) {
+  const bingeGroup = stream.behaviorHints?.bingeGroup ?? stream.raw?.behaviorHints?.bingeGroup;
+  return typeof bingeGroup === "string" && bingeGroup.length <= MAX_BINGE_GROUP_LENGTH
+    ? bingeGroup
+    : null;
+}
+
 function badgeMatchCandidates(stream = {}) {
   const resolve = stream.clientResolve || stream.raw?.clientResolve || {};
   const raw = resolve.stream?.raw || stream.raw || {};
@@ -220,6 +230,7 @@ function badgeMatchCandidates(stream = {}) {
     raw.filename,
     resolve.filename,
     stream.behaviorHints?.filename,
+    bingeGroupBadgeCandidate(stream),
     stream.debridCacheStatus?.cachedName,
     raw.torrentName,
     resolve.torrentName,
@@ -347,6 +358,7 @@ function compileStreamBadgeFilters(rules = {}) {
             flags = Array.from(new Set(flags.split(""))).join("");
             return {
               name: filter.name,
+              groupId: filter.groupId,
               badge: {
                 name: filter.name,
                 imageURL: filter.imageURL,
@@ -390,6 +402,40 @@ export function prepareStreamBadgeRules(rules = {}) {
   return Object.freeze(normalized);
 }
 
+function filterMatches(filter, candidate) {
+  return (
+    filter.lineRegex && !/[\r\n\u2028\u2029]/.test(candidate) ? filter.lineRegex : filter.regex
+  ).test(candidate);
+}
+
+// Player matching: decoder text first, then filename/stream name only for groups the decoder did not cover.
+export function matchPlayerBadges(playbackText = "", metaCandidates = [], rules = {}) {
+  const { filters } = compileStreamBadgeFilters(rules);
+  if (!filters.length) {
+    return [];
+  }
+  const playback = normalizeText(playbackText);
+  const meta = metaCandidates.map(normalizeText).filter(Boolean);
+  const playbackHits = filters.map(
+    (filter) => Boolean(playback) && filterMatches(filter, playback)
+  );
+  const coveredGroups = new Set(
+    filters
+      .filter((filter, index) => playbackHits[index] && filter.groupId)
+      .map((filter) => filter.groupId)
+  );
+  const matched = new Map();
+  filters.forEach((filter, index) => {
+    const hit =
+      playbackHits[index] ||
+      ((!filter.groupId || !coveredGroups.has(filter.groupId)) &&
+        meta.some((candidate) => filterMatches(filter, candidate)));
+    const key = streamBadgeDedupeKey(filter.badge);
+    if (hit && key && !matched.has(key)) matched.set(key, filter.badge);
+  });
+  return Array.from(matched.values(), (badge) => ({ ...badge }));
+}
+
 export function matchStreamBadges(stream = {}, rules = {}) {
   const { filters, matches } = compileStreamBadgeFilters(rules);
   if (!filters.length) {
@@ -409,14 +455,7 @@ export function matchStreamBadges(stream = {}, rules = {}) {
 
   const matched = new Map();
   filters.forEach((filter) => {
-    if (
-      candidates.some((candidate) =>
-        (filter.lineRegex && !/[\r\n\u2028\u2029]/.test(candidate)
-          ? filter.lineRegex
-          : filter.regex
-        ).test(candidate)
-      )
-    ) {
+    if (candidates.some((candidate) => filterMatches(filter, candidate))) {
       const key = streamBadgeDedupeKey(filter.badge);
       if (!key || matched.has(key)) {
         return;

@@ -1,19 +1,23 @@
 /* eslint-disable no-unused-vars */
 import * as internals from "./playerScreenContext.js";
+import { isEmbeddedTrackContainerSupported } from "../../../data/repository/embeddedTrackSupport.js";
 
 export function createPlayerScreenMethods11() {
   const {
     PlayerController,
+    TrackingScrobbleService,
     Environment,
+    localMediaTracksRepository,
     warmBitmapSubtitleDecoder,
     SUBTITLE_LANGUAGE_UNKNOWN_KEY,
     subtitleLabel,
     cleanDisplayText,
     getEmbeddedSubtitleSupportState,
     isEmbeddedTextSubtitleSourceTrack,
+    isTizenEmbeddedTextExtractorTrack,
     isUnsupportedEmbeddedSubtitleTrack,
     getEmbeddedBitmapSubtitleFormat,
-    canUseWebOsBitmapSubtitles,
+    canUseEmbeddedBitmapSubtitles,
     normalizeTrackLanguageCode,
     getTrackLanguageValue,
     getMeaningfulTrackLabel,
@@ -55,6 +59,8 @@ export function createPlayerScreenMethods11() {
     bindPlayerExitCleanup() {
       this.unbindPlayerExitCleanup();
       this.playerExitCleanupHandler = () => {
+        if (this.hasPresentedPlaybackFrame && !this.postPlayNaturalCompletionPrepared && TrackingScrobbleService.isEnabled())
+          TrackingScrobbleService.stop(this.buildScrobbleContext());
         void PlayerController.flushCurrentProgress({ forceCloudSync: true });
         this.sendEngineFsRemoveOnPageExit();
         this.releaseCurrentEngineFsStreamBestEffort("player-exit", { removeTorrent: true });
@@ -75,6 +81,13 @@ export function createPlayerScreenMethods11() {
     getTrackProbeUrl() {
       const currentCandidate = this.getCurrentStreamCandidate();
       return String(this.activePlaybackUrl || currentCandidate?.url || PlayerController.video?.currentSrc || "").trim();
+    },
+    getCurrentStreamFilenameHint() {
+      const candidate = this.getCurrentStreamCandidate();
+      return String(candidate?.behaviorHints?.filename || candidate?.raw?.behaviorHints?.filename || "").trim();
+    },
+    isEmbeddedTrackDiscoverySupported(url = this.getTrackProbeUrl()) {
+      return isEmbeddedTrackContainerSupported(url, this.getCurrentStreamFilenameHint());
     },
     isCurrentSourceAdaptiveManifest() {
       const probeUrl = this.getTrackProbeUrl();
@@ -132,7 +145,7 @@ export function createPlayerScreenMethods11() {
     canDiscoverEmbeddedSubtitleTracks() {
       const usingNativePlayback =
         typeof PlayerController.isUsingNativePlayback === "function" ? PlayerController.isUsingNativePlayback() : false;
-      if (!usingNativePlayback) {
+      if (!usingNativePlayback && !Environment.isTizen()) {
         return false;
       }
 
@@ -140,37 +153,66 @@ export function createPlayerScreenMethods11() {
       if (!probeUrl || this.isCurrentSourceAdaptiveManifest()) {
         return false;
       }
+      if (!this.isEmbeddedTrackDiscoverySupported(probeUrl)) {
+        return false;
+      }
+
+      if (Environment.isTizen()) {
+        // AVPlay is the native engine on Tizen, but its name is "tizen-avplay"
+        // rather than "native-*". These tracks only label AVPlay's own list.
+        return Boolean(typeof PlayerController.isUsingAvPlay === "function" && PlayerController.isUsingAvPlay());
+      }
 
       if (Environment.isWebOS()) {
         return true;
       }
 
-      if (Environment.isTizen()) {
-        const usingAvPlay = typeof PlayerController.isUsingAvPlay === "function" ? PlayerController.isUsingAvPlay() : false;
-        return Boolean(usingAvPlay);
-      }
-
       return typeof PlayerController.isLikelyDirectFileUrl === "function" ? PlayerController.isLikelyDirectFileUrl(probeUrl) : false;
     },
     canDiscoverEmbeddedAudioTracks() {
+      // AVPlay is the native engine on Tizen, but its name is "tizen-avplay"
+      // rather than "native-*". These tracks only label AVPlay's own audio
+      // list, so do not require the browser native-video gate here.
       if (Environment.isTizen()) {
-        const usingNativePlayback =
-          typeof PlayerController.isUsingNativePlayback === "function" ? PlayerController.isUsingNativePlayback() : false;
         const usingAvPlay = typeof PlayerController.isUsingAvPlay === "function" ? PlayerController.isUsingAvPlay() : false;
         const probeUrl = this.getTrackProbeUrl();
-        return Boolean(usingNativePlayback && usingAvPlay && probeUrl && !this.isCurrentSourceAdaptiveManifest());
+        return Boolean(usingAvPlay && probeUrl && !this.isCurrentSourceAdaptiveManifest());
       }
       return this.canDiscoverEmbeddedSubtitleTracks();
+    },
+    prefetchTizenEmbeddedAudioTracks(probeUrl = this.getTrackProbeUrl(), streamCandidate = this.getCurrentStreamCandidate()) {
+      if (!Environment.isTizen()) {
+        return;
+      }
+      const targetUrl = String(probeUrl || "").trim();
+      if (!targetUrl || this.isCurrentSourceAdaptiveManifest() || !this.isCurrentSourceLikelyMkv(targetUrl, streamCandidate)) {
+        return;
+      }
+      // Warm the shared cache before AVPlay publishes its track list. The
+      // startup audio gate then sees the languages while it is still closed.
+      void localMediaTracksRepository.getTracks(targetUrl, { filename: this.getCurrentStreamFilenameHint() }).catch(() => []);
     },
     shouldUseEmbeddedSubtitleTracks() {
       if (!this.canDiscoverEmbeddedSubtitleTracks() || this.embeddedSubtitleTracks.length <= 0) {
         return false;
       }
 
-      // On Tizen these tracks are metadata for the AVPlay entries above, not a
-      // second selection path. Keep native AVPlay as the only selectable source.
+      // On Tizen these tracks are metadata for the AVPlay entries when AVPlay
+      // exposes its own text list. When it exposes none (ASS/SSA is not a
+      // supported AVPlay codec), the container extractor is the only way to
+      // list and draw them, so keep them selectable.
       if (Environment.isTizen()) {
-        return false;
+        // Wait for the first AVPlay metadata sync: before it, an empty list
+        // only means the tracks are not published yet.
+        if (Number(PlayerController.avplayTrackSyncAt || 0) <= 0) {
+          return false;
+        }
+        const avplaySubtitleTracks =
+          typeof PlayerController.getAvPlaySubtitleTracks === "function" ? PlayerController.getAvPlaySubtitleTracks() : [];
+        if (avplaySubtitleTracks.length > 0) {
+          return false;
+        }
+        return this.embeddedSubtitleTracks.some((track) => !track?.bitmapSubtitle && isTizenEmbeddedTextExtractorTrack(track));
       }
 
       return Environment.isWebOS() || this.getTextTracks().length <= 0;
@@ -196,7 +238,7 @@ export function createPlayerScreenMethods11() {
             // Keep WebOS bitmap tracks visible when the local decoder is
             // unavailable so the user sees the reason instead of a missing
             // subtitle entry. Other browser paths retain their existing filter.
-            return Environment.isWebOS() || canUseWebOsBitmapSubtitles();
+            return Environment.isWebOS() || canUseEmbeddedBitmapSubtitles();
           }
           return !isUnsupportedEmbeddedSubtitleTrack(track);
         })
@@ -259,8 +301,10 @@ export function createPlayerScreenMethods11() {
     warmBitmapSubtitleSharedResources() {
       if (
         !this.hasPresentedPlaybackFrame ||
-        !canUseWebOsBitmapSubtitles() ||
-        !this.embeddedSubtitleTracks.some((track) => track.bitmapSubtitle)
+        !canUseEmbeddedBitmapSubtitles() ||
+        !this.embeddedSubtitleTracks.some(
+          (track) => track.bitmapSubtitle && (!Environment.isTizen() || track.bitmapSubtitleFormat === "vobsub")
+        )
       ) {
         return;
       }
