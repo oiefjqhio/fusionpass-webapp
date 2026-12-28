@@ -3138,7 +3138,7 @@
     <string name="custom_server_capability_tv_login">TV/QR login</string>
     <string name="account_sign_out_confirm_title">Sign out?</string>
     <string name="account_sign_out_confirm_subtitle">You will need to sign in again to sync library, watch progress, addons, and plugins on this device.</string>
-    <string name="auth_qr_terms_prefix">By signing up / logging in, I agree to the</string>
+    <string name="auth_qr_terms_prefix">By signing in, I agree to the</string>
     <string name="auth_qr_terms_link">Terms</string>
     <string name="auth_qr_manual_instruction">Or go to %1$s and enter</string>
     <string name="unsupported_device_warning">You can try to start Fusion Pass anyway, but the app may not work correctly on this TV. This configuration is not officially supported.</string>
