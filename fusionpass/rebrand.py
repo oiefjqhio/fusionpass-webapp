@@ -245,6 +245,9 @@ edit(f'{J}/ui/screens/player/playerScreenMethods-37-should-defer-engine-fs-start
      '          return playbackEngine.endsWith("avplay") ? 60000 : 45000;\n        }\n        return 45000;'),
 ])
 
+# Accounts are made on fusionpass.shop with a pass, so the sign-in screen does not mention signing up.
+edit(f'{ROOT}/res/values/strings.xml', [('By signing up / logging in, I agree', 'By signing in, I agree')])
+
 print('rebrand: ok,', len(changed), 'changes')
 for c in changed[:60]:
     print('  ', c)
